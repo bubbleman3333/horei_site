@@ -10,20 +10,20 @@
   "promulgation_date": "2007-12-07"
  },
  "revision_info": {
-  "law_revision_id": "419M60000002082_20250401_507M60000002009",
+  "law_revision_id": "419M60000002082_20261130_508M60000002081",
   "law_type": "MinisterialOrdinance",
   "law_title": "公認会計士法の規定による課徴金に関する内閣府令",
   "law_title_kana": "こうにんかいけいしほうのきていによるかちょうきんにかんするないかくふれい",
   "abbrev": null,
   "category": "産業通則",
-  "updated": "2025-04-02T08:58:14+09:00",
-  "amendment_promulgate_date": "2025-02-07",
-  "amendment_enforcement_date": "2025-04-01",
+  "updated": "2026-11-30T00:05:06+09:00",
+  "amendment_promulgate_date": "2026-09-16",
+  "amendment_enforcement_date": "2026-11-30",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "507M60000002009",
-  "amendment_law_title": "公認会計士法施行規則及び公認会計士法の規定による課徴金に関する内閣府令の一部を改正する内閣府令",
-  "amendment_law_num": "令和七年内閣府令第九号",
+  "amendment_law_id": "508M60000002081",
+  "amendment_law_title": "公認会計士法の規定による課徴金に関する内閣府令の一部を改正する内閣府令",
+  "amendment_law_num": "令和八年内閣府令第八十一号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -39,7 +39,7 @@
    "amendment_law_title": "公認会計士法の規定による課徴金に関する内閣府令の一部を改正する内閣府令",
    "amendment_law_num": "令和八年内閣府令第八十一号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "419M60000002082_20250401_507M60000002009",
@@ -49,7 +49,7 @@
    "amendment_law_title": "公認会計士法施行規則及び公認会計士法の規定による課徴金に関する内閣府令の一部を改正する内閣府令",
    "amendment_law_num": "令和七年内閣府令第九号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "419M60000002082_20241101_506M60000002091",
@@ -128,7 +128,7 @@
  },
  "_meta": {
   "first_seen": "2007-12-07",
-  "fetched_at": "2026-10-08",
-  "updated": "2025-04-02T08:58:14+09:00"
+  "fetched_at": "2026-11-30",
+  "updated": "2026-11-30T00:05:06+09:00"
  }
 }

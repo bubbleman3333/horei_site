@@ -10,20 +10,20 @@
   "promulgation_date": "2005-03-04"
  },
  "revision_info": {
-  "law_revision_id": "417M60000002017_20250401_507M60000002008",
+  "law_revision_id": "417M60000002017_20261130_508M60000002080",
   "law_type": "MinisterialOrdinance",
   "law_title": "金融商品取引法第六章の二の規定による課徴金に関する内閣府令",
   "law_title_kana": "きんゆうしょうひんとりひきほうだいろくしょうのにのきていによるかちょうきんにかんするないかくふれい",
   "abbrev": "金商法第六章の二の規定による課徴金に関する内閣府令",
   "category": "金融・保険",
-  "updated": "2025-04-02T07:44:03+09:00",
-  "amendment_promulgate_date": "2025-02-07",
-  "amendment_enforcement_date": "2025-04-01",
+  "updated": "2026-11-30T00:03:55+09:00",
+  "amendment_promulgate_date": "2026-09-16",
+  "amendment_enforcement_date": "2026-11-30",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "507M60000002008",
-  "amendment_law_title": "金融商品取引業等に関する内閣府令等の一部を改正する内閣府令",
-  "amendment_law_num": "令和七年内閣府令第八号",
+  "amendment_law_id": "508M60000002080",
+  "amendment_law_title": "金融商品取引法第六章の二の規定による課徴金に関する内閣府令の一部を改正する内閣府令",
+  "amendment_law_num": "令和八年内閣府令第八十号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -39,7 +39,7 @@
    "amendment_law_title": "金融商品取引法第六章の二の規定による課徴金に関する内閣府令の一部を改正する内閣府令",
    "amendment_law_num": "令和八年内閣府令第八十号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "417M60000002017_20250401_507M60000002008",
@@ -49,7 +49,7 @@
    "amendment_law_title": "金融商品取引業等に関する内閣府令等の一部を改正する内閣府令",
    "amendment_law_num": "令和七年内閣府令第八号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "417M60000002017_20240401_506M60000002029",
@@ -139,7 +139,7 @@
  },
  "_meta": {
   "first_seen": "2005-03-04",
-  "fetched_at": "2026-10-08",
-  "updated": "2025-04-02T07:44:03+09:00"
+  "fetched_at": "2026-11-30",
+  "updated": "2026-11-30T00:03:55+09:00"
  }
 }
