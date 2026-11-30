@@ -10,15 +10,15 @@
   "promulgation_date": "2002-07-31"
  },
  "revision_info": {
-  "law_revision_id": "414AC0000000099_20260619_508AC0000000042",
+  "law_revision_id": "414AC0000000099_20261201_508AC0000000042",
   "law_type": "Act",
   "law_title": "民間事業者による信書の送達に関する法律",
   "law_title_kana": "みんかんじぎょうしゃによるしんしょのそうたつにかんするほうりつ",
   "abbrev": "信書便法",
   "category": "郵務",
-  "updated": "2026-06-19T10:23:05+09:00",
+  "updated": "2026-12-01T01:20:07+09:00",
   "amendment_promulgate_date": "2026-06-19",
-  "amendment_enforcement_date": "2026-06-19",
+  "amendment_enforcement_date": "2026-12-01",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
   "amendment_law_id": "508AC0000000042",
@@ -39,7 +39,7 @@
    "amendment_law_title": "郵便法及び民間事業者による信書の送達に関する法律の一部を改正する法律",
    "amendment_law_num": "令和八年法律第四十二号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "414AC0000000099_20260619_508AC0000000042",
@@ -49,7 +49,7 @@
    "amendment_law_title": "郵便法及び民間事業者による信書の送達に関する法律の一部を改正する法律",
    "amendment_law_num": "令和八年法律第四十二号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "414AC0000000099_20260521_505AC0000000063",
@@ -148,7 +148,7 @@
  },
  "_meta": {
   "first_seen": "2002-07-31",
-  "fetched_at": "2026-11-03",
-  "updated": "2026-06-19T10:23:05+09:00"
+  "fetched_at": "2026-12-01",
+  "updated": "2026-12-01T01:20:07+09:00"
  }
 }

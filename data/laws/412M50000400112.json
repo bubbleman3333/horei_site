@@ -10,20 +10,20 @@
   "promulgation_date": "2000-06-16"
  },
  "revision_info": {
-  "law_revision_id": "412M50000400112_20241015_506M60080000005",
+  "law_revision_id": "412M50000400112_20261201_508M60080000008",
   "law_type": "MinisterialOrdinance",
   "law_title": "使用済燃料の貯蔵の事業に関する規則",
   "law_title_kana": "しようずみねんりょうのちょぞうのじぎょうにかんするきそく",
   "abbrev": null,
   "category": "工業",
-  "updated": "2024-11-11T16:14:05+09:00",
-  "amendment_promulgate_date": "2024-10-15",
-  "amendment_enforcement_date": "2024-10-15",
+  "updated": "2026-12-01T01:08:03+09:00",
+  "amendment_promulgate_date": "2026-11-05",
+  "amendment_enforcement_date": "2026-12-01",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "506M60080000005",
-  "amendment_law_title": "実用発電用原子炉の設置、運転等に関する規則等の一部を改正する規則",
-  "amendment_law_num": "令和六年原子力規制委員会規則第五号",
+  "amendment_law_id": "508M60080000008",
+  "amendment_law_title": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
+  "amendment_law_num": "令和八年原子力規制委員会規則第八号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -39,7 +39,7 @@
    "amendment_law_title": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
    "amendment_law_num": "令和八年原子力規制委員会規則第八号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "412M50000400112_20241015_506M60080000005",
@@ -49,7 +49,7 @@
    "amendment_law_title": "実用発電用原子炉の設置、運転等に関する規則等の一部を改正する規則",
    "amendment_law_num": "令和六年原子力規制委員会規則第五号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "412M50000400112_20240530_506M60080000003",
@@ -210,7 +210,7 @@
  },
  "_meta": {
   "first_seen": "2000-06-16",
-  "fetched_at": "2026-11-18",
-  "updated": "2024-11-11T16:14:05+09:00"
+  "fetched_at": "2026-12-01",
+  "updated": "2026-12-01T01:08:03+09:00"
  }
 }

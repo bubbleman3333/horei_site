@@ -10,20 +10,20 @@
   "promulgation_date": "1990-10-05"
  },
  "revision_info": {
-  "law_revision_id": "402CO0000000304_20250501_507CO0000000101",
+  "law_revision_id": "402CO0000000304_20261201_507CO0000000442",
   "law_type": "CabinetOrder",
   "law_title": "国民年金基金令",
   "law_title_kana": "こくみんねんきんききんれい",
   "abbrev": null,
   "category": "社会保険",
-  "updated": "2025-05-01T01:57:59+09:00",
-  "amendment_promulgate_date": "2025-03-28",
-  "amendment_enforcement_date": "2025-05-01",
+  "updated": "2026-12-01T00:49:32+09:00",
+  "amendment_promulgate_date": "2025-12-24",
+  "amendment_enforcement_date": "2026-12-01",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "507CO0000000101",
-  "amendment_law_title": "金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
-  "amendment_law_num": "令和七年政令第百一号",
+  "amendment_law_id": "507CO0000000442",
+  "amendment_law_title": "国民年金基金令等の一部を改正する政令",
+  "amendment_law_num": "令和七年政令第四百四十二号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -39,7 +39,7 @@
    "amendment_law_title": "国民年金基金令等の一部を改正する政令",
    "amendment_law_num": "令和七年政令第四百四十二号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "402CO0000000304_20250501_507CO0000000101",
@@ -49,7 +49,7 @@
    "amendment_law_title": "金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
    "amendment_law_num": "令和七年政令第百一号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "402CO0000000304_20241101_506CO0000000331",
@@ -127,7 +127,7 @@
  },
  "_meta": {
   "first_seen": "1990-10-05",
-  "fetched_at": "2026-09-22",
-  "updated": "2025-05-01T01:57:59+09:00"
+  "fetched_at": "2026-12-01",
+  "updated": "2026-12-01T00:49:32+09:00"
  }
 }

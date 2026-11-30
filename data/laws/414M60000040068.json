@@ -10,20 +10,20 @@
   "promulgation_date": "2002-12-06"
  },
  "revision_info": {
-  "law_revision_id": "414M60000040068_20160401_428M60000040034",
+  "law_revision_id": "414M60000040068_20261201_508M60000040057",
   "law_type": "MinisterialOrdinance",
   "law_title": "個人向け国債の発行等に関する省令",
   "law_title_kana": "こじんむけこくさいのはっこうとうにかんするしょうれい",
   "abbrev": null,
   "category": "国債",
-  "updated": "2023-11-14T11:16:02+09:00",
-  "amendment_promulgate_date": "2016-04-01",
-  "amendment_enforcement_date": "2016-04-01",
+  "updated": "2026-12-01T01:21:24+09:00",
+  "amendment_promulgate_date": "2026-08-05",
+  "amendment_enforcement_date": "2026-12-01",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "428M60000040034",
-  "amendment_law_title": null,
-  "amendment_law_num": "平成二十八年財務省令第三十四号",
+  "amendment_law_id": "508M60000040057",
+  "amendment_law_title": "個人向け国債の発行等に関する省令の一部を改正する省令",
+  "amendment_law_num": "令和八年財務省令第五十七号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -39,7 +39,7 @@
    "amendment_law_title": "個人向け国債の発行等に関する省令の一部を改正する省令",
    "amendment_law_num": "令和八年財務省令第五十七号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "414M60000040068_20160401_428M60000040034",
@@ -48,7 +48,7 @@
    "amendment_law_id": "428M60000040034",
    "amendment_law_num": "平成二十八年財務省令第三十四号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "414M60000040068_20160401_428M60000040013",
@@ -70,7 +70,7 @@
  },
  "_meta": {
   "first_seen": "2002-12-06",
-  "fetched_at": "2026-09-22",
-  "updated": "2023-11-14T11:16:02+09:00"
+  "fetched_at": "2026-12-01",
+  "updated": "2026-12-01T01:21:24+09:00"
  }
 }

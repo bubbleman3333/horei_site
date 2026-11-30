@@ -16,10 +16,10 @@
   "law_title_kana": "こうえきつうほうしゃほごほうだいじゅうろくじょうだいいっこうのきていによるたちいりけんさをするしょくいんのけいたいするみぶんをしめすしょうめいしょのようしきをさだめるないかくふれい",
   "abbrev": null,
   "category": "労働",
-  "updated": "2026-06-30T13:22:46+09:00",
+  "updated": "2026-12-01T01:40:12+09:00",
   "amendment_promulgate_date": "2026-06-23",
   "amendment_enforcement_date": "2026-12-01",
-  "amendment_enforcement_comment": null,
+  "amendment_enforcement_comment": "",
   "amendment_scheduled_enforcement_date": null,
   "amendment_law_id": null,
   "amendment_law_title": null,
@@ -28,15 +28,16 @@
   "repeal_status": "None",
   "repeal_date": null,
   "mission": "New",
-  "current_revision_status": "UnEnforced"
+  "current_revision_status": "CurrentEnforced"
  },
  "revisions": [
   {
    "law_revision_id": "508M60000002056_20261201_000000000000000",
    "amendment_promulgate_date": "2026-06-23",
    "amendment_enforcement_date": "2026-12-01",
+   "amendment_enforcement_comment": "",
    "amendment_type": "1",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   }
  ],
  "toc": [],
@@ -49,7 +50,7 @@
  },
  "_meta": {
   "first_seen": "2026-06-23",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-06-30T13:22:46+09:00"
+  "fetched_at": "2026-12-01",
+  "updated": "2026-12-01T01:40:12+09:00"
  }
 }

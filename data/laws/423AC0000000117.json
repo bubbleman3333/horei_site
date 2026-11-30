@@ -10,15 +10,15 @@
   "promulgation_date": "2011-12-02"
  },
  "revision_info": {
-  "law_revision_id": "423AC0000000117_20260401_508AC0000000012",
+  "law_revision_id": "423AC0000000117_20261201_508AC0000000012",
   "law_type": "Act",
   "law_title": "東日本大震災からの復興のための施策を実施するために必要な財源の確保に関する特別措置法",
   "law_title_kana": "ひがしにほんだいしんさいからのふっこうのためのしさくをじっしするためにひつようなざいげんのかくほにかんするとくべつそちほう",
   "abbrev": "復興財源確保法",
   "category": "国債",
-  "updated": "2026-10-09T17:44:55+09:00",
+  "updated": "2026-12-01T01:34:39+09:00",
   "amendment_promulgate_date": "2026-03-31",
-  "amendment_enforcement_date": "2026-04-01",
+  "amendment_enforcement_date": "2026-12-01",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
   "amendment_law_id": "508AC0000000012",
@@ -61,7 +61,7 @@
    "amendment_law_title": "所得税法等の一部を改正する法律",
    "amendment_law_num": "令和八年法律第十二号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "423AC0000000117_20260401_508AC0000000012",
@@ -71,7 +71,7 @@
    "amendment_law_title": "所得税法等の一部を改正する法律",
    "amendment_law_num": "令和八年法律第十二号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "423AC0000000117_20260401_508AC0000000006",
@@ -392,7 +392,7 @@
  },
  "_meta": {
   "first_seen": "2011-12-02",
-  "fetched_at": "2026-10-10",
-  "updated": "2026-10-09T17:44:55+09:00"
+  "fetched_at": "2026-12-01",
+  "updated": "2026-12-01T01:34:39+09:00"
  }
 }

@@ -10,20 +10,20 @@
   "promulgation_date": "2003-01-14"
  },
  "revision_info": {
-  "law_revision_id": "415M60000008005_20260521_508M60000008058",
+  "law_revision_id": "415M60000008005_20261201_508M60000008124",
   "law_type": "MinisterialOrdinance",
   "law_title": "郵便法施行規則",
   "law_title_kana": "ゆうびんほうせこうきそく",
   "abbrev": null,
   "category": "郵務",
-  "updated": "2026-05-21T02:26:49+09:00",
-  "amendment_promulgate_date": "2026-04-02",
-  "amendment_enforcement_date": "2026-05-21",
+  "updated": "2026-12-01T01:21:41+09:00",
+  "amendment_promulgate_date": "2026-10-30",
+  "amendment_enforcement_date": "2026-12-01",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508M60000008058",
-  "amendment_law_title": "郵便法施行規則の一部を改正する省令",
-  "amendment_law_num": "令和八年総務省令第五十八号",
+  "amendment_law_id": "508M60000008124",
+  "amendment_law_title": "郵便法施行規則等の一部を改正する省令",
+  "amendment_law_num": "令和八年総務省令第百二十四号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -39,7 +39,7 @@
    "amendment_law_title": "郵便法施行規則等の一部を改正する省令",
    "amendment_law_num": "令和八年総務省令第百二十四号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "415M60000008005_20260521_508M60000008058",
@@ -49,7 +49,7 @@
    "amendment_law_title": "郵便法施行規則の一部を改正する省令",
    "amendment_law_num": "令和八年総務省令第五十八号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "415M60000008005_20240613_506M60000008063",
@@ -196,7 +196,7 @@
  },
  "_meta": {
   "first_seen": "2003-01-14",
-  "fetched_at": "2026-11-16",
-  "updated": "2026-05-21T02:26:49+09:00"
+  "fetched_at": "2026-12-01",
+  "updated": "2026-12-01T01:21:41+09:00"
  }
 }

@@ -10,20 +10,20 @@
   "promulgation_date": "1972-04-27"
  },
  "revision_info": {
-  "law_revision_id": "347CO0000000095_20250601_507CO0000000193",
+  "law_revision_id": "347CO0000000095_20261201_508CO0000000253",
   "law_type": "CabinetOrder",
   "law_title": "沖縄の復帰に伴う法務省関係法令の適用の特別措置等に関する政令",
   "law_title_kana": "おきなわのふっきにともなうほうむしょうかんけいほうれいのてきようのとくべつそちとうにかんするせいれい",
   "abbrev": null,
   "category": "司法",
-  "updated": "2025-06-06T10:16:09+09:00",
-  "amendment_promulgate_date": "2025-05-23",
-  "amendment_enforcement_date": "2025-06-01",
+  "updated": "2026-12-01T00:38:20+09:00",
+  "amendment_promulgate_date": "2026-08-07",
+  "amendment_enforcement_date": "2026-12-01",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "507CO0000000193",
-  "amendment_law_title": "刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う関係政令の整理等及び経過措置に関する政令",
-  "amendment_law_num": "令和七年政令第百九十三号",
+  "amendment_law_id": "508CO0000000253",
+  "amendment_law_title": "更生保護制度の充実を図るための保護司法等の一部を改正する法律の施行に伴う関係政令の整理に関する政令",
+  "amendment_law_num": "令和八年政令第二百五十三号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -39,7 +39,7 @@
    "amendment_law_title": "更生保護制度の充実を図るための保護司法等の一部を改正する法律の施行に伴う関係政令の整理に関する政令",
    "amendment_law_num": "令和八年政令第二百五十三号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "347CO0000000095_20250601_507CO0000000193",
@@ -49,7 +49,7 @@
    "amendment_law_title": "刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う関係政令の整理等及び経過措置に関する政令",
    "amendment_law_num": "令和七年政令第百九十三号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "347CO0000000095_20190914_501CO0000000085",
@@ -90,7 +90,7 @@
  },
  "_meta": {
   "first_seen": "1972-04-27",
-  "fetched_at": "2026-09-22",
-  "updated": "2025-06-06T10:16:09+09:00"
+  "fetched_at": "2026-12-01",
+  "updated": "2026-12-01T00:38:20+09:00"
  }
 }

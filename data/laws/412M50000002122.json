@@ -10,20 +10,20 @@
   "promulgation_date": "2000-11-06"
  },
  "revision_info": {
-  "law_revision_id": "412M50000002122_20260710_508M60080000006",
+  "law_revision_id": "412M50000002122_20261201_508M60080000008",
   "law_type": "MinisterialOrdinance",
   "law_title": "研究開発段階発電用原子炉の設置、運転等に関する規則",
   "law_title_kana": "けんきゅうかいはつだんかいはつでんようげんしろのせっちうんてんとうにかんするきそく",
   "abbrev": "研開炉規則",
   "category": "工業",
-  "updated": "2026-07-27T09:40:14+09:00",
-  "amendment_promulgate_date": "2026-07-10",
-  "amendment_enforcement_date": "2026-07-10",
+  "updated": "2026-12-01T01:03:38+09:00",
+  "amendment_promulgate_date": "2026-11-05",
+  "amendment_enforcement_date": "2026-12-01",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508M60080000006",
+  "amendment_law_id": "508M60080000008",
   "amendment_law_title": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
-  "amendment_law_num": "令和八年原子力規制委員会規則第六号",
+  "amendment_law_num": "令和八年原子力規制委員会規則第八号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -39,7 +39,7 @@
    "amendment_law_title": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
    "amendment_law_num": "令和八年原子力規制委員会規則第八号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "412M50000002122_20260710_508M60080000006",
@@ -49,7 +49,7 @@
    "amendment_law_title": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
    "amendment_law_num": "令和八年原子力規制委員会規則第六号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "412M50000002122_20250606_505M60080000004",
@@ -260,7 +260,7 @@
  },
  "_meta": {
   "first_seen": "2000-11-06",
-  "fetched_at": "2026-11-18",
-  "updated": "2026-07-27T09:40:14+09:00"
+  "fetched_at": "2026-12-01",
+  "updated": "2026-12-01T01:03:38+09:00"
  }
 }
