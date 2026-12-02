@@ -44,6 +44,18 @@
    "current_revision_status": "UnEnforced"
   },
   {
+   "law_revision_id": "325AC0000000239_20271201_508AC0000000090",
+   "amendment_promulgate_date": "2026-12-02",
+   "amendment_enforcement_date": "2027-12-01",
+   "amendment_enforcement_comment": "公布の日から起算して一年を超えない範囲内において政令で定める日",
+   "amendment_scheduled_enforcement_date": "2027-12-01",
+   "amendment_law_id": "508AC0000000090",
+   "amendment_law_title": "商法及び国際海上物品運送法の一部を改正する法律",
+   "amendment_law_num": "令和八年法律第九十号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
    "law_revision_id": "325AC0000000239_20260101_506AC0000000056",
    "amendment_promulgate_date": "2024-06-19",
    "amendment_enforcement_date": "2026-01-01",
@@ -324,7 +336,7 @@
  },
  "_meta": {
   "first_seen": "1950-08-05",
-  "fetched_at": "2026-09-21",
+  "fetched_at": "2026-12-03",
   "updated": "2026-01-01T01:06:45+09:00"
  }
 }

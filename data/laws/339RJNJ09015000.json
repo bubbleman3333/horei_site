@@ -6,24 +6,24 @@
   "law_num_era": "Showa",
   "law_num_year": 39,
   "law_num_type": "Rule",
-  "law_num_num": "9_15",
+  "law_num_num": "9_15_0",
   "promulgation_date": "1964-12-17"
  },
  "revision_info": {
-  "law_revision_id": "339RJNJ09015000_20251224_507RJNJ09015014",
+  "law_revision_id": "339RJNJ09015000_20261118_508RJNJ09015015",
   "law_type": "Rule",
   "law_title": "人事院規則九―一五（宿日直手当）",
   "law_title_kana": "じんじいんきそくきゅうのじゅうごしゅくにっちょくてあて",
   "abbrev": null,
   "category": "国家公務員",
-  "updated": "2026-01-16T09:55:23+09:00",
-  "amendment_promulgate_date": "2025-12-24",
-  "amendment_enforcement_date": "2025-12-24",
+  "updated": "2026-12-02T09:31:38+09:00",
+  "amendment_promulgate_date": "2026-11-18",
+  "amendment_enforcement_date": "2026-11-18",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "507RJNJ09015014",
+  "amendment_law_id": "508RJNJ09015015",
   "amendment_law_title": "人事院規則九―一五（宿日直手当）の一部を改正する人事院規則",
-  "amendment_law_num": "令和七年人事院規則九―一五―一四",
+  "amendment_law_num": "令和八年人事院規則九―一五―一五",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "339RJNJ09015000_20261118_508RJNJ09015015",
+   "amendment_promulgate_date": "2026-11-18",
+   "amendment_enforcement_date": "2026-11-18",
+   "amendment_law_id": "508RJNJ09015015",
+   "amendment_law_title": "人事院規則九―一五（宿日直手当）の一部を改正する人事院規則",
+   "amendment_law_num": "令和八年人事院規則九―一五―一五",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "339RJNJ09015000_20251224_507RJNJ09015014",
    "amendment_promulgate_date": "2025-12-24",
    "amendment_enforcement_date": "2025-12-24",
@@ -39,7 +49,7 @@
    "amendment_law_title": "人事院規則九―一五（宿日直手当）の一部を改正する人事院規則",
    "amendment_law_num": "令和七年人事院規則九―一五―一四",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "339RJNJ09015000_20240401_506RJNJ01082000",
@@ -82,16 +92,10 @@
   }
  ],
  "toc": [],
- "article1": {
-  "caption": "（宿日直手当の支給される勤務）",
-  "title": "第一条",
-  "paragraphs": [
-   "宿日直手当の支給される勤務は、次に掲げる勤務とする。"
-  ]
- },
+ "article1": null,
  "_meta": {
   "first_seen": "1964-12-17",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-01-16T09:55:23+09:00"
+  "fetched_at": "2026-12-03",
+  "updated": "2026-12-02T09:31:38+09:00"
  }
 }

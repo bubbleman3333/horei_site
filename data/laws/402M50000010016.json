@@ -10,20 +10,20 @@
   "promulgation_date": "1990-05-24"
  },
  "revision_info": {
-  "law_revision_id": "402M50000010016_20260401_508M60000010012",
+  "law_revision_id": "402M50000010016_20261116_508M60000010052",
   "law_type": "MinisterialOrdinance",
   "law_title": "出入国管理及び難民認定法第七条第一項第二号の基準を定める省令",
   "law_title_kana": "しゅつにゅうこくかんりおよびなんみんにんていほうだいななじょうだいいっこうだいにごうのきじゅんをさだめるしょうれい",
   "abbrev": "入管法基準省令",
   "category": "外事",
-  "updated": "2026-04-06T12:05:13+09:00",
-  "amendment_promulgate_date": "2026-03-23",
-  "amendment_enforcement_date": "2026-04-01",
+  "updated": "2026-12-02T09:40:17+09:00",
+  "amendment_promulgate_date": "2026-11-16",
+  "amendment_enforcement_date": "2026-11-16",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508M60000010012",
-  "amendment_law_title": "出入国管理及び難民認定法第七条第一項第二号の基準を定める省令の一部を改正する省令",
-  "amendment_law_num": "令和八年法務省令第十二号",
+  "amendment_law_id": "508M60000010052",
+  "amendment_law_title": "出入国管理及び難民認定法第七条第一項第二号の基準を定める省令及び出入国管理及び難民認定法施行規則の一部を改正する省令",
+  "amendment_law_num": "令和八年法務省令第五十二号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -42,6 +42,16 @@
    "current_revision_status": "UnEnforced"
   },
   {
+   "law_revision_id": "402M50000010016_20261116_508M60000010052",
+   "amendment_promulgate_date": "2026-11-16",
+   "amendment_enforcement_date": "2026-11-16",
+   "amendment_law_id": "508M60000010052",
+   "amendment_law_title": "出入国管理及び難民認定法第七条第一項第二号の基準を定める省令及び出入国管理及び難民認定法施行規則の一部を改正する省令",
+   "amendment_law_num": "令和八年法務省令第五十二号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "402M50000010016_20260401_508M60000010012",
    "amendment_promulgate_date": "2026-03-23",
    "amendment_enforcement_date": "2026-04-01",
@@ -49,7 +59,7 @@
    "amendment_law_title": "出入国管理及び難民認定法第七条第一項第二号の基準を定める省令の一部を改正する省令",
    "amendment_law_num": "令和八年法務省令第十二号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "402M50000010016_20251016_507M60000010050",
@@ -204,16 +214,10 @@
   }
  ],
  "toc": [],
- "article1": {
-  "caption": "",
-  "title": "第一条",
-  "paragraphs": [
-   "出入国管理及び難民認定法（以下「法」という。）第七条第一項第二号の基準は、法第六条第二項の申請を行った者（以下「申請人」という。）が本邦において行おうとする次の表の上欄に掲げる活動に応じ、それぞれ同表の下欄に掲げるとおりとする。"
-  ]
- },
+ "article1": null,
  "_meta": {
   "first_seen": "1990-05-24",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-04-06T12:05:13+09:00"
+  "fetched_at": "2026-12-03",
+  "updated": "2026-12-02T09:40:17+09:00"
  }
 }

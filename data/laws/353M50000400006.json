@@ -1,0 +1,126 @@
+{
+ "law_info": {
+  "law_type": "MinisterialOrdinance",
+  "law_id": "353M50000400006",
+  "law_num": "昭和五十三年通商産業省令第六号",
+  "law_num_era": "Showa",
+  "law_num_year": 53,
+  "law_num_type": "MinisterialOrdinance",
+  "law_num_num": "006",
+  "promulgation_date": "1978-03-10"
+ },
+ "revision_info": {
+  "law_revision_id": "353M50000400006_20221101_504M60000400064",
+  "law_type": "MinisterialOrdinance",
+  "law_title": "中小企業倒産防止共済法施行規則",
+  "law_title_kana": "ちゅうしょうきぎょうとうさんぼうしきょうさいほうしこうきそく",
+  "abbrev": null,
+  "category": "産業通則",
+  "updated": "2024-07-09T08:48:27+09:00",
+  "amendment_promulgate_date": "2022-08-01",
+  "amendment_enforcement_date": "2022-11-01",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "504M60000400064",
+  "amendment_law_title": "中小企業倒産防止共済法施行規則の一部を改正する省令",
+  "amendment_law_num": "令和四年経済産業省令第六十四号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "353M50000400006_20270101_508M60000400081",
+   "amendment_promulgate_date": "2026-11-17",
+   "amendment_enforcement_date": "2027-01-01",
+   "amendment_law_id": "508M60000400081",
+   "amendment_law_title": "小規模企業共済法施行規則及び中小企業倒産防止共済法施行規則の一部を改正する省令の一部を改正する省令",
+   "amendment_law_num": "令和八年経済産業省令第八十一号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "353M50000400006_20221101_504M60000400064",
+   "amendment_promulgate_date": "2022-08-01",
+   "amendment_enforcement_date": "2022-11-01",
+   "amendment_law_id": "504M60000400064",
+   "amendment_law_title": "中小企業倒産防止共済法施行規則の一部を改正する省令",
+   "amendment_law_num": "令和四年経済産業省令第六十四号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "353M50000400006_20210802_503M60000400065",
+   "amendment_promulgate_date": "2021-07-30",
+   "amendment_enforcement_date": "2021-08-02",
+   "amendment_law_id": "503M60000400065",
+   "amendment_law_title": "産業競争力強化法等の一部を改正する等の法律の施行に伴う経済産業省関係省令の整備に関する省令",
+   "amendment_law_num": "令和三年経済産業省令第六十五号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "353M50000400006_20180925_430M60000400060",
+   "amendment_promulgate_date": "2018-09-25",
+   "amendment_enforcement_date": "2018-09-25",
+   "amendment_enforcement_comment": "",
+   "amendment_law_id": "430M60000400060",
+   "amendment_law_title": "中小企業倒産防止共済法施行規則の一部を改正する省令",
+   "amendment_law_num": "平成三十年経済産業省令第六十号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "353M50000400006_20171101_429M60000400062",
+   "amendment_promulgate_date": "2017-08-21",
+   "amendment_enforcement_date": "2017-11-01",
+   "amendment_enforcement_comment": "",
+   "amendment_law_id": "429M60000400062",
+   "amendment_law_title": "中小企業倒産防止共済法施行規則の一部を改正する省令",
+   "amendment_law_num": "平成二十九年経済産業省令第六十二号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "353M50000400006_20170821_429M60000400062",
+   "amendment_promulgate_date": "2017-08-21",
+   "amendment_enforcement_date": "2017-08-21",
+   "amendment_enforcement_comment": "",
+   "amendment_law_id": "429M60000400062",
+   "amendment_law_title": "中小企業倒産防止共済法施行規則の一部を改正する省令",
+   "amendment_law_num": "平成二十九年経済産業省令第六十二号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "353M50000400006_20111001_423M60000400043",
+   "amendment_promulgate_date": "2011-07-25",
+   "amendment_enforcement_date": "2011-10-01",
+   "amendment_law_id": "423M60000400043",
+   "amendment_law_num": "平成二十三年経済産業省令第四十三号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [
+  "第一章　共済契約の締結等",
+  "第二章　共済金及び一時貸付金の貸付け等",
+  "第三章　掛金の納付",
+  "第四章　雑則"
+ ],
+ "article1": {
+  "caption": "（契約の申込み）",
+  "title": "第一条",
+  "paragraphs": [
+   "中小企業倒産防止共済法（以下「法」という。）第五条第一項の共済契約の申込みは、次に掲げる事項を記載した共済契約申込書を、独立行政法人中小企業基盤整備機構（以下「機構」という。）（機構が独立行政法人中小企業基盤整備機構法（平成十四年法律第百四十七号）第十七条第一項又は第二項の規定により業務を委託したときは、当該委託を受けた者（以下「受託者」という。））に提出してしなければならない。",
+   "前項の共済契約申込書には、申込者が引き続き一年以上事業を行つている中小企業者であることを証する書類を添付しなければならない。"
+  ]
+ },
+ "_meta": {
+  "first_seen": "1978-03-10",
+  "fetched_at": "2026-12-03",
+  "updated": "2024-07-09T08:48:27+09:00"
+ }
+}
