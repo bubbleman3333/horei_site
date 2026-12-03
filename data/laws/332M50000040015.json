@@ -10,15 +10,15 @@
   "promulgation_date": "1957-03-31"
  },
  "revision_info": {
-  "law_revision_id": "332M50000040015_20261203_508M60000040021",
+  "law_revision_id": "332M50000040015_20261120_508M60000040021",
   "law_type": "MinisterialOrdinance",
   "law_title": "租税特別措置法施行規則",
   "law_title_kana": "そぜいとくべつそちほうしこうきそく",
   "abbrev": "租特法施行規則",
   "category": "国税",
-  "updated": "2026-12-03T00:05:57+09:00",
+  "updated": "2026-12-01T10:11:09+09:00",
   "amendment_promulgate_date": "2026-03-31",
-  "amendment_enforcement_date": "2026-12-03",
+  "amendment_enforcement_date": "2026-11-20",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
   "amendment_law_id": "508M60000040021",
@@ -28,7 +28,7 @@
   "repeal_status": "None",
   "repeal_date": null,
   "mission": "New",
-  "current_revision_status": "CurrentEnforced"
+  "current_revision_status": "PreviousEnforced"
  },
  "revisions": [
   {
@@ -458,7 +458,7 @@
  },
  "_meta": {
   "first_seen": "1957-03-31",
-  "fetched_at": "2026-12-03",
-  "updated": "2026-12-03T00:05:57+09:00"
+  "fetched_at": "2026-12-04",
+  "updated": "2026-12-01T10:11:09+09:00"
  }
 }
