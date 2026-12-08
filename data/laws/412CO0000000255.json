@@ -432,11 +432,20 @@
    "current_revision_status": "PreviousEnforced"
   }
  ],
- "toc": [],
- "article1": null,
+ "toc": [
+  "第一章　本省",
+  "第二章　外局"
+ ],
+ "article1": {
+  "caption": "（秘書官の定数）",
+  "title": "第一条",
+  "paragraphs": [
+   "秘書官の定数は、一人とする。"
+  ]
+ },
  "_meta": {
   "first_seen": "2000-06-07",
-  "fetched_at": "2026-12-08",
+  "fetched_at": "2026-12-09",
   "updated": "2026-12-08T09:52:36+09:00"
  }
 }
