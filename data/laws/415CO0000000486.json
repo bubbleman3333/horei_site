@@ -10,20 +10,20 @@
   "promulgation_date": "2003-12-03"
  },
  "revision_info": {
-  "law_revision_id": "415CO0000000486_20260401_507CO0000000333",
+  "law_revision_id": "415CO0000000486_20261124_508CO0000000355",
   "law_type": "CabinetOrder",
   "law_title": "地方独立行政法人法施行令",
   "law_title_kana": "ちほうどくりつぎょうせいほうじんほうしこうれい",
   "abbrev": null,
   "category": "地方自治",
-  "updated": "2026-04-02T18:49:24+09:00",
-  "amendment_promulgate_date": "2025-09-25",
-  "amendment_enforcement_date": "2026-04-01",
+  "updated": "2026-12-08T09:56:51+09:00",
+  "amendment_promulgate_date": "2026-11-20",
+  "amendment_enforcement_date": "2026-11-24",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "507CO0000000333",
-  "amendment_law_title": "公立の義務教育諸学校等の教育職員の給与等に関する特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-  "amendment_law_num": "令和七年政令第三百三十三号",
+  "amendment_law_id": "508CO0000000355",
+  "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+  "amendment_law_num": "令和八年政令第三百五十五号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "415CO0000000486_20261124_508CO0000000355",
+   "amendment_promulgate_date": "2026-11-20",
+   "amendment_enforcement_date": "2026-11-24",
+   "amendment_law_id": "508CO0000000355",
+   "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "令和八年政令第三百五十五号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "415CO0000000486_20260401_507CO0000000333",
    "amendment_promulgate_date": "2025-09-25",
    "amendment_enforcement_date": "2026-04-01",
@@ -39,7 +49,7 @@
    "amendment_law_title": "公立の義務教育諸学校等の教育職員の給与等に関する特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
    "amendment_law_num": "令和七年政令第三百三十三号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "415CO0000000486_20251201_507CO0000000387",
@@ -244,29 +254,11 @@
    "current_revision_status": "PreviousEnforced"
   }
  ],
- "toc": [
-  "第一章　総則",
-  "第二章　役員等",
-  "第三章　業務",
-  "第四章　財務及び会計",
-  "第五章　人事管理",
-  "第六章　移行型地方独立行政法人の設立に伴う措置",
-  "第七章　設立団体の数の変更に伴う措置",
-  "第八章　公立大学法人に関する特例",
-  "第九章　公営企業型地方独立行政法人に関する特例",
-  "第十章　申請等関係事務処理法人に関する特例",
-  "第十一章　雑則"
- ],
- "article1": {
-  "caption": "（出資財産の評価の方法）",
-  "title": "第一条",
-  "paragraphs": [
-   "地方公共団体は、地方独立行政法人法（以下「法」という。）第六条第五項の規定により評価をする場合には、評価に関して学識経験を有する者の意見を聴かなければならない。"
-  ]
- },
+ "toc": [],
+ "article1": null,
  "_meta": {
   "first_seen": "2003-12-03",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-04-02T18:49:24+09:00"
+  "fetched_at": "2026-12-08",
+  "updated": "2026-12-08T09:56:51+09:00"
  }
 }

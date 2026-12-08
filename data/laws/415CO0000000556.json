@@ -10,20 +10,20 @@
   "promulgation_date": "2003-12-25"
  },
  "revision_info": {
-  "law_revision_id": "415CO0000000556_20260401_508CO0000000066",
+  "law_revision_id": "415CO0000000556_20261124_508CO0000000355",
   "law_type": "CabinetOrder",
   "law_title": "独立行政法人労働者健康安全機構法施行令",
   "law_title_kana": "どくりつぎょうせいほうじんろうどうしゃけんこうあんぜんきこうほうしこうれい",
   "abbrev": null,
   "category": "行政組織",
-  "updated": "2026-04-14T09:33:43+09:00",
-  "amendment_promulgate_date": "2026-03-27",
-  "amendment_enforcement_date": "2026-04-01",
+  "updated": "2026-12-08T09:55:40+09:00",
+  "amendment_promulgate_date": "2026-11-20",
+  "amendment_enforcement_date": "2026-11-24",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508CO0000000066",
-  "amendment_law_title": "医療法施行令等の一部を改正する政令",
-  "amendment_law_num": "令和八年政令第六十六号",
+  "amendment_law_id": "508CO0000000355",
+  "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+  "amendment_law_num": "令和八年政令第三百五十五号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "415CO0000000556_20261124_508CO0000000355",
+   "amendment_promulgate_date": "2026-11-20",
+   "amendment_enforcement_date": "2026-11-24",
+   "amendment_law_id": "508CO0000000355",
+   "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "令和八年政令第三百五十五号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "415CO0000000556_20260401_508CO0000000066",
    "amendment_promulgate_date": "2026-03-27",
    "amendment_enforcement_date": "2026-04-01",
@@ -39,7 +49,7 @@
    "amendment_law_title": "医療法施行令等の一部を改正する政令",
    "amendment_law_num": "令和八年政令第六十六号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "415CO0000000556_20211101_503CO0000000296",
@@ -103,18 +113,10 @@
   }
  ],
  "toc": [],
- "article1": {
-  "caption": "（評価委員の任命等）",
-  "title": "第一条",
-  "paragraphs": [
-   "独立行政法人労働者健康安全機構法（平成十四年法律第百七十一号。以下「法」という。）第五条第五項の評価委員は、必要の都度、次に掲げる者につき厚生労働大臣が任命する。",
-   "法第五条第五項の規定による評価は、同項の評価委員の過半数の一致によるものとする。",
-   "法第五条第五項の規定による評価に関する庶務は、厚生労働省労働基準局安全衛生部計画課において処理する。"
-  ]
- },
+ "article1": null,
  "_meta": {
   "first_seen": "2003-12-25",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-04-14T09:33:43+09:00"
+  "fetched_at": "2026-12-08",
+  "updated": "2026-12-08T09:55:40+09:00"
  }
 }

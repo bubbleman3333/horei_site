@@ -10,20 +10,20 @@
   "promulgation_date": "1964-08-14"
  },
  "revision_info": {
-  "law_revision_id": "339M50000002033_20260701_508M60000001006",
+  "law_revision_id": "339M50000002033_20261201_508M60000001011",
   "law_type": "MinisterialOrdinance",
   "law_title": "寒冷地手当支給規則",
   "law_title_kana": "かんれいちてあてしきゅうきそく",
   "abbrev": null,
   "category": "国家公務員",
-  "updated": "2026-07-07T15:45:19+09:00",
-  "amendment_promulgate_date": "2026-06-26",
-  "amendment_enforcement_date": "2026-07-01",
+  "updated": "2026-12-08T13:06:10+09:00",
+  "amendment_promulgate_date": "2026-11-30",
+  "amendment_enforcement_date": "2026-12-01",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508M60000001006",
+  "amendment_law_id": "508M60000001011",
   "amendment_law_title": "寒冷地手当支給規則の一部を改正する内閣官房令",
-  "amendment_law_num": "令和八年内閣官房令第六号",
+  "amendment_law_num": "令和八年内閣官房令第十一号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "339M50000002033_20261201_508M60000001011",
+   "amendment_promulgate_date": "2026-11-30",
+   "amendment_enforcement_date": "2026-12-01",
+   "amendment_law_id": "508M60000001011",
+   "amendment_law_title": "寒冷地手当支給規則の一部を改正する内閣官房令",
+   "amendment_law_num": "令和八年内閣官房令第十一号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "339M50000002033_20260701_508M60000001006",
    "amendment_promulgate_date": "2026-06-26",
    "amendment_enforcement_date": "2026-07-01",
@@ -39,7 +49,7 @@
    "amendment_law_title": "寒冷地手当支給規則の一部を改正する内閣官房令",
    "amendment_law_num": "令和八年内閣官房令第六号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "339M50000002033_20260401_508M60000001002",
@@ -293,16 +303,10 @@
   }
  ],
  "toc": [],
- "article1": {
-  "caption": "（法別表に掲げる地域に所在する官署との権衡上必要があると認められる官署）",
-  "title": "第一条",
-  "paragraphs": [
-   "国家公務員の寒冷地手当に関する法律（昭和二十四年法律第二百号。以下「法」という。）第一条第二号の内閣総理大臣が定める官署は、別表に掲げる官署とする。"
-  ]
- },
+ "article1": null,
  "_meta": {
   "first_seen": "1964-08-14",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-07-07T15:45:19+09:00"
+  "fetched_at": "2026-12-08",
+  "updated": "2026-12-08T13:06:10+09:00"
  }
 }

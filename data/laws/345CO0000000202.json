@@ -1,0 +1,205 @@
+{
+ "law_info": {
+  "law_type": "CabinetOrder",
+  "law_id": "345CO0000000202",
+  "law_num": "昭和四十五年政令第二百二号",
+  "law_num_era": "Showa",
+  "law_num_year": 45,
+  "law_num_type": "CabinetOrder",
+  "law_num_num": "202",
+  "promulgation_date": "1970-06-29"
+ },
+ "revision_info": {
+  "law_revision_id": "345CO0000000202_20261124_508CO0000000355",
+  "law_type": "CabinetOrder",
+  "law_title": "地方道路公社法施行令",
+  "law_title_kana": "ちほうどうろこうしゃほうしこうれい",
+  "abbrev": null,
+  "category": "道路",
+  "updated": "2026-12-08T10:19:52+09:00",
+  "amendment_promulgate_date": "2026-11-20",
+  "amendment_enforcement_date": "2026-11-24",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "508CO0000000355",
+  "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+  "amendment_law_num": "令和八年政令第三百五十五号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "345CO0000000202_20261124_508CO0000000355",
+   "amendment_promulgate_date": "2026-11-20",
+   "amendment_enforcement_date": "2026-11-24",
+   "amendment_law_id": "508CO0000000355",
+   "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "令和八年政令第三百五十五号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "345CO0000000202_20250401_506CO0000000172",
+   "amendment_promulgate_date": "2024-04-19",
+   "amendment_enforcement_date": "2025-04-01",
+   "amendment_law_id": "506CO0000000172",
+   "amendment_law_title": "脱炭素社会の実現に資するための建築物のエネルギー消費性能の向上に関する法律等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
+   "amendment_law_num": "令和六年政令第百七十二号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "345CO0000000202_20240401_505CO0000000280",
+   "amendment_promulgate_date": "2023-09-13",
+   "amendment_enforcement_date": "2024-04-01",
+   "amendment_law_id": "505CO0000000280",
+   "amendment_law_title": "脱炭素社会の実現に資するための建築物のエネルギー消費性能の向上に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令",
+   "amendment_law_num": "令和五年政令第二百八十号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "345CO0000000202_20221101_504CO0000000335",
+   "amendment_promulgate_date": "2022-10-28",
+   "amendment_enforcement_date": "2022-11-01",
+   "amendment_law_id": "504CO0000000335",
+   "amendment_law_title": "所有者不明土地の利用の円滑化等に関する特別措置法の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "令和四年政令第三百三十五号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "345CO0000000202_20220901_504CO0000000249",
+   "amendment_promulgate_date": "2022-07-21",
+   "amendment_enforcement_date": "2022-09-01",
+   "amendment_law_id": "504CO0000000249",
+   "amendment_law_title": "会社法の一部を改正する法律及び会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の一部の施行に伴う法務省関係政令の整備に関する政令",
+   "amendment_law_num": "令和四年政令第二百四十九号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "345CO0000000202_20211101_503CO0000000296",
+   "amendment_promulgate_date": "2021-10-29",
+   "amendment_enforcement_date": "2021-11-01",
+   "amendment_law_id": "503CO0000000296",
+   "amendment_law_title": "特定都市河川浸水被害対策法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
+   "amendment_law_num": "令和三年政令第二百九十六号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "345CO0000000202_20210701_503CO0000000179",
+   "amendment_promulgate_date": "2021-06-23",
+   "amendment_enforcement_date": "2021-07-01",
+   "amendment_law_id": "503CO0000000179",
+   "amendment_law_title": "海上交通安全法等の一部を改正する法律の施行に伴う関係政令の整理に関する政令",
+   "amendment_law_num": "令和三年政令第百七十九号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "345CO0000000202_20200907_502CO0000000268",
+   "amendment_promulgate_date": "2020-09-04",
+   "amendment_enforcement_date": "2020-09-07",
+   "amendment_law_id": "502CO0000000268",
+   "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
+   "amendment_law_num": "令和二年政令第二百六十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "345CO0000000202_20191116_501CO0000000150",
+   "amendment_promulgate_date": "2019-11-07",
+   "amendment_enforcement_date": "2019-11-16",
+   "amendment_law_id": "501CO0000000150",
+   "amendment_law_title": "建築物のエネルギー消費性能の向上に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "令和元年政令第百五十号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "345CO0000000202_20190625_501CO0000000030",
+   "amendment_promulgate_date": "2019-06-19",
+   "amendment_enforcement_date": "2019-06-25",
+   "amendment_law_id": "501CO0000000030",
+   "amendment_law_title": "建築基準法の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
+   "amendment_law_num": "令和元年政令第三十号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "345CO0000000202_20181115_430CO0000000308",
+   "amendment_promulgate_date": "2018-11-09",
+   "amendment_enforcement_date": "2018-11-15",
+   "amendment_law_id": "430CO0000000308",
+   "amendment_law_title": "所有者不明土地の利用の円滑化等に関する特別措置法施行令",
+   "amendment_law_num": "平成三十年政令第三百八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "345CO0000000202_20180601_430CO0000000019",
+   "amendment_promulgate_date": "2018-01-31",
+   "amendment_enforcement_date": "2018-06-01",
+   "amendment_law_id": "430CO0000000019",
+   "amendment_law_title": "絶滅のおそれのある野生動植物の種の保存に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "平成三十年政令第十九号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "345CO0000000202_20180401_429CO0000000156",
+   "amendment_promulgate_date": "2017-06-14",
+   "amendment_enforcement_date": "2018-04-01",
+   "amendment_enforcement_comment": "",
+   "amendment_law_id": "429CO0000000156",
+   "amendment_law_title": "都市緑地法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
+   "amendment_law_num": "平成二十九年政令第百五十六号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "345CO0000000202_20180131_429CO0000000266",
+   "amendment_promulgate_date": "2017-10-25",
+   "amendment_enforcement_date": "2018-01-31",
+   "amendment_law_id": "429CO0000000266",
+   "amendment_law_title": "海上交通安全法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "平成二十九年政令第二百六十六号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "345CO0000000202_20170708_429CO0000000188",
+   "amendment_promulgate_date": "2017-07-07",
+   "amendment_enforcement_date": "2017-07-08",
+   "amendment_enforcement_comment": "",
+   "amendment_law_id": "429CO0000000188",
+   "amendment_law_title": "港湾法の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
+   "amendment_law_num": "平成二十九年政令第百八十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "345CO0000000202_20170401_428CO0000000364",
+   "amendment_promulgate_date": "2016-11-30",
+   "amendment_enforcement_date": "2017-04-01",
+   "amendment_enforcement_comment": "",
+   "amendment_law_id": "428CO0000000364",
+   "amendment_law_title": "建築物のエネルギー消費性能の向上に関する法律の一部の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "平成二十八年政令第三百六十四号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [],
+ "article1": null,
+ "_meta": {
+  "first_seen": "1970-06-29",
+  "fetched_at": "2026-12-08",
+  "updated": "2026-12-08T10:19:52+09:00"
+ }
+}

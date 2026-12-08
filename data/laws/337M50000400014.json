@@ -10,20 +10,20 @@
   "promulgation_date": "1962-03-27"
  },
  "revision_info": {
-  "law_revision_id": "337M50000400014_20260101_507M60000400082",
+  "law_revision_id": "337M50000400014_20261120_508M60000400084",
   "law_type": "MinisterialOrdinance",
   "law_title": "中小企業信用保険法施行規則",
   "law_title_kana": "ちゅうしょうきぎょうしんようほけんほうしこうきそく",
   "abbrev": null,
   "category": "産業通則",
-  "updated": "2026-01-21T00:12:07+09:00",
-  "amendment_promulgate_date": "2025-12-26",
-  "amendment_enforcement_date": "2026-01-01",
+  "updated": "2026-12-08T10:33:35+09:00",
+  "amendment_promulgate_date": "2026-11-20",
+  "amendment_enforcement_date": "2026-11-20",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "507M60000400082",
-  "amendment_law_title": "中小企業信用保険法施行規則等の一部を改正する省令",
-  "amendment_law_num": "令和七年経済産業省令第八十二号",
+  "amendment_law_id": "508M60000400084",
+  "amendment_law_title": "中小企業信用保険法施行規則の一部を改正する省令",
+  "amendment_law_num": "令和八年経済産業省令第八十四号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "337M50000400014_20261120_508M60000400084",
+   "amendment_promulgate_date": "2026-11-20",
+   "amendment_enforcement_date": "2026-11-20",
+   "amendment_law_id": "508M60000400084",
+   "amendment_law_title": "中小企業信用保険法施行規則の一部を改正する省令",
+   "amendment_law_num": "令和八年経済産業省令第八十四号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "337M50000400014_20260101_507M60000400082",
    "amendment_promulgate_date": "2025-12-26",
    "amendment_enforcement_date": "2026-01-01",
@@ -39,7 +49,7 @@
    "amendment_law_title": "中小企業信用保険法施行規則等の一部を改正する省令",
    "amendment_law_num": "令和七年経済産業省令第八十二号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "337M50000400014_20250804_507M60000400058",
@@ -272,16 +282,10 @@
   }
  ],
  "toc": [],
- "article1": {
-  "caption": "（法第二条第四項第一号ロの経済産業省令で定める場合）",
-  "title": "第一条",
-  "paragraphs": [
-   "中小企業信用保険法（昭和二十五年法律第二百六十四号。以下「法」という。）第二条第四項第一号ロの経済産業省令で定める場合は、次の各号のいずれかに該当する場合とする。"
-  ]
- },
+ "article1": null,
  "_meta": {
   "first_seen": "1962-03-27",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-01-21T00:12:07+09:00"
+  "fetched_at": "2026-12-08",
+  "updated": "2026-12-08T10:33:35+09:00"
  }
 }

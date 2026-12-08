@@ -1,0 +1,222 @@
+{
+ "law_info": {
+  "law_type": "CabinetOrder",
+  "law_id": "414CO0000000190",
+  "law_num": "平成十四年政令第百九十号",
+  "law_num_era": "Heisei",
+  "law_num_year": 14,
+  "law_num_type": "CabinetOrder",
+  "law_num_num": "190",
+  "promulgation_date": "2002-05-31"
+ },
+ "revision_info": {
+  "law_revision_id": "414CO0000000190_20261124_508CO0000000355",
+  "law_type": "CabinetOrder",
+  "law_title": "都市再生特別措置法施行令",
+  "law_title_kana": "としさいせいとくべつそちほうしこうれい",
+  "abbrev": null,
+  "category": "都市計画",
+  "updated": "2026-12-08T09:58:06+09:00",
+  "amendment_promulgate_date": "2026-11-20",
+  "amendment_enforcement_date": "2026-11-24",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "508CO0000000355",
+  "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+  "amendment_law_num": "令和八年政令第三百五十五号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "414CO0000000190_20261124_508CO0000000355",
+   "amendment_promulgate_date": "2026-11-20",
+   "amendment_enforcement_date": "2026-11-24",
+   "amendment_law_id": "508CO0000000355",
+   "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "令和八年政令第三百五十五号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "414CO0000000190_20250416_507CO0000000179",
+   "amendment_promulgate_date": "2025-04-16",
+   "amendment_enforcement_date": "2025-04-16",
+   "amendment_law_id": "507CO0000000179",
+   "amendment_law_title": "道路法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令",
+   "amendment_law_num": "令和七年政令第百七十九号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414CO0000000190_20250401_507CO0000000155",
+   "amendment_promulgate_date": "2025-04-01",
+   "amendment_enforcement_date": "2025-04-01",
+   "amendment_law_id": "507CO0000000155",
+   "amendment_law_title": "都市再生特別措置法施行令の一部を改正する政令",
+   "amendment_law_num": "令和七年政令第百五十五号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414CO0000000190_20241108_506CO0000000339",
+   "amendment_promulgate_date": "2024-11-01",
+   "amendment_enforcement_date": "2024-11-08",
+   "amendment_law_id": "506CO0000000339",
+   "amendment_law_title": "都市緑地法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "令和六年政令第三百三十九号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414CO0000000190_20230526_504CO0000000393",
+   "amendment_promulgate_date": "2022-12-23",
+   "amendment_enforcement_date": "2023-05-26",
+   "amendment_law_id": "504CO0000000393",
+   "amendment_law_title": "宅地造成等規制法の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "令和四年政令第三百九十三号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414CO0000000190_20230401_505CO0000000098",
+   "amendment_promulgate_date": "2023-03-30",
+   "amendment_enforcement_date": "2023-04-01",
+   "amendment_law_id": "505CO0000000098",
+   "amendment_law_title": "都市再生特別措置法施行令の一部を改正する政令",
+   "amendment_law_num": "令和五年政令第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414CO0000000190_20220401_504CO0000000097",
+   "amendment_promulgate_date": "2022-03-25",
+   "amendment_enforcement_date": "2022-04-01",
+   "amendment_law_id": "504CO0000000097",
+   "amendment_law_title": "都市再生特別措置法施行令の一部を改正する政令",
+   "amendment_law_num": "令和四年政令第九十七号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414CO0000000190_20220401_502CO0000000337",
+   "amendment_promulgate_date": "2020-11-27",
+   "amendment_enforcement_date": "2022-04-01",
+   "amendment_law_id": "502CO0000000337",
+   "amendment_law_title": "都市再生特別措置法施行令及び都市計画法施行令の一部を改正する政令",
+   "amendment_law_num": "令和二年政令第三百三十七号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414CO0000000190_20211101_503CO0000000296",
+   "amendment_promulgate_date": "2021-10-29",
+   "amendment_enforcement_date": "2021-11-01",
+   "amendment_law_id": "503CO0000000296",
+   "amendment_law_title": "特定都市河川浸水被害対策法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
+   "amendment_law_num": "令和三年政令第二百九十六号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414CO0000000190_20211001_502CO0000000314",
+   "amendment_promulgate_date": "2020-10-23",
+   "amendment_enforcement_date": "2021-10-01",
+   "amendment_law_id": "502CO0000000314",
+   "amendment_law_title": "都市再生特別措置法施行令の一部を改正する政令",
+   "amendment_law_num": "令和二年政令第三百十四号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414CO0000000190_20210925_503CO0000000261",
+   "amendment_promulgate_date": "2021-09-24",
+   "amendment_enforcement_date": "2021-09-25",
+   "amendment_law_id": "503CO0000000261",
+   "amendment_law_title": "踏切道改良促進法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令",
+   "amendment_law_num": "令和三年政令第二百六十一号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414CO0000000190_20201125_502CO0000000329",
+   "amendment_promulgate_date": "2020-11-20",
+   "amendment_enforcement_date": "2020-11-25",
+   "amendment_law_id": "502CO0000000329",
+   "amendment_law_title": "道路法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "令和二年政令第三百二十九号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414CO0000000190_20200907_502CO0000000268",
+   "amendment_promulgate_date": "2020-09-04",
+   "amendment_enforcement_date": "2020-09-07",
+   "amendment_law_id": "502CO0000000268",
+   "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
+   "amendment_law_num": "令和二年政令第二百六十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414CO0000000190_20190401_431CO0000000091",
+   "amendment_promulgate_date": "2019-03-29",
+   "amendment_enforcement_date": "2019-04-01",
+   "amendment_law_id": "431CO0000000091",
+   "amendment_law_title": "都市再生特別措置法施行令の一部を改正する政令",
+   "amendment_law_num": "平成三十一年政令第九十一号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414CO0000000190_20180930_430CO0000000280",
+   "amendment_promulgate_date": "2018-09-28",
+   "amendment_enforcement_date": "2018-09-30",
+   "amendment_law_id": "430CO0000000280",
+   "amendment_law_title": "道路法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "平成三十年政令第二百八十号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414CO0000000190_20180715_430CO0000000202",
+   "amendment_promulgate_date": "2018-07-11",
+   "amendment_enforcement_date": "2018-07-15",
+   "amendment_law_id": "430CO0000000202",
+   "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "平成三十年政令第二百二号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414CO0000000190_20170615_429CO0000000156",
+   "amendment_promulgate_date": "2017-06-14",
+   "amendment_enforcement_date": "2017-06-15",
+   "amendment_law_id": "429CO0000000156",
+   "amendment_law_title": "都市緑地法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
+   "amendment_law_num": "平成二十九年政令第百五十六号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414CO0000000190_20160901_428CO0000000288",
+   "amendment_promulgate_date": "2016-08-29",
+   "amendment_enforcement_date": "2016-09-01",
+   "amendment_law_id": "428CO0000000288",
+   "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "平成二十八年政令第二百八十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [],
+ "article1": null,
+ "_meta": {
+  "first_seen": "2002-05-31",
+  "fetched_at": "2026-12-08",
+  "updated": "2026-12-08T09:58:06+09:00"
+ }
+}

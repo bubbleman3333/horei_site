@@ -1,0 +1,82 @@
+{
+ "law_info": {
+  "law_type": "CabinetOrder",
+  "law_id": "423CO0000000167",
+  "law_num": "平成二十三年政令第百六十七号",
+  "law_num_era": "Heisei",
+  "law_num_year": 23,
+  "law_num_type": "CabinetOrder",
+  "law_num_num": "167",
+  "promulgation_date": "2011-06-10"
+ },
+ "revision_info": {
+  "law_revision_id": "423CO0000000167_20261124_508CO0000000355",
+  "law_type": "CabinetOrder",
+  "law_title": "独立行政法人高齢・障害・求職者雇用支援機構法施行令",
+  "law_title_kana": "どくりつぎょうせいほうじんこうれいしょうがいきゅうしょくしゃこようしえんきこうほうしこうれい",
+  "abbrev": null,
+  "category": "行政組織",
+  "updated": "2026-12-08T09:56:31+09:00",
+  "amendment_promulgate_date": "2026-11-20",
+  "amendment_enforcement_date": "2026-11-24",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "508CO0000000355",
+  "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+  "amendment_law_num": "令和八年政令第三百五十五号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "423CO0000000167_20261124_508CO0000000355",
+   "amendment_promulgate_date": "2026-11-20",
+   "amendment_enforcement_date": "2026-11-24",
+   "amendment_law_id": "508CO0000000355",
+   "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "令和八年政令第三百五十五号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "423CO0000000167_20200907_502CO0000000268",
+   "amendment_promulgate_date": "2020-09-04",
+   "amendment_enforcement_date": "2020-09-07",
+   "amendment_law_id": "502CO0000000268",
+   "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
+   "amendment_law_num": "令和二年政令第二百六十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "423CO0000000167_20190401_431CO0000000083",
+   "amendment_promulgate_date": "2019-03-29",
+   "amendment_enforcement_date": "2019-04-01",
+   "amendment_law_id": "431CO0000000083",
+   "amendment_law_title": "厚生労働省組織令の一部を改正する政令",
+   "amendment_law_num": "平成三十一年政令第八十三号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "423CO0000000167_20150401_427CO0000000074",
+   "amendment_promulgate_date": "2015-03-18",
+   "amendment_enforcement_date": "2015-04-01",
+   "amendment_law_id": "427CO0000000074",
+   "amendment_law_title": "独立行政法人通則法の一部を改正する法律及び独立行政法人通則法の一部を改正する法律の施行に伴う関係法律の整備に関する法律の施行に伴う関係政令の整備等及び経過措置に関する政令　抄",
+   "amendment_law_num": "平成二十七年政令第七十四号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [],
+ "article1": null,
+ "_meta": {
+  "first_seen": "2011-06-10",
+  "fetched_at": "2026-12-08",
+  "updated": "2026-12-08T09:56:31+09:00"
+ }
+}

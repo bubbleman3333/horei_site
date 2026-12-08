@@ -1,0 +1,63 @@
+{
+ "law_info": {
+  "law_type": "CabinetOrder",
+  "law_id": "404CO0000000266",
+  "law_num": "平成四年政令第二百六十六号",
+  "law_num_era": "Heisei",
+  "law_num_year": 4,
+  "law_num_type": "CabinetOrder",
+  "law_num_num": "266",
+  "promulgation_date": "1992-07-31"
+ },
+ "revision_info": {
+  "law_revision_id": "404CO0000000266_20261124_508CO0000000355",
+  "law_type": "CabinetOrder",
+  "law_title": "地方拠点都市地域の整備及び産業業務施設の再配置の促進に関する法律施行令",
+  "law_title_kana": "ちほうきょてんとしちいきのせいびおよびさんぎょうぎょうむしせつのさいはいちのそくしんにかんするほうりつせこうれい",
+  "abbrev": "地方拠点都市法施行令,地方拠点法施行令",
+  "category": "都市計画",
+  "updated": "2026-12-08T09:58:30+09:00",
+  "amendment_promulgate_date": "2026-11-20",
+  "amendment_enforcement_date": "2026-11-24",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "508CO0000000355",
+  "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+  "amendment_law_num": "令和八年政令第三百五十五号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "404CO0000000266_20261124_508CO0000000355",
+   "amendment_promulgate_date": "2026-11-20",
+   "amendment_enforcement_date": "2026-11-24",
+   "amendment_law_id": "508CO0000000355",
+   "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "令和八年政令第三百五十五号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "404CO0000000266_20170401_428CO0000000364",
+   "amendment_promulgate_date": "2016-11-30",
+   "amendment_enforcement_date": "2017-04-01",
+   "amendment_enforcement_comment": "",
+   "amendment_law_id": "428CO0000000364",
+   "amendment_law_title": "建築物のエネルギー消費性能の向上に関する法律の一部の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "平成二十八年政令第三百六十四号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [],
+ "article1": null,
+ "_meta": {
+  "first_seen": "1992-07-31",
+  "fetched_at": "2026-12-08",
+  "updated": "2026-12-08T09:58:30+09:00"
+ }
+}

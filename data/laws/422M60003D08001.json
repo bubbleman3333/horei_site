@@ -10,20 +10,20 @@
   "promulgation_date": "2010-09-03"
  },
  "revision_info": {
-  "law_revision_id": "422M60003D08001_20260617_508M60003D08001",
+  "law_revision_id": "422M60003D08001_20261122_508M60003D08002",
   "law_type": "MinisterialOrdinance",
   "law_title": "化学物質の審査及び製造等の規制に関する法律施行令附則第四項の表ＰＦＯＳ又はその塩の項等に規定する消火器、消火器用消火薬剤及び泡消火薬剤に関する技術上の基準を定める省令",
   "law_title_kana": "かがくぶっしつのしんさおよびせいぞうとうのきせいにかんするほうりつしこうれいふそくだいよんこうのひょうぴーえふおーえすまたはそのしおのこうとうにきていするしょうかきしょうかきようしょうかやくざいおよびあわしょうかやくざいにかんするぎじゅつじょうのきじゅんをさだめるしょうれい",
   "abbrev": null,
   "category": "工業",
-  "updated": "2026-06-29T10:45:11+09:00",
-  "amendment_promulgate_date": "2026-06-12",
-  "amendment_enforcement_date": "2026-06-17",
+  "updated": "2026-12-08T10:34:51+09:00",
+  "amendment_promulgate_date": "2026-11-20",
+  "amendment_enforcement_date": "2026-11-22",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508M60003D08001",
-  "amendment_law_title": "化学物質の審査及び製造等の規制に関する法律施行令附則第四項の表ＰＦＯＳ又はその塩の項、ＰＦＯＡ若しくはその異性体又はこれらの塩の項、ペルフルオロオクタン酸関連物質の項又はＰＦＨｘＳ若しくはその異性体又はこれらの塩の項に規定する消火器、消火器用消火薬剤及び泡消火薬剤に関する技術上の基準を定める省令の一部を改正する省令",
-  "amendment_law_num": "令和八年総務省・厚生労働省・経済産業省・国土交通省・環境省・防衛省令第一号",
+  "amendment_law_id": "508M60003D08002",
+  "amendment_law_title": "化学物質の審査及び製造等の規制に関する法律施行令附則第四項の表ＰＦＯＳ又はその塩の項等に規定する消火器、消火器用消火薬剤及び泡消火薬剤に関する技術上の基準を定める省令の一部を改正する省令",
+  "amendment_law_num": "令和八年総務省・厚生労働省・経済産業省・国土交通省・環境省・防衛省令第二号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "422M60003D08001_20261122_508M60003D08002",
+   "amendment_promulgate_date": "2026-11-20",
+   "amendment_enforcement_date": "2026-11-22",
+   "amendment_law_id": "508M60003D08002",
+   "amendment_law_title": "化学物質の審査及び製造等の規制に関する法律施行令附則第四項の表ＰＦＯＳ又はその塩の項等に規定する消火器、消火器用消火薬剤及び泡消火薬剤に関する技術上の基準を定める省令の一部を改正する省令",
+   "amendment_law_num": "令和八年総務省・厚生労働省・経済産業省・国土交通省・環境省・防衛省令第二号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "422M60003D08001_20260617_508M60003D08001",
    "amendment_promulgate_date": "2026-06-12",
    "amendment_enforcement_date": "2026-06-17",
@@ -39,7 +49,7 @@
    "amendment_law_title": "化学物質の審査及び製造等の規制に関する法律施行令附則第四項の表ＰＦＯＳ又はその塩の項、ＰＦＯＡ若しくはその異性体又はこれらの塩の項、ペルフルオロオクタン酸関連物質の項又はＰＦＨｘＳ若しくはその異性体又はこれらの塩の項に規定する消火器、消火器用消火薬剤及び泡消火薬剤に関する技術上の基準を定める省令の一部を改正する省令",
    "amendment_law_num": "令和八年総務省・厚生労働省・経済産業省・国土交通省・環境省・防衛省令第一号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "422M60003D08001_20250110_506M60003D08002",
@@ -92,16 +102,10 @@
   }
  ],
  "toc": [],
- "article1": {
-  "caption": "（定義）",
-  "title": "第一条",
-  "paragraphs": [
-   "この省令において、次の各号に掲げる用語の意義は、当該各号に定めるところによる。"
-  ]
- },
+ "article1": null,
  "_meta": {
   "first_seen": "2010-09-03",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-06-29T10:45:11+09:00"
+  "fetched_at": "2026-12-08",
+  "updated": "2026-12-08T10:34:51+09:00"
  }
 }

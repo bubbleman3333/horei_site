@@ -10,20 +10,20 @@
   "promulgation_date": "2014-01-17"
  },
  "revision_info": {
-  "law_revision_id": "426M60000400001_20260731_508M60000400063",
+  "law_revision_id": "426M60000400001_20261120_508M60000400083",
   "law_type": "MinisterialOrdinance",
   "law_title": "経済産業省関係産業競争力強化法施行規則",
   "law_title_kana": "けいざいさんぎょうしょうかんけいさんぎょうきょうそうりょくきょうかほうしこうきそく",
   "abbrev": null,
   "category": "産業通則",
-  "updated": "2026-11-30T14:07:16+09:00",
-  "amendment_promulgate_date": "2026-07-31",
-  "amendment_enforcement_date": "2026-07-31",
+  "updated": "2026-12-08T10:29:38+09:00",
+  "amendment_promulgate_date": "2026-11-19",
+  "amendment_enforcement_date": "2026-11-20",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508M60000400063",
-  "amendment_law_title": "経済産業省関係産業競争力強化法施行規則及び株式会社東日本大震災事業者再生支援機構法第五十九条第一項の要件を定める省令の一部を改正する省令",
-  "amendment_law_num": "令和八年経済産業省令第六十三号",
+  "amendment_law_id": "508M60000400083",
+  "amendment_law_title": "経済産業省関係産業競争力強化法施行規則の一部を改正する省令",
+  "amendment_law_num": "令和八年経済産業省令第八十三号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "426M60000400001_20261120_508M60000400083",
+   "amendment_promulgate_date": "2026-11-19",
+   "amendment_enforcement_date": "2026-11-20",
+   "amendment_law_id": "508M60000400083",
+   "amendment_law_title": "経済産業省関係産業競争力強化法施行規則の一部を改正する省令",
+   "amendment_law_num": "令和八年経済産業省令第八十三号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "426M60000400001_20260731_508M60000400063",
    "amendment_promulgate_date": "2026-07-31",
    "amendment_enforcement_date": "2026-07-31",
@@ -39,7 +49,7 @@
    "amendment_law_title": "経済産業省関係産業競争力強化法施行規則及び株式会社東日本大震災事業者再生支援機構法第五十九条第一項の要件を定める省令の一部を改正する省令",
    "amendment_law_num": "令和八年経済産業省令第六十三号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "426M60000400001_20260525_508M60000400053",
@@ -311,23 +321,11 @@
    "current_revision_status": "PreviousEnforced"
   }
  ],
- "toc": [
-  "第一章　総則",
-  "第二章　産業活動における新陳代謝の活性化",
-  "第三章　株式会社産業革新投資機構による特定事業活動の支援等",
-  "第四章　中小企業の活力の再生",
-  "第五章　雑則"
- ],
- "article1": {
-  "caption": "（用語の定義）",
-  "title": "第一条",
-  "paragraphs": [
-   "この省令において使用する用語は、産業競争力強化法（以下「法」という。）及び産業競争力強化法施行令（次章第四節及び第六十五条において「令」という。）において使用する用語の例による。"
-  ]
- },
+ "toc": [],
+ "article1": null,
  "_meta": {
   "first_seen": "2014-01-17",
-  "fetched_at": "2026-12-01",
-  "updated": "2026-11-30T14:07:16+09:00"
+  "fetched_at": "2026-12-08",
+  "updated": "2026-12-08T10:29:38+09:00"
  }
 }

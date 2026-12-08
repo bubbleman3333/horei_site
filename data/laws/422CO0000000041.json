@@ -10,20 +10,20 @@
   "promulgation_date": "2010-03-25"
  },
  "revision_info": {
-  "law_revision_id": "422CO0000000041_20260401_508CO0000000066",
+  "law_revision_id": "422CO0000000041_20261124_508CO0000000355",
   "law_type": "CabinetOrder",
   "law_title": "高度専門医療に関する研究等を行う国立研究開発法人に関する法律施行令",
   "law_title_kana": "こうどせんもんいりょうにかんするけんきゅうとうをおこなうこくりつけんきゅうかいはつほうじんにかんするほうりつしこうれい",
   "abbrev": null,
   "category": "行政組織",
-  "updated": "2026-04-14T09:35:12+09:00",
-  "amendment_promulgate_date": "2026-03-27",
-  "amendment_enforcement_date": "2026-04-01",
+  "updated": "2026-12-08T09:56:15+09:00",
+  "amendment_promulgate_date": "2026-11-20",
+  "amendment_enforcement_date": "2026-11-24",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508CO0000000066",
-  "amendment_law_title": "医療法施行令等の一部を改正する政令",
-  "amendment_law_num": "令和八年政令第六十六号",
+  "amendment_law_id": "508CO0000000355",
+  "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+  "amendment_law_num": "令和八年政令第三百五十五号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "422CO0000000041_20261124_508CO0000000355",
+   "amendment_promulgate_date": "2026-11-20",
+   "amendment_enforcement_date": "2026-11-24",
+   "amendment_law_id": "508CO0000000355",
+   "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "令和八年政令第三百五十五号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "422CO0000000041_20260401_508CO0000000066",
    "amendment_promulgate_date": "2026-03-27",
    "amendment_enforcement_date": "2026-04-01",
@@ -39,7 +49,7 @@
    "amendment_law_title": "医療法施行令等の一部を改正する政令",
    "amendment_law_num": "令和八年政令第六十六号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "422CO0000000041_20240401_506CO0000000041",
@@ -154,17 +164,10 @@
   }
  ],
  "toc": [],
- "article1": {
-  "caption": "（教育公務員及び研究公務員の範囲）",
-  "title": "第一条",
-  "paragraphs": [
-   "高度専門医療に関する研究等を行う国立研究開発法人に関する法律（平成二十年法律第九十三号。以下「法」という。）第八条の政令で定める教育公務員は、学校教育法（昭和二十二年法律第二十六号）の規定による公立の大学の学長、副学長、学部長、教授、准教授、助教又は講師の職にある者（当該大学においてその他の職を兼ねる者を含む。）とする。",
-   "法第八条の政令で定める研究公務員は、科学技術・イノベーション創出の活性化に関する法律（平成二十年法律第六十三号）第二条第八項に規定する試験研究機関等に勤務する国家公務員であって、一般職の職員の給与に関する法律（昭和二十五年法律第九十五号）の適用を受けるもののうち、研究職俸給表の適用を受ける職員でその属する職務の級が三級以上の級であるもの及び指定職俸給表の適用を受ける職員とする。"
-  ]
- },
+ "article1": null,
  "_meta": {
   "first_seen": "2010-03-25",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-04-14T09:35:12+09:00"
+  "fetched_at": "2026-12-08",
+  "updated": "2026-12-08T09:56:15+09:00"
  }
 }

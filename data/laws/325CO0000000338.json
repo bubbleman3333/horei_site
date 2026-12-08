@@ -10,20 +10,20 @@
   "promulgation_date": "1950-11-16"
  },
  "revision_info": {
-  "law_revision_id": "325CO0000000338_20261101_508CO0000000284",
+  "law_revision_id": "325CO0000000338_20261124_508CO0000000355",
   "law_type": "CabinetOrder",
   "law_title": "建築基準法施行令",
   "law_title_kana": "けんちくきじゅんほうしこうれい",
   "abbrev": "建基法施行令",
   "category": "建築・住宅",
-  "updated": "2026-11-01T00:08:20+09:00",
-  "amendment_promulgate_date": "2026-09-16",
-  "amendment_enforcement_date": "2026-11-01",
+  "updated": "2026-12-08T10:20:44+09:00",
+  "amendment_promulgate_date": "2026-11-20",
+  "amendment_enforcement_date": "2026-11-24",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508CO0000000284",
-  "amendment_law_title": "建築基準法施行令の一部を改正する政令",
-  "amendment_law_num": "令和八年政令第二百八十四号",
+  "amendment_law_id": "508CO0000000355",
+  "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+  "amendment_law_num": "令和八年政令第三百五十五号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "325CO0000000338_20261124_508CO0000000355",
+   "amendment_promulgate_date": "2026-11-20",
+   "amendment_enforcement_date": "2026-11-24",
+   "amendment_law_id": "508CO0000000355",
+   "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "令和八年政令第三百五十五号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "325CO0000000338_20261101_508CO0000000284",
    "amendment_promulgate_date": "2026-09-16",
    "amendment_enforcement_date": "2026-11-01",
@@ -39,7 +49,7 @@
    "amendment_law_title": "建築基準法施行令の一部を改正する政令",
    "amendment_law_num": "令和八年政令第二百八十四号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "325CO0000000338_20251201_507CO0000000377",
@@ -312,41 +322,11 @@
    "current_revision_status": "PreviousEnforced"
   }
  ],
- "toc": [
-  "第一章　総則",
-  "第二章　一般構造",
-  "第三章　構造強度",
-  "第四章　耐火構造、準耐火構造、防火構造、防火区画等",
-  "第五章　避難施設等",
-  "第五章の二　特殊建築物等の内装",
-  "第五章の三　避難上の安全の検証",
-  "第五章の四　建築設備等",
-  "第六章　建築物の用途",
-  "第七章　建築物の各部分の高さ等",
-  "第七章の二　防火地域又は準防火地域内の建築物",
-  "第七章の二の二　特定防災街区整備地区内の建築物",
-  "第七章の三　地区計画等の区域",
-  "第七章の四　都市計画区域及び準都市計画区域以外の区域内の建築物の敷地及び構造",
-  "第七章の五　型式適合認定等",
-  "第七章の六　指定確認検査機関等",
-  "第七章の七　建築基準適合判定資格者等の登録手数料",
-  "第七章の八　工事現場の危害の防止",
-  "第七章の九　簡易な構造の建築物に対する制限の緩和",
-  "第七章の十　一の敷地とみなすこと等による制限の緩和",
-  "第八章　既存の建築物に対する制限の緩和等",
-  "第九章　工作物",
-  "第十章　雑則"
- ],
- "article1": {
-  "caption": "（用語の定義）",
-  "title": "第一条",
-  "paragraphs": [
-   "この政令において次の各号に掲げる用語の意義は、それぞれ当該各号に定めるところによる。"
-  ]
- },
+ "toc": [],
+ "article1": null,
  "_meta": {
   "first_seen": "1950-11-16",
-  "fetched_at": "2026-11-01",
-  "updated": "2026-11-01T00:08:20+09:00"
+  "fetched_at": "2026-12-08",
+  "updated": "2026-12-08T10:20:44+09:00"
  }
 }
