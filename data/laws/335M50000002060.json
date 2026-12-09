@@ -42,12 +42,32 @@
    "current_revision_status": "UnEnforced"
   },
   {
+   "law_revision_id": "335M50000002060_20270601_508M60000002096",
+   "amendment_promulgate_date": "2026-11-20",
+   "amendment_enforcement_date": "2027-06-01",
+   "amendment_law_id": "508M60000002096",
+   "amendment_law_title": "道路交通法施行規則の一部を改正する内閣府令",
+   "amendment_law_num": "令和八年内閣府令第九十六号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
    "law_revision_id": "335M50000002060_20270401_506M60000002060",
    "amendment_promulgate_date": "2024-06-26",
    "amendment_enforcement_date": "2027-04-01",
    "amendment_law_id": "506M60000002060",
    "amendment_law_title": "道路交通法施行規則の一部を改正する内閣府令",
    "amendment_law_num": "令和六年内閣府令第六十号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "335M50000002060_20270201_508M60000002096",
+   "amendment_promulgate_date": "2026-11-20",
+   "amendment_enforcement_date": "2027-02-01",
+   "amendment_law_id": "508M60000002096",
+   "amendment_law_title": "道路交通法施行規則の一部を改正する内閣府令",
+   "amendment_law_num": "令和八年内閣府令第九十六号",
    "amendment_type": "3",
    "current_revision_status": "UnEnforced"
   },
@@ -414,26 +434,6 @@
    "amendment_law_num": "平成三十年内閣府令第三十号",
    "amendment_type": "3",
    "current_revision_status": "PreviousEnforced"
-  },
-  {
-   "law_revision_id": "335M50000002060_20180611_430M60000002030",
-   "amendment_promulgate_date": "2018-06-11",
-   "amendment_enforcement_date": "2018-06-11",
-   "amendment_law_id": "430M60000002030",
-   "amendment_law_title": "道路交通法施行規則の一部を改正する内閣府令",
-   "amendment_law_num": "平成三十年内閣府令第三十号",
-   "amendment_type": "3",
-   "current_revision_status": "PreviousEnforced"
-  },
-  {
-   "law_revision_id": "335M50000002060_20180401_430M60000002006",
-   "amendment_promulgate_date": "2018-03-23",
-   "amendment_enforcement_date": "2018-04-01",
-   "amendment_law_id": "430M60000002006",
-   "amendment_law_title": "道路交通法施行規則の一部を改正する内閣府令",
-   "amendment_law_num": "平成三十年内閣府令第六号",
-   "amendment_type": "3",
-   "current_revision_status": "PreviousEnforced"
   }
  ],
  "toc": [
@@ -466,7 +466,7 @@
  },
  "_meta": {
   "first_seen": "1960-12-03",
-  "fetched_at": "2026-09-22",
+  "fetched_at": "2026-12-09",
   "updated": "2026-09-01T00:15:19+09:00"
  }
 }

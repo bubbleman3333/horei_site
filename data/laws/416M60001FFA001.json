@@ -10,20 +10,20 @@
   "promulgation_date": "2004-03-26"
  },
  "revision_info": {
-  "law_revision_id": "416M60001FFA001_20261102_508M6208FFFB001",
+  "law_revision_id": "416M60001FFA001_20261124_508M6208FFFB002",
   "law_type": "MinisterialOrdinance",
   "law_title": "関係行政機関が所管する法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則",
   "law_title_kana": "かんけいぎょうせいきかんがしょかんするほうれいにかかるじょうほうつうしんぎじゅつをかつようしたぎょうせいのすいしんとうにかんするほうりつしこうきそく",
   "abbrev": null,
   "category": "行政手続",
-  "updated": "2026-11-18T09:22:12+09:00",
-  "amendment_promulgate_date": "2026-11-02",
-  "amendment_enforcement_date": "2026-11-02",
+  "updated": "2026-12-09T10:00:38+09:00",
+  "amendment_promulgate_date": "2026-11-24",
+  "amendment_enforcement_date": "2026-11-24",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508M6208FFFB001",
+  "amendment_law_id": "508M6208FFFB002",
   "amendment_law_title": "関係行政機関が所管する法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則の一部を改正する命令",
-  "amendment_law_num": "令和八年内閣官房・内閣府・デジタル庁・防災庁・カジノ管理委員会・総務省・法務省・外務省・財務省・文部科学省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省・原子力規制委員会・防衛省令第一号",
+  "amendment_law_num": "令和八年内閣官房・内閣府・デジタル庁・防災庁・カジノ管理委員会・総務省・法務省・外務省・財務省・文部科学省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省・原子力規制委員会・防衛省令第二号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "416M60001FFA001_20261124_508M6208FFFB002",
+   "amendment_promulgate_date": "2026-11-24",
+   "amendment_enforcement_date": "2026-11-24",
+   "amendment_law_id": "508M6208FFFB002",
+   "amendment_law_title": "関係行政機関が所管する法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則の一部を改正する命令",
+   "amendment_law_num": "令和八年内閣官房・内閣府・デジタル庁・防災庁・カジノ管理委員会・総務省・法務省・外務省・財務省・文部科学省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省・原子力規制委員会・防衛省令第二号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "416M60001FFA001_20261102_508M6208FFFB001",
    "amendment_promulgate_date": "2026-11-02",
    "amendment_enforcement_date": "2026-11-02",
@@ -39,7 +49,7 @@
    "amendment_law_title": "関係行政機関が所管する法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則の一部を改正する命令",
    "amendment_law_num": "令和八年内閣官房・内閣府・デジタル庁・防災庁・カジノ管理委員会・総務省・法務省・外務省・財務省・文部科学省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省・原子力規制委員会・防衛省令第一号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "416M60001FFA001_20231228_505M62087FFB001",
@@ -142,17 +152,10 @@
   }
  ],
  "toc": [],
- "article1": {
-  "caption": "（趣旨）",
-  "title": "第一条",
-  "paragraphs": [
-   "関係行政機関が所管する法令（告示を含む。以下同じ。）に基づく手続等及び複数の行政機関の所管に係る公益法人の設立若しくは監督に関する手続等を、情報通信技術を活用した行政の推進等に関する法律（平成十四年法律第百五十一号。以下「法」という。）第六条から第九条までの規定に基づき、電子情報処理組織を使用する方法その他の情報通信技術を利用する方法により行う場合については、他の法令、条例、地方公共団体の規則及び地方公共団体の機関の定める規則に特別の定めのある場合を除き、この規則の定めるところによる。",
-   "関係行政機関が所管する法令に基づく手続等及び複数の行政機関の所管に係る公益法人の設立若しくは監督に関する手続等（法第六条から第九条までの規定の適用を受けるものを除く。）を、電子情報処理組織を使用する方法その他の情報通信技術を利用する方法により行う場合については、他の法令、条例、地方公共団体の規則及び地方公共団体の機関の定める規則に特別の定めのある場合を除き、法及びこの規則の規定の例による。"
-  ]
- },
+ "article1": null,
  "_meta": {
   "first_seen": "2004-03-26",
-  "fetched_at": "2026-11-19",
-  "updated": "2026-11-18T09:22:12+09:00"
+  "fetched_at": "2026-12-09",
+  "updated": "2026-12-09T10:00:38+09:00"
  }
 }

@@ -10,20 +10,20 @@
   "promulgation_date": "2007-03-31"
  },
  "revision_info": {
-  "law_revision_id": "419AC0000000023_20261001_507AC0000000087",
+  "law_revision_id": "419AC0000000023_20261202_508AC0000000068",
   "law_type": "Act",
   "law_title": "特別会計に関する法律",
   "law_title_kana": "とくべつかいけいにかんするほうりつ",
   "abbrev": "特別会計法,特会法",
   "category": "財務通則",
-  "updated": "2026-10-01T05:42:26+09:00",
-  "amendment_promulgate_date": "2025-12-12",
-  "amendment_enforcement_date": "2026-10-01",
+  "updated": "2026-12-09T10:22:35+09:00",
+  "amendment_promulgate_date": "2026-07-24",
+  "amendment_enforcement_date": "2026-12-02",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "507AC0000000087",
-  "amendment_law_title": "医療法等の一部を改正する法律",
-  "amendment_law_num": "令和七年法律第八十七号",
+  "amendment_law_id": "508AC0000000068",
+  "amendment_law_title": "電気事業法の一部を改正する法律",
+  "amendment_law_num": "令和八年法律第六十八号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -56,18 +56,6 @@
    "current_revision_status": "UnEnforced"
   },
   {
-   "law_revision_id": "419AC0000000023_20270423_508AC0000000068",
-   "amendment_promulgate_date": "2026-07-24",
-   "amendment_enforcement_date": "2027-04-23",
-   "amendment_enforcement_comment": "公布の日から起算して九月を超えない範囲内において政令で定める日",
-   "amendment_scheduled_enforcement_date": "2027-04-23",
-   "amendment_law_id": "508AC0000000068",
-   "amendment_law_title": "電気事業法の一部を改正する法律",
-   "amendment_law_num": "令和八年法律第六十八号",
-   "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
-  },
-  {
    "law_revision_id": "419AC0000000023_20270401_508AC0000000055",
    "amendment_promulgate_date": "2026-07-15",
    "amendment_enforcement_date": "2027-04-01",
@@ -78,6 +66,16 @@
    "current_revision_status": "UnEnforced"
   },
   {
+   "law_revision_id": "419AC0000000023_20261202_508AC0000000068",
+   "amendment_promulgate_date": "2026-07-24",
+   "amendment_enforcement_date": "2026-12-02",
+   "amendment_law_id": "508AC0000000068",
+   "amendment_law_title": "電気事業法の一部を改正する法律",
+   "amendment_law_num": "令和八年法律第六十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "419AC0000000023_20261001_507AC0000000087",
    "amendment_promulgate_date": "2025-12-12",
    "amendment_enforcement_date": "2026-10-01",
@@ -85,7 +83,7 @@
    "amendment_law_title": "医療法等の一部を改正する法律",
    "amendment_law_num": "令和七年法律第八十七号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "419AC0000000023_20261001_506AC0000000047",
@@ -452,7 +450,7 @@
  },
  "_meta": {
   "first_seen": "2007-03-31",
-  "fetched_at": "2026-10-10",
-  "updated": "2026-10-01T05:42:26+09:00"
+  "fetched_at": "2026-12-09",
+  "updated": "2026-12-09T10:22:35+09:00"
  }
 }

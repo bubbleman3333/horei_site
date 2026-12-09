@@ -10,20 +10,20 @@
   "promulgation_date": "1969-08-25"
  },
  "revision_info": {
-  "law_revision_id": "344M50004000049_20260527_508M60000800058",
+  "law_revision_id": "344M50004000049_20261124_508M60000800088",
   "law_type": "MinisterialOrdinance",
   "law_title": "都市計画法施行規則",
   "law_title_kana": "としけいかくほうしこうきそく",
   "abbrev": "都計法施行規則",
   "category": "都市計画",
-  "updated": "2026-06-05T16:33:22+09:00",
-  "amendment_promulgate_date": "2026-05-27",
-  "amendment_enforcement_date": "2026-05-27",
+  "updated": "2026-12-09T10:04:00+09:00",
+  "amendment_promulgate_date": "2026-11-24",
+  "amendment_enforcement_date": "2026-11-24",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508M60000800058",
-  "amendment_law_title": "電気通信事業法及び日本電信電話株式会社等に関する法律の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令",
-  "amendment_law_num": "令和八年国土交通省令第五十八号",
+  "amendment_law_id": "508M60000800088",
+  "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令",
+  "amendment_law_num": "令和八年国土交通省令第八十八号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "344M50004000049_20261124_508M60000800088",
+   "amendment_promulgate_date": "2026-11-24",
+   "amendment_enforcement_date": "2026-11-24",
+   "amendment_law_id": "508M60000800088",
+   "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令",
+   "amendment_law_num": "令和八年国土交通省令第八十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "344M50004000049_20260527_508M60000800058",
    "amendment_promulgate_date": "2026-05-27",
    "amendment_enforcement_date": "2026-05-27",
@@ -39,7 +49,7 @@
    "amendment_law_title": "電気通信事業法及び日本電信電話株式会社等に関する法律の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令",
    "amendment_law_num": "令和八年国土交通省令第五十八号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "344M50004000049_20250601_507M60000800060",
@@ -250,25 +260,11 @@
    "current_revision_status": "PreviousEnforced"
   }
  ],
- "toc": [
-  "第一章　総則",
-  "第二章　都市計画",
-  "第三章　都市計画制限等",
-  "第四章　都市計画事業",
-  "第五章　都市施設等整備協定",
-  "第六章　都市計画協力団体",
-  "第七章　雑則"
- ],
- "article1": {
-  "caption": "（都市計画区域の指定にあたり勘案すべき事項）",
-  "title": "第一条",
-  "paragraphs": [
-   "都市計画法（以下「法」という。）第五条第一項（同条第六項において準用する場合を含む。）の国土交通省令で定める事項は、法第十一条第一項各号に掲げる施設の配置及び利用とする。"
-  ]
- },
+ "toc": [],
+ "article1": null,
  "_meta": {
   "first_seen": "1969-08-25",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-06-05T16:33:22+09:00"
+  "fetched_at": "2026-12-09",
+  "updated": "2026-12-09T10:04:00+09:00"
  }
 }

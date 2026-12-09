@@ -1,0 +1,70 @@
+{
+ "law_info": {
+  "law_type": "MinisterialOrdinance",
+  "law_id": "416M60000A00004",
+  "law_num": "平成十六年農林水産省・国土交通省令第四号",
+  "law_num_era": "Heisei",
+  "law_num_year": 16,
+  "law_num_type": "MinisterialOrdinance",
+  "law_num_num": "004",
+  "promulgation_date": "2004-12-15"
+ },
+ "revision_info": {
+  "law_revision_id": "416M60000A00004_20261124_508M60000A00003",
+  "law_type": "MinisterialOrdinance",
+  "law_title": "都市計画区域外の景観重要樹木及び景観協定に関する省令",
+  "law_title_kana": "としけいかくくいきがいのけいかんじゅうようじゅもくおよびけいかんきょうていにかんするしょうれい",
+  "abbrev": null,
+  "category": "都市計画",
+  "updated": "2026-12-09T10:05:39+09:00",
+  "amendment_promulgate_date": "2026-11-24",
+  "amendment_enforcement_date": "2026-11-24",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "508M60000A00003",
+  "amendment_law_title": "都市計画区域外の景観重要樹木及び景観協定に関する省令及び畜舎等の建築等及び利用の特例に関する法律施行規則の一部を改正する省令",
+  "amendment_law_num": "令和八年農林水産省・国土交通省令第三号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "416M60000A00004_20261124_508M60000A00003",
+   "amendment_promulgate_date": "2026-11-24",
+   "amendment_enforcement_date": "2026-11-24",
+   "amendment_law_id": "508M60000A00003",
+   "amendment_law_title": "都市計画区域外の景観重要樹木及び景観協定に関する省令及び畜舎等の建築等及び利用の特例に関する法律施行規則の一部を改正する省令",
+   "amendment_law_num": "令和八年農林水産省・国土交通省令第三号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "416M60000A00004_20210101_502M60000A00001",
+   "amendment_promulgate_date": "2020-12-23",
+   "amendment_enforcement_date": "2021-01-01",
+   "amendment_enforcement_comment": "",
+   "amendment_law_id": "502M60000A00001",
+   "amendment_law_title": "都市計画区域外の景観重要樹木及び景観協定に関する省令の一部を改正する省令",
+   "amendment_law_num": "令和二年農林水産省・国土交通省令第一号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "416M60000A00004_20041217_000000000000000",
+   "amendment_promulgate_date": "2004-12-15",
+   "amendment_enforcement_date": "2004-12-17",
+   "amendment_type": "1",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [],
+ "article1": null,
+ "_meta": {
+  "first_seen": "2004-12-15",
+  "fetched_at": "2026-12-09",
+  "updated": "2026-12-09T10:05:39+09:00"
+ }
+}

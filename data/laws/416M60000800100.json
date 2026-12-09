@@ -1,0 +1,71 @@
+{
+ "law_info": {
+  "law_type": "MinisterialOrdinance",
+  "law_id": "416M60000800100",
+  "law_num": "平成十六年国土交通省令第百号",
+  "law_num_era": "Heisei",
+  "law_num_year": 16,
+  "law_num_type": "MinisterialOrdinance",
+  "law_num_num": "100",
+  "promulgation_date": "2004-12-15"
+ },
+ "revision_info": {
+  "law_revision_id": "416M60000800100_20261124_508M60000800088",
+  "law_type": "MinisterialOrdinance",
+  "law_title": "景観法施行規則",
+  "law_title_kana": "けいかんほうしこうきそく",
+  "abbrev": null,
+  "category": "都市計画",
+  "updated": "2026-12-09T10:06:22+09:00",
+  "amendment_promulgate_date": "2026-11-24",
+  "amendment_enforcement_date": "2026-11-24",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "508M60000800088",
+  "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令",
+  "amendment_law_num": "令和八年国土交通省令第八十八号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "416M60000800100_20261124_508M60000800088",
+   "amendment_promulgate_date": "2026-11-24",
+   "amendment_enforcement_date": "2026-11-24",
+   "amendment_law_id": "508M60000800088",
+   "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令",
+   "amendment_law_num": "令和八年国土交通省令第八十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "416M60000800100_20210101_502M60000800098",
+   "amendment_promulgate_date": "2020-12-23",
+   "amendment_enforcement_date": "2021-01-01",
+   "amendment_law_id": "502M60000800098",
+   "amendment_law_title": "押印を求める手続の見直し等のための国土交通省関係省令の一部を改正する省令",
+   "amendment_law_num": "令和二年国土交通省令第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "416M60000800100_20140725_426M60000800069",
+   "amendment_promulgate_date": "2014-07-25",
+   "amendment_enforcement_date": "2014-07-25",
+   "amendment_law_id": "426M60000800069",
+   "amendment_law_num": "平成二十六年国土交通省令第六十九号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [],
+ "article1": null,
+ "_meta": {
+  "first_seen": "2004-12-15",
+  "fetched_at": "2026-12-09",
+  "updated": "2026-12-09T10:06:22+09:00"
+ }
+}

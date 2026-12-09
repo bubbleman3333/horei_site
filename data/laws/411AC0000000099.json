@@ -10,20 +10,20 @@
   "promulgation_date": "1999-07-16"
  },
  "revision_info": {
-  "law_revision_id": "411AC0000000099_20260401_507AC0000000052",
+  "law_revision_id": "411AC0000000099_20261209_508AC0000000092",
   "law_type": "Act",
   "law_title": "経済産業省設置法",
   "law_title_kana": "けいざいさんぎょうしょうせっちほう",
   "abbrev": "中央省庁等改革関連法",
   "category": "行政組織",
-  "updated": "2026-04-02T00:27:22+09:00",
-  "amendment_promulgate_date": "2025-06-04",
-  "amendment_enforcement_date": "2026-04-01",
+  "updated": "2026-12-09T09:55:05+09:00",
+  "amendment_promulgate_date": "2026-12-09",
+  "amendment_enforcement_date": "2026-12-09",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "507AC0000000052",
-  "amendment_law_title": "脱炭素成長型経済構造への円滑な移行の推進に関する法律及び資源の有効な利用の促進に関する法律の一部を改正する法律",
-  "amendment_law_num": "令和七年法律第五十二号",
+  "amendment_law_id": "508AC0000000092",
+  "amendment_law_title": "原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律",
+  "amendment_law_num": "令和八年法律第九十二号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -31,6 +31,18 @@
   "current_revision_status": "CurrentEnforced"
  },
  "revisions": [
+  {
+   "law_revision_id": "411AC0000000099_20270608_508AC0000000092",
+   "amendment_promulgate_date": "2026-12-09",
+   "amendment_enforcement_date": "2027-06-08",
+   "amendment_enforcement_comment": "公布の日から起算して六月を超えない範囲内において政令で定める日",
+   "amendment_scheduled_enforcement_date": "2027-06-08",
+   "amendment_law_id": "508AC0000000092",
+   "amendment_law_title": "原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律",
+   "amendment_law_num": "令和八年法律第九十二号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
   {
    "law_revision_id": "411AC0000000099_20261211_507AC0000000067",
    "amendment_promulgate_date": "2025-06-13",
@@ -42,6 +54,16 @@
    "current_revision_status": "UnEnforced"
   },
   {
+   "law_revision_id": "411AC0000000099_20261209_508AC0000000092",
+   "amendment_promulgate_date": "2026-12-09",
+   "amendment_enforcement_date": "2026-12-09",
+   "amendment_law_id": "508AC0000000092",
+   "amendment_law_title": "原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律",
+   "amendment_law_num": "令和八年法律第九十二号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "411AC0000000099_20260401_507AC0000000052",
    "amendment_promulgate_date": "2025-06-04",
    "amendment_enforcement_date": "2026-04-01",
@@ -49,7 +71,7 @@
    "amendment_law_title": "脱炭素成長型経済構造への円滑な移行の推進に関する法律及び資源の有効な利用の促進に関する法律の一部を改正する法律",
    "amendment_law_num": "令和七年法律第五十二号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "411AC0000000099_20250804_507AC0000000030",
@@ -142,23 +164,11 @@
    "current_revision_status": "PreviousEnforced"
   }
  ],
- "toc": [
-  "第一章　総則",
-  "第二章　経済産業省の設置並びに任務及び所掌事務",
-  "第三章　本省に置かれる職及び機関",
-  "第四章　外局",
-  "第五章　雑則"
- ],
- "article1": {
-  "caption": "（目的）",
-  "title": "第一条",
-  "paragraphs": [
-   "この法律は、経済産業省の設置並びに任務及びこれを達成するため必要となる明確な範囲の所掌事務を定めるとともに、その所掌する行政事務を能率的に遂行するため必要な組織を定めることを目的とする。"
-  ]
- },
+ "toc": [],
+ "article1": null,
  "_meta": {
   "first_seen": "1999-07-16",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-04-02T00:27:22+09:00"
+  "fetched_at": "2026-12-09",
+  "updated": "2026-12-09T09:55:05+09:00"
  }
 }

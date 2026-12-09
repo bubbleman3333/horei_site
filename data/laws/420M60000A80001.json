@@ -1,0 +1,59 @@
+{
+ "law_info": {
+  "law_type": "MinisterialOrdinance",
+  "law_id": "420M60000A80001",
+  "law_num": "平成二十年文部科学省・農林水産省・国土交通省令第一号",
+  "law_num_era": "Heisei",
+  "law_num_year": 20,
+  "law_num_type": "MinisterialOrdinance",
+  "law_num_num": "001",
+  "promulgation_date": "2008-10-31"
+ },
+ "revision_info": {
+  "law_revision_id": "420M60000A80001_20261124_508M60000A80001",
+  "law_type": "MinisterialOrdinance",
+  "law_title": "文部科学省・農林水産省・国土交通省関係地域における歴史的風致の維持及び向上に関する法律施行規則",
+  "law_title_kana": "もんぶかがくしょうのうりんすいさんしょうこくどこうつうしょうかんけいちいきにおけるれきしてきふうちのいじおよびこうじょうにかんするほうりつしこうきそく",
+  "abbrev": null,
+  "category": "都市計画",
+  "updated": "2026-12-09T10:06:59+09:00",
+  "amendment_promulgate_date": "2026-11-24",
+  "amendment_enforcement_date": "2026-11-24",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "508M60000A80001",
+  "amendment_law_title": "文部科学省・農林水産省・国土交通省関係地域における歴史的風致の維持及び向上に関する法律施行規則の一部を改正する省令",
+  "amendment_law_num": "令和八年文部科学省・農林水産省・国土交通省令第一号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "420M60000A80001_20261124_508M60000A80001",
+   "amendment_promulgate_date": "2026-11-24",
+   "amendment_enforcement_date": "2026-11-24",
+   "amendment_law_id": "508M60000A80001",
+   "amendment_law_title": "文部科学省・農林水産省・国土交通省関係地域における歴史的風致の維持及び向上に関する法律施行規則の一部を改正する省令",
+   "amendment_law_num": "令和八年文部科学省・農林水産省・国土交通省令第一号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "420M60000A80001_20081104_000000000000000",
+   "amendment_promulgate_date": "2008-10-31",
+   "amendment_enforcement_date": "2008-11-04",
+   "amendment_type": "1",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [],
+ "article1": null,
+ "_meta": {
+  "first_seen": "2008-10-31",
+  "fetched_at": "2026-12-09",
+  "updated": "2026-12-09T10:06:59+09:00"
+ }
+}

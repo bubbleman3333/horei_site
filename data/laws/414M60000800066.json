@@ -10,20 +10,20 @@
   "promulgation_date": "2002-05-31"
  },
  "revision_info": {
-  "law_revision_id": "414M60000800066_20260401_508M60000800034",
+  "law_revision_id": "414M60000800066_20261124_508M60000800088",
   "law_type": "MinisterialOrdinance",
   "law_title": "都市再生特別措置法施行規則",
   "law_title_kana": "としさいせいとくべつそちほうしこうきそく",
   "abbrev": null,
   "category": "都市計画",
-  "updated": "2026-05-13T11:58:54+09:00",
-  "amendment_promulgate_date": "2026-03-31",
-  "amendment_enforcement_date": "2026-04-01",
+  "updated": "2026-12-09T10:04:58+09:00",
+  "amendment_promulgate_date": "2026-11-24",
+  "amendment_enforcement_date": "2026-11-24",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508M60000800034",
-  "amendment_law_title": "都市再生特別措置法施行規則の一部を改正する省令",
-  "amendment_law_num": "令和八年国土交通省令第三十四号",
+  "amendment_law_id": "508M60000800088",
+  "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令",
+  "amendment_law_num": "令和八年国土交通省令第八十八号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "414M60000800066_20261124_508M60000800088",
+   "amendment_promulgate_date": "2026-11-24",
+   "amendment_enforcement_date": "2026-11-24",
+   "amendment_law_id": "508M60000800088",
+   "amendment_law_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令",
+   "amendment_law_num": "令和八年国土交通省令第八十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "414M60000800066_20260401_508M60000800034",
    "amendment_promulgate_date": "2026-03-31",
    "amendment_enforcement_date": "2026-04-01",
@@ -39,7 +49,7 @@
    "amendment_law_title": "都市再生特別措置法施行規則の一部を改正する省令",
    "amendment_law_num": "令和八年国土交通省令第三十四号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "414M60000800066_20241108_506M60000800097",
@@ -225,16 +235,10 @@
   }
  ],
  "toc": [],
- "article1": {
-  "caption": "（国際競争力強化施設）",
-  "title": "第一条",
-  "paragraphs": [
-   "都市再生特別措置法（以下「法」という。）第十九条の二第八項の国土交通省令で定める施設は、国際会議場施設、医療施設その他国土交通大臣が定める施設であって、国土交通大臣が定める基準に該当するものとする。"
-  ]
- },
+ "article1": null,
  "_meta": {
   "first_seen": "2002-05-31",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-05-13T11:58:54+09:00"
+  "fetched_at": "2026-12-09",
+  "updated": "2026-12-09T10:04:58+09:00"
  }
 }

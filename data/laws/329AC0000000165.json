@@ -32,6 +32,18 @@
  },
  "revisions": [
   {
+   "law_revision_id": "329AC0000000165_20270608_508AC0000000091",
+   "amendment_promulgate_date": "2026-12-09",
+   "amendment_enforcement_date": "2027-06-08",
+   "amendment_enforcement_comment": "公布の日から起算して六月を超えない範囲内において政令で定める日",
+   "amendment_scheduled_enforcement_date": "2027-06-08",
+   "amendment_law_id": "508AC0000000091",
+   "amendment_law_title": "警察官職務執行法の一部を改正する法律",
+   "amendment_law_num": "令和八年法律第九十一号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
    "law_revision_id": "329AC0000000165_20270527_507AC0000000046",
    "amendment_promulgate_date": "2025-05-28",
    "amendment_enforcement_date": "2027-05-27",
@@ -426,16 +438,6 @@
    "amendment_law_num": "令和四年法律第四十四号",
    "amendment_type": "3",
    "current_revision_status": "PreviousEnforced"
-  },
-  {
-   "law_revision_id": "329AC0000000165_20220420_504AC0000000026",
-   "amendment_promulgate_date": "2022-04-20",
-   "amendment_enforcement_date": "2022-04-20",
-   "amendment_law_id": "504AC0000000026",
-   "amendment_law_title": "防衛省設置法等の一部を改正する法律",
-   "amendment_law_num": "令和四年法律第二十六号",
-   "amendment_type": "3",
-   "current_revision_status": "PreviousEnforced"
   }
  ],
  "toc": [
@@ -458,7 +460,7 @@
  },
  "_meta": {
   "first_seen": "1954-06-09",
-  "fetched_at": "2026-10-02",
+  "fetched_at": "2026-12-09",
   "updated": "2026-10-01T11:21:27+09:00"
  }
 }
