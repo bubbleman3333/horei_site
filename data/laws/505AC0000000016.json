@@ -1,0 +1,77 @@
+{
+ "law_info": {
+  "law_type": "Act",
+  "law_id": "505AC0000000016",
+  "law_num": "令和五年法律第十六号",
+  "law_num_era": "Reiwa",
+  "law_num_year": 5,
+  "law_num_type": "Act",
+  "law_num_num": "016",
+  "promulgation_date": "2023-04-28"
+ },
+ "revision_info": {
+  "law_revision_id": "505AC0000000016_20240401_000000000000000",
+  "law_type": "Act",
+  "law_title": "調停による国際的な和解合意に関する国際連合条約の実施に関する法律",
+  "law_title_kana": "ちょうていによるこくさいてきなわかいごういにかんするこくさいれんごうじょうやくのじっしにかんするほうりつ",
+  "abbrev": null,
+  "category": "外事",
+  "updated": "2024-04-01T04:41:49+09:00",
+  "amendment_promulgate_date": "2023-04-28",
+  "amendment_enforcement_date": "2024-04-01",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": null,
+  "amendment_law_title": null,
+  "amendment_law_num": null,
+  "amendment_type": "1",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "505AC0000000016_20280613_505AC0000000053",
+   "amendment_promulgate_date": "2023-06-14",
+   "amendment_enforcement_date": "2028-06-13",
+   "amendment_enforcement_comment": "公布の日から起算して五年を超えない範囲内において政令で定める日",
+   "amendment_scheduled_enforcement_date": "2028-06-13",
+   "amendment_law_id": "505AC0000000053",
+   "amendment_law_title": "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律",
+   "amendment_law_num": "令和五年法律第五十三号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "505AC0000000016_20240401_000000000000000",
+   "amendment_promulgate_date": "2023-04-28",
+   "amendment_enforcement_date": "2024-04-01",
+   "amendment_type": "1",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "505AC0000000016_20230614_505AC0000000053",
+   "amendment_promulgate_date": "2023-06-14",
+   "amendment_enforcement_date": "2023-06-14",
+   "amendment_law_id": "505AC0000000053",
+   "amendment_law_title": "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律",
+   "amendment_law_num": "令和五年法律第五十三号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [],
+ "article1": {
+  "caption": "（趣旨）",
+  "title": "第一条",
+  "paragraphs": [
+   "この法律は、調停による国際的な和解合意に関する国際連合条約（以下「条約」という。）の実施に関し必要な事項を定めるものとする。"
+  ]
+ },
+ "_meta": {
+  "first_seen": "2023-04-28",
+  "fetched_at": "2026-12-11",
+  "updated": "2024-04-01T04:41:49+09:00"
+ }
+}

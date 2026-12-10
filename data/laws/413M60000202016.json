@@ -10,20 +10,20 @@
   "promulgation_date": "2001-09-13"
  },
  "revision_info": {
-  "law_revision_id": "413M60000202016_20260701_508M60000202008",
+  "law_revision_id": "413M60000202016_20261211_508M60000202009",
   "law_type": "MinisterialOrdinance",
   "law_title": "農林中央金庫法施行規則",
   "law_title_kana": "のうりんちゅうおうきんこほうしこうきそく",
   "abbrev": null,
   "category": "金融・保険",
-  "updated": "2026-07-15T10:27:36+09:00",
-  "amendment_promulgate_date": "2026-06-30",
-  "amendment_enforcement_date": "2026-07-01",
+  "updated": "2026-12-11T00:15:42+09:00",
+  "amendment_promulgate_date": "2026-07-09",
+  "amendment_enforcement_date": "2026-12-11",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508M60000202008",
-  "amendment_law_title": "農林中央金庫法施行規則及び内閣府・農林水産省関係経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律に基づく特定社会基盤事業者の指定等に関する命令の一部を改正する命令",
-  "amendment_law_num": "令和八年内閣府・農林水産省令第八号",
+  "amendment_law_id": "508M60000202009",
+  "amendment_law_title": "農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令",
+  "amendment_law_num": "令和八年内閣府・農林水産省令第九号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -49,7 +49,7 @@
    "amendment_law_title": "農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令",
    "amendment_law_num": "令和八年内閣府・農林水産省令第九号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "413M60000202016_20260701_508M60000202008",
@@ -59,7 +59,7 @@
    "amendment_law_title": "農林中央金庫法施行規則及び内閣府・農林水産省関係経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律に基づく特定社会基盤事業者の指定等に関する命令の一部を改正する命令",
    "amendment_law_num": "令和八年内閣府・農林水産省令第八号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "413M60000202016_20260615_508M60000202006",
@@ -443,7 +443,7 @@
  },
  "_meta": {
   "first_seen": "2001-09-13",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-07-15T10:27:36+09:00"
+  "fetched_at": "2026-12-11",
+  "updated": "2026-12-11T00:15:42+09:00"
  }
 }

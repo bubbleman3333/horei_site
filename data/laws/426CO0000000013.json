@@ -10,20 +10,20 @@
   "promulgation_date": "2014-01-17"
  },
  "revision_info": {
-  "law_revision_id": "426CO0000000013_20261120_508CO0000000353",
+  "law_revision_id": "426CO0000000013_20261211_508CO0000000191",
   "law_type": "CabinetOrder",
   "law_title": "産業競争力強化法施行令",
   "law_title_kana": "さんぎょうきょうそうりょくきょうかほうしこうれい",
   "abbrev": null,
   "category": "産業通則",
-  "updated": "2026-12-02T09:27:17+09:00",
-  "amendment_promulgate_date": "2026-11-18",
-  "amendment_enforcement_date": "2026-11-20",
+  "updated": "2026-12-11T00:18:10+09:00",
+  "amendment_promulgate_date": "2026-06-03",
+  "amendment_enforcement_date": "2026-12-11",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508CO0000000353",
-  "amendment_law_title": "産業競争力強化法施行令及び登録免許税法施行令の一部を改正する政令",
-  "amendment_law_num": "令和八年政令第三百五十三号",
+  "amendment_law_id": "508CO0000000191",
+  "amendment_law_title": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律の施行に伴う関係政令の整備に関する政令",
+  "amendment_law_num": "令和八年政令第百九十一号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -39,7 +39,7 @@
    "amendment_law_title": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律の施行に伴う関係政令の整備に関する政令",
    "amendment_law_num": "令和八年政令第百九十一号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "426CO0000000013_20261120_508CO0000000353",
@@ -49,7 +49,7 @@
    "amendment_law_title": "産業競争力強化法施行令及び登録免許税法施行令の一部を改正する政令",
    "amendment_law_num": "令和八年政令第三百五十三号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "426CO0000000013_20260731_508CO0000000244",
@@ -178,12 +178,12 @@
   "caption": "（事業再生から除外する手続）",
   "title": "第一条",
   "paragraphs": [
-   "産業競争力強化法（第六条第十四号、第十条第十四号及び第十九条第十三号を除き、以下「法」という。）第二条第二十一項の政令で定める法律は、金融機関等の更生手続の特例等に関する法律（平成八年法律第九十五号）とする。"
+   "産業競争力強化法（第六条第十四号、第十条第十四号及び第十九条第十三号を除き、以下「法」という。）第二条第二十一項の政令で定める法律は、次のとおりとする。"
   ]
  },
  "_meta": {
   "first_seen": "2014-01-17",
-  "fetched_at": "2026-12-03",
-  "updated": "2026-12-02T09:27:17+09:00"
+  "fetched_at": "2026-12-11",
+  "updated": "2026-12-11T00:18:10+09:00"
  }
 }

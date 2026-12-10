@@ -10,15 +10,15 @@
   "promulgation_date": "2025-06-13"
  },
  "revision_info": {
-  "law_revision_id": "507AC0000000067_20250613_000000000000000",
+  "law_revision_id": "507AC0000000067_20261211_000000000000000",
   "law_type": "Act",
   "law_title": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律",
   "law_title_kana": "えんかつなじぎょうさいせいをはかるためのじぎょうしゃのきんゆうきかんとうにたいするさいむのちょうせいのてつづきとうにかんするほうりつ",
   "abbrev": null,
   "category": "産業通則",
-  "updated": "2025-06-19T15:58:34+09:00",
+  "updated": "2026-12-11T00:22:58+09:00",
   "amendment_promulgate_date": "2025-06-13",
-  "amendment_enforcement_date": "2025-06-13",
+  "amendment_enforcement_date": "2026-12-11",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
   "amendment_law_id": null,
@@ -57,14 +57,14 @@
    "amendment_promulgate_date": "2025-06-13",
    "amendment_enforcement_date": "2026-12-11",
    "amendment_type": "1",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "507AC0000000067_20250613_000000000000000",
    "amendment_promulgate_date": "2025-06-13",
    "amendment_enforcement_date": "2025-06-13",
    "amendment_type": "1",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   }
  ],
  "toc": [
@@ -83,7 +83,7 @@
  },
  "_meta": {
   "first_seen": "2025-06-13",
-  "fetched_at": "2026-09-22",
-  "updated": "2025-06-19T15:58:34+09:00"
+  "fetched_at": "2026-12-11",
+  "updated": "2026-12-11T00:22:58+09:00"
  }
 }

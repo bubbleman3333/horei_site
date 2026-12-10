@@ -10,15 +10,15 @@
   "promulgation_date": "1965-03-31"
  },
  "revision_info": {
-  "law_revision_id": "340M50000040011_20261201_508M60000040017",
+  "law_revision_id": "340M50000040011_20261211_508M60000040017",
   "law_type": "MinisterialOrdinance",
   "law_title": "所得税法施行規則",
   "law_title_kana": "しょとくぜいほうしこうきそく",
   "abbrev": null,
   "category": "国税",
-  "updated": "2026-12-01T00:33:17+09:00",
+  "updated": "2026-12-11T00:06:33+09:00",
   "amendment_promulgate_date": "2026-03-31",
-  "amendment_enforcement_date": "2026-12-01",
+  "amendment_enforcement_date": "2026-12-11",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
   "amendment_law_id": "508M60000040017",
@@ -81,7 +81,7 @@
    "amendment_law_title": "所得税法施行規則の一部を改正する省令",
    "amendment_law_num": "令和八年財務省令第十七号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "340M50000040011_20261201_508M60000040017",
@@ -91,7 +91,7 @@
    "amendment_law_title": "所得税法施行規則の一部を改正する省令",
    "amendment_law_num": "令和八年財務省令第十七号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "340M50000040011_20261001_507M60000040018",
@@ -471,7 +471,7 @@
  },
  "_meta": {
   "first_seen": "1965-03-31",
-  "fetched_at": "2026-12-01",
-  "updated": "2026-12-01T00:33:17+09:00"
+  "fetched_at": "2026-12-11",
+  "updated": "2026-12-11T00:06:33+09:00"
  }
 }

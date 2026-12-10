@@ -10,20 +10,20 @@
   "promulgation_date": "2018-03-22"
  },
  "revision_info": {
-  "law_revision_id": "430CO0000000051_20240201_506CO0000000022",
+  "law_revision_id": "430CO0000000051_20261211_508CO0000000191",
   "law_type": "CabinetOrder",
   "law_title": "刑事訴訟法第三百五十条の二第二項第三号の罪を定める政令",
   "law_title_kana": "けいじそしょうほうだいさんびゃくごじゅうじょうのにだいにこうだいさんごうのつみをさだめるせいれい",
   "abbrev": null,
   "category": "刑事",
-  "updated": "2024-02-08T15:26:21+09:00",
-  "amendment_promulgate_date": "2024-01-31",
-  "amendment_enforcement_date": "2024-02-01",
+  "updated": "2026-12-11T00:22:06+09:00",
+  "amendment_promulgate_date": "2026-06-03",
+  "amendment_enforcement_date": "2026-12-11",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "506CO0000000022",
-  "amendment_law_title": "金融商品取引法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令",
-  "amendment_law_num": "令和六年政令第二十二号",
+  "amendment_law_id": "508CO0000000191",
+  "amendment_law_title": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律の施行に伴う関係政令の整備に関する政令",
+  "amendment_law_num": "令和八年政令第百九十一号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -39,7 +39,7 @@
    "amendment_law_title": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律の施行に伴う関係政令の整備に関する政令",
    "amendment_law_num": "令和八年政令第百九十一号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "430CO0000000051_20240201_506CO0000000022",
@@ -49,7 +49,7 @@
    "amendment_law_title": "金融商品取引法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令",
    "amendment_law_num": "令和六年政令第二十二号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "430CO0000000051_20230601_505CO0000000178",
@@ -107,12 +107,12 @@
   "caption": "",
   "title": "第一条",
   "paragraphs": [
-   "刑事訴訟法第三百五十条の二第二項第三号の財政経済関係犯罪として政令で定める罪は、第一号から第五十一号までに掲げる法律の罪又は第五十二号に掲げる罪とする。"
+   "刑事訴訟法第三百五十条の二第二項第三号の財政経済関係犯罪として政令で定める罪は、第一号から第五十二号までに掲げる法律の罪又は第五十三号に掲げる罪とする。"
   ]
  },
  "_meta": {
   "first_seen": "2018-03-22",
-  "fetched_at": "2026-09-22",
-  "updated": "2024-02-08T15:26:21+09:00"
+  "fetched_at": "2026-12-11",
+  "updated": "2026-12-11T00:22:06+09:00"
  }
 }
