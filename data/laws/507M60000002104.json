@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "507M60000002104_20261225_508M60000002097",
+   "amendment_promulgate_date": "2026-11-27",
+   "amendment_enforcement_date": "2026-12-25",
+   "amendment_law_id": "508M60000002097",
+   "amendment_law_title": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則の一部を改正する内閣府令",
+   "amendment_law_num": "令和八年内閣府令第九十七号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
    "law_revision_id": "507M60000002104_20261225_000000000000000",
    "amendment_promulgate_date": "2025-12-25",
    "amendment_enforcement_date": "2026-12-25",
@@ -56,7 +66,7 @@
  },
  "_meta": {
   "first_seen": "2025-12-25",
-  "fetched_at": "2026-09-22",
+  "fetched_at": "2026-12-14",
   "updated": "2026-01-14T17:16:59+09:00"
  }
 }

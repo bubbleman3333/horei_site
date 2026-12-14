@@ -10,20 +10,20 @@
   "promulgation_date": "1965-06-15"
  },
  "revision_info": {
-  "law_revision_id": "340CO0000000206_20260401_507CO0000000384",
+  "law_revision_id": "340CO0000000206_20261202_508CO0000000363",
   "law_type": "CabinetOrder",
   "law_title": "電気事業法施行令",
   "law_title_kana": "でんきじぎょうほうしこうれい",
   "abbrev": "電事法施行令",
   "category": "工業",
-  "updated": "2026-04-01T05:47:40+09:00",
-  "amendment_promulgate_date": "2025-11-19",
-  "amendment_enforcement_date": "2026-04-01",
+  "updated": "2026-12-14T10:49:33+09:00",
+  "amendment_promulgate_date": "2026-11-27",
+  "amendment_enforcement_date": "2026-12-02",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "507CO0000000384",
-  "amendment_law_title": "環境影響評価法施行令及び電気事業法施行令の一部を改正する政令",
-  "amendment_law_num": "令和七年政令第三百八十四号",
+  "amendment_law_id": "508CO0000000363",
+  "amendment_law_title": "電気事業法の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+  "amendment_law_num": "令和八年政令第三百六十三号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "340CO0000000206_20261202_508CO0000000363",
+   "amendment_promulgate_date": "2026-11-27",
+   "amendment_enforcement_date": "2026-12-02",
+   "amendment_law_id": "508CO0000000363",
+   "amendment_law_title": "電気事業法の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "令和八年政令第三百六十三号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "340CO0000000206_20260401_507CO0000000384",
    "amendment_promulgate_date": "2025-11-19",
    "amendment_enforcement_date": "2026-04-01",
@@ -39,7 +49,7 @@
    "amendment_law_title": "環境影響評価法施行令及び電気事業法施行令の一部を改正する政令",
    "amendment_law_num": "令和七年政令第三百八十四号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "340CO0000000206_20251001_507CO0000000328",
@@ -215,16 +225,10 @@
   }
  ],
  "toc": [],
- "article1": {
-  "caption": "（電気工作物から除かれる工作物）",
-  "title": "第一条",
-  "paragraphs": [
-   "電気事業法（以下「法」という。）第二条第一項第十八号の政令で定める工作物は、次のとおりとする。"
-  ]
- },
+ "article1": null,
  "_meta": {
   "first_seen": "1965-06-15",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-04-01T05:47:40+09:00"
+  "fetched_at": "2026-12-14",
+  "updated": "2026-12-14T10:49:33+09:00"
  }
 }

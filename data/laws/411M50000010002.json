@@ -1,0 +1,61 @@
+{
+ "law_info": {
+  "law_type": "MinisterialOrdinance",
+  "law_id": "411M50000010002",
+  "law_num": "平成十一年法務省令第二号",
+  "law_num_era": "Heisei",
+  "law_num_year": 11,
+  "law_num_type": "MinisterialOrdinance",
+  "law_num_num": "002",
+  "promulgation_date": "1999-01-19"
+ },
+ "revision_info": {
+  "law_revision_id": "411M50000010002_20261201_508M60000010053",
+  "law_type": "MinisterialOrdinance",
+  "law_title": "保護司会及び保護司会連合会に関する規則",
+  "law_title_kana": "ほごしかいおよびほごしかいれんごうかいにかんするきそく",
+  "abbrev": null,
+  "category": "刑事",
+  "updated": "2026-12-14T10:54:00+09:00",
+  "amendment_promulgate_date": "2026-11-30",
+  "amendment_enforcement_date": "2026-12-01",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "508M60000010053",
+  "amendment_law_title": "保護司会及び保護司会連合会に関する規則の一部を改正する省令",
+  "amendment_law_num": "令和八年法務省令第五十三号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "411M50000010002_20261201_508M60000010053",
+   "amendment_promulgate_date": "2026-11-30",
+   "amendment_enforcement_date": "2026-12-01",
+   "amendment_law_id": "508M60000010053",
+   "amendment_law_title": "保護司会及び保護司会連合会に関する規則の一部を改正する省令",
+   "amendment_law_num": "令和八年法務省令第五十三号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "411M50000010002_20120401_424M60000010009",
+   "amendment_promulgate_date": "2012-03-27",
+   "amendment_enforcement_date": "2012-04-01",
+   "amendment_law_id": "424M60000010009",
+   "amendment_law_num": "平成二十四年法務省令第九号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [],
+ "article1": null,
+ "_meta": {
+  "first_seen": "1999-01-19",
+  "fetched_at": "2026-12-14",
+  "updated": "2026-12-14T10:54:00+09:00"
+ }
+}

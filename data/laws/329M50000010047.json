@@ -1,0 +1,72 @@
+{
+ "law_info": {
+  "law_type": "MinisterialOrdinance",
+  "law_id": "329M50000010047",
+  "law_num": "昭和二十九年法務省令第四十七号",
+  "law_num_era": "Showa",
+  "law_num_year": 29,
+  "law_num_type": "MinisterialOrdinance",
+  "law_num_num": "047",
+  "promulgation_date": "1954-04-24"
+ },
+ "revision_info": {
+  "law_revision_id": "329M50000010047_20261201_508M60000010055",
+  "law_type": "MinisterialOrdinance",
+  "law_title": "保護司実費弁償金支給規則",
+  "law_title_kana": "ほごしじっぴべんしょうきんしきゅうきそく",
+  "abbrev": null,
+  "category": "刑事",
+  "updated": "2026-12-14T10:53:17+09:00",
+  "amendment_promulgate_date": "2026-11-30",
+  "amendment_enforcement_date": "2026-12-01",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "508M60000010055",
+  "amendment_law_title": "保護司実費弁償金支給規則の一部を改正する省令",
+  "amendment_law_num": "令和八年法務省令第五十五号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "329M50000010047_20261201_508M60000010055",
+   "amendment_promulgate_date": "2026-11-30",
+   "amendment_enforcement_date": "2026-12-01",
+   "amendment_law_id": "508M60000010055",
+   "amendment_law_title": "保護司実費弁償金支給規則の一部を改正する省令",
+   "amendment_law_num": "令和八年法務省令第五十五号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "329M50000010047_20191001_501M60000010038",
+   "amendment_promulgate_date": "2019-09-30",
+   "amendment_enforcement_date": "2019-10-01",
+   "amendment_enforcement_comment": "",
+   "amendment_law_id": "501M60000010038",
+   "amendment_law_title": "保護司実費弁償金支給規則の一部を改正する省令",
+   "amendment_law_num": "令和元年法務省令第三十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "329M50000010047_20140401_426M60000010014",
+   "amendment_promulgate_date": "2014-04-01",
+   "amendment_enforcement_date": "2014-04-01",
+   "amendment_law_id": "426M60000010014",
+   "amendment_law_num": "平成二十六年法務省令第十四号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [],
+ "article1": null,
+ "_meta": {
+  "first_seen": "1954-04-24",
+  "fetched_at": "2026-12-14",
+  "updated": "2026-12-14T10:53:17+09:00"
+ }
+}
