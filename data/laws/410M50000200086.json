@@ -133,11 +133,22 @@
    "current_revision_status": "PreviousEnforced"
   }
  ],
- "toc": [],
- "article1": null,
+ "toc": [
+  "第一章　総則",
+  "第二章　品種登録簿",
+  "第三章　申請の手続",
+  "第四章　登録の手続"
+ ],
+ "article1": {
+  "caption": "（仮登録）",
+  "title": "第一条",
+  "paragraphs": [
+   "仮登録は、次に掲げる場合にするものとする。"
+  ]
+ },
  "_meta": {
   "first_seen": "1998-12-11",
-  "fetched_at": "2026-12-14",
+  "fetched_at": "2026-12-16",
   "updated": "2026-12-14T10:57:35+09:00"
  }
 }
