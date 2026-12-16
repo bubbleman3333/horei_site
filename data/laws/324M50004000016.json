@@ -1,0 +1,151 @@
+{
+ "law_info": {
+  "law_type": "MinisterialOrdinance",
+  "law_id": "324M50004000016",
+  "law_num": "昭和二十四年建設省令第十六号",
+  "law_num_era": "Showa",
+  "law_num_year": 24,
+  "law_num_type": "MinisterialOrdinance",
+  "law_num_num": "016",
+  "promulgation_date": "1949-09-01"
+ },
+ "revision_info": {
+  "law_revision_id": "324M50004000016_20261203_508M60000800090",
+  "law_type": "MinisterialOrdinance",
+  "law_title": "測量法施行規則",
+  "law_title_kana": "そくりょうほうしこうきそく",
+  "abbrev": null,
+  "category": "土地",
+  "updated": "2026-12-16T10:35:33+09:00",
+  "amendment_promulgate_date": "2026-11-30",
+  "amendment_enforcement_date": "2026-12-03",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "508M60000800090",
+  "amendment_law_title": "測量法施行規則の一部を改正する省令",
+  "amendment_law_num": "令和八年国土交通省令第九十号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "324M50004000016_20261203_508M60000800090",
+   "amendment_promulgate_date": "2026-11-30",
+   "amendment_enforcement_date": "2026-12-03",
+   "amendment_law_id": "508M60000800090",
+   "amendment_law_title": "測量法施行規則の一部を改正する省令",
+   "amendment_law_num": "令和八年国土交通省令第九十号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "324M50004000016_20250401_507M60000800002",
+   "amendment_promulgate_date": "2025-01-17",
+   "amendment_enforcement_date": "2025-04-01",
+   "amendment_law_id": "507M60000800002",
+   "amendment_law_title": "測量法施行規則の一部を改正する省令",
+   "amendment_law_num": "令和七年国土交通省令第二号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "324M50004000016_20240401_506M60000800026",
+   "amendment_promulgate_date": "2024-03-29",
+   "amendment_enforcement_date": "2024-04-01",
+   "amendment_law_id": "506M60000800026",
+   "amendment_law_title": "国土交通省の所管する法律の規定に基づく立入検査等の際に携帯する職員の身分を示す証明書の様式の特例に関する省令の一部を改正する省令",
+   "amendment_law_num": "令和六年国土交通省令第二十六号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "324M50004000016_20230920_505M60000800071",
+   "amendment_promulgate_date": "2023-09-20",
+   "amendment_enforcement_date": "2023-09-20",
+   "amendment_law_id": "505M60000800071",
+   "amendment_law_title": "測量法施行規則の一部を改正する省令",
+   "amendment_law_num": "令和五年国土交通省令第七十一号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "324M50004000016_20230228_504M60000800007",
+   "amendment_promulgate_date": "2022-02-28",
+   "amendment_enforcement_date": "2023-02-28",
+   "amendment_law_id": "504M60000800007",
+   "amendment_law_title": "写真のサイズ等の見直し等のための国土交通省関係省令の一部を改正する省令",
+   "amendment_law_num": "令和四年国土交通省令第七号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "324M50004000016_20210101_502M60000800098",
+   "amendment_promulgate_date": "2020-12-23",
+   "amendment_enforcement_date": "2021-01-01",
+   "amendment_law_id": "502M60000800098",
+   "amendment_law_title": "押印を求める手続の見直し等のための国土交通省関係省令の一部を改正する省令",
+   "amendment_law_num": "令和二年国土交通省令第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "324M50004000016_20200401_502M60000800016",
+   "amendment_promulgate_date": "2020-03-18",
+   "amendment_enforcement_date": "2020-04-01",
+   "amendment_law_id": "502M60000800016",
+   "amendment_law_title": "測量法施行規則の一部を改正する省令",
+   "amendment_law_num": "令和二年国土交通省令第十六号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "324M50004000016_20190701_501M60000800020",
+   "amendment_promulgate_date": "2019-06-28",
+   "amendment_enforcement_date": "2019-07-01",
+   "amendment_law_id": "501M60000800020",
+   "amendment_law_title": "不正競争防止法等の一部を改正する法律の施行に伴う国土交通省関係省令の整理等に関する省令",
+   "amendment_law_num": "令和元年国土交通省令第二十号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "324M50004000016_20190507_501M60000800001",
+   "amendment_promulgate_date": "2019-05-07",
+   "amendment_enforcement_date": "2019-05-07",
+   "amendment_law_id": "501M60000800001",
+   "amendment_law_title": "水害予防組合法による予算調製の式及び費目流用その他財務に関する件等の一部を改正する省令",
+   "amendment_law_num": "令和元年国土交通省令第一号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "324M50004000016_20190401_429M60000800056",
+   "amendment_promulgate_date": "2017-09-29",
+   "amendment_enforcement_date": "2019-04-01",
+   "amendment_law_id": "429M60000800056",
+   "amendment_law_title": "学校教育法の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令",
+   "amendment_law_num": "平成二十九年国土交通省令第五十六号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "324M50004000016_20140401_426M60000800021",
+   "amendment_promulgate_date": "2014-03-25",
+   "amendment_enforcement_date": "2014-04-01",
+   "amendment_law_id": "426M60000800021",
+   "amendment_law_num": "平成二十六年国土交通省令第二十一号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [],
+ "article1": null,
+ "_meta": {
+  "first_seen": "1949-09-01",
+  "fetched_at": "2026-12-16",
+  "updated": "2026-12-16T10:35:33+09:00"
+ }
+}

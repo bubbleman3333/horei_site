@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "412CO0000000252_20270401_508CO0000000369",
+   "amendment_promulgate_date": "2026-12-02",
+   "amendment_enforcement_date": "2027-04-01",
+   "amendment_law_id": "508CO0000000369",
+   "amendment_law_title": "社会福祉法施行令等の一部を改正する政令",
+   "amendment_law_num": "令和八年政令第三百六十九号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
    "law_revision_id": "412CO0000000252_20270401_507CO0000000341",
    "amendment_promulgate_date": "2025-10-01",
    "amendment_enforcement_date": "2027-04-01",
@@ -423,16 +433,6 @@
    "amendment_law_num": "平成三十一年政令第百五十五号",
    "amendment_type": "3",
    "current_revision_status": "PreviousEnforced"
-  },
-  {
-   "law_revision_id": "412CO0000000252_20191201_501CO0000000170",
-   "amendment_promulgate_date": "2019-11-29",
-   "amendment_enforcement_date": "2019-12-01",
-   "amendment_law_id": "501CO0000000170",
-   "amendment_law_title": "成育過程にある者及びその保護者並びに妊産婦に対し必要な成育医療等を切れ目なく提供するための施策の総合的な推進に関する法律施行令",
-   "amendment_law_num": "令和元年政令第百七十号",
-   "amendment_type": "3",
-   "current_revision_status": "PreviousEnforced"
   }
  ],
  "toc": [
@@ -448,7 +448,7 @@
  },
  "_meta": {
   "first_seen": "2000-06-07",
-  "fetched_at": "2026-10-02",
+  "fetched_at": "2026-12-16",
   "updated": "2026-10-01T04:43:30+09:00"
  }
 }

@@ -10,20 +10,20 @@
   "promulgation_date": "2002-07-26"
  },
  "revision_info": {
-  "law_revision_id": "414AC0000000094_20261209_508AC0000000092",
+  "law_revision_id": "414AC0000000094_20261216_508AC0000000094",
   "law_type": "Act",
   "law_title": "独立行政法人エネルギー・金属鉱物資源機構法",
   "law_title_kana": "どくりつぎょうせいほうじんえねるぎーきんぞくこうぶつしげんきこうほう",
   "abbrev": "ＪＯＧＭＥＣ法",
   "category": "行政組織",
-  "updated": "2026-12-09T13:36:14+09:00",
-  "amendment_promulgate_date": "2026-12-09",
-  "amendment_enforcement_date": "2026-12-09",
+  "updated": "2026-12-16T10:32:39+09:00",
+  "amendment_promulgate_date": "2026-12-16",
+  "amendment_enforcement_date": "2026-12-16",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508AC0000000092",
-  "amendment_law_title": "原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律",
-  "amendment_law_num": "令和八年法律第九十二号",
+  "amendment_law_id": "508AC0000000094",
+  "amendment_law_title": "独立行政法人エネルギー・金属鉱物資源機構法の一部を改正する法律",
+  "amendment_law_num": "令和八年法律第九十四号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -54,6 +54,28 @@
    "current_revision_status": "UnEnforced"
   },
   {
+   "law_revision_id": "414AC0000000094_20270315_508AC0000000094",
+   "amendment_promulgate_date": "2026-12-16",
+   "amendment_enforcement_date": "2027-03-15",
+   "amendment_enforcement_comment": "公布の日から起算して三月を超えない範囲内において政令で定める日",
+   "amendment_scheduled_enforcement_date": "2027-03-15",
+   "amendment_law_id": "508AC0000000094",
+   "amendment_law_title": "独立行政法人エネルギー・金属鉱物資源機構法の一部を改正する法律",
+   "amendment_law_num": "令和八年法律第九十四号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "414AC0000000094_20261216_508AC0000000094",
+   "amendment_promulgate_date": "2026-12-16",
+   "amendment_enforcement_date": "2026-12-16",
+   "amendment_law_id": "508AC0000000094",
+   "amendment_law_title": "独立行政法人エネルギー・金属鉱物資源機構法の一部を改正する法律",
+   "amendment_law_num": "令和八年法律第九十四号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "414AC0000000094_20261209_508AC0000000092",
    "amendment_promulgate_date": "2026-12-09",
    "amendment_enforcement_date": "2026-12-09",
@@ -61,7 +83,7 @@
    "amendment_law_title": "原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律",
    "amendment_law_num": "令和八年法律第九十二号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "414AC0000000094_20260522_506AC0000000038",
@@ -250,7 +272,7 @@
  },
  "_meta": {
   "first_seen": "2002-07-26",
-  "fetched_at": "2026-12-10",
-  "updated": "2026-12-09T13:36:14+09:00"
+  "fetched_at": "2026-12-16",
+  "updated": "2026-12-16T10:32:39+09:00"
  }
 }
