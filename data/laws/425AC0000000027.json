@@ -80,6 +80,16 @@
    "current_revision_status": "UnEnforced"
   },
   {
+   "law_revision_id": "425AC0000000027_20270401_508AC0000000102",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2027-04-01",
+   "amendment_law_id": "508AC0000000102",
+   "amendment_law_title": "租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律",
+   "amendment_law_num": "令和八年法律第百二号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
    "law_revision_id": "425AC0000000027_20270117_508AC0000000056",
    "amendment_promulgate_date": "2026-07-17",
    "amendment_enforcement_date": "2027-01-17",
@@ -428,16 +438,6 @@
    "amendment_law_num": "令和三年法律第三十九号",
    "amendment_type": "3",
    "current_revision_status": "PreviousEnforced"
-  },
-  {
-   "law_revision_id": "425AC0000000027_20240301_503AC0000000037",
-   "amendment_promulgate_date": "2021-05-19",
-   "amendment_enforcement_date": "2024-03-01",
-   "amendment_law_id": "503AC0000000037",
-   "amendment_law_title": "デジタル社会の形成を図るための関係法律の整備に関する法律",
-   "amendment_law_num": "令和三年法律第三十七号",
-   "amendment_type": "3",
-   "current_revision_status": "PreviousEnforced"
   }
  ],
  "toc": [
@@ -461,7 +461,7 @@
  },
  "_meta": {
   "first_seen": "2013-05-31",
-  "fetched_at": "2026-10-28",
+  "fetched_at": "2026-12-19",
   "updated": "2026-10-27T16:36:08+09:00"
  }
 }

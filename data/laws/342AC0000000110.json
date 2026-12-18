@@ -1,0 +1,86 @@
+{
+ "law_info": {
+  "law_type": "Act",
+  "law_id": "342AC0000000110",
+  "law_num": "昭和四十二年法律第百十号",
+  "law_num_era": "Showa",
+  "law_num_year": 42,
+  "law_num_type": "Act",
+  "law_num_num": "110",
+  "promulgation_date": "1967-08-01"
+ },
+ "revision_info": {
+  "law_revision_id": "342AC0000000110_20261218_508AC0000000098",
+  "law_type": "Act",
+  "law_title": "公共用飛行場周辺における航空機騒音による障害の防止等に関する法律",
+  "law_title_kana": "こうきょうようひこうじょうしゅうへんにおけるこうくうきそうおんによるしょうがいのぼうしとうにかんするほうりつ",
+  "abbrev": "航空機騒音障害防止法,航空機騒音防止法,騒防法",
+  "category": "環境保全",
+  "updated": "2026-12-18T10:58:17+09:00",
+  "amendment_promulgate_date": "2026-12-18",
+  "amendment_enforcement_date": "2026-12-18",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "508AC0000000098",
+  "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+  "amendment_law_num": "令和八年法律第九十八号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "342AC0000000110_20280617_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2028-06-17",
+   "amendment_enforcement_comment": "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日",
+   "amendment_scheduled_enforcement_date": "2028-06-17",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "342AC0000000110_20261218_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2026-12-18",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "342AC0000000110_20160401_426AC0000000069",
+   "amendment_promulgate_date": "2014-06-13",
+   "amendment_enforcement_date": "2016-04-01",
+   "amendment_law_id": "426AC0000000069",
+   "amendment_law_title": "行政不服審査法の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "平成二十六年法律第六十九号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [
+  "第一章　総則",
+  "第二章　航空機騒音による障害の防止等",
+  "第三章　独立行政法人空港周辺整備機構",
+  "第四章　雑則",
+  "第五章　罰則"
+ ],
+ "article1": {
+  "caption": "（目的）",
+  "title": "第一条",
+  "paragraphs": [
+   "この法律は、公共用飛行場の周辺における航空機の騒音により生ずる障害の防止、航空機の離着陸のひん繁な実施により生ずる損失の補償その他必要な措置について定めることにより、関係住民の生活の安定及び福祉の向上に寄与することを目的とする。"
+  ]
+ },
+ "_meta": {
+  "first_seen": "1967-08-01",
+  "fetched_at": "2026-12-19",
+  "updated": "2026-12-18T10:58:17+09:00"
+ }
+}

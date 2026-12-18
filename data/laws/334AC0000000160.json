@@ -1,0 +1,180 @@
+{
+ "law_info": {
+  "law_type": "Act",
+  "law_id": "334AC0000000160",
+  "law_num": "昭和三十四年法律第百六十号",
+  "law_num_era": "Showa",
+  "law_num_year": 34,
+  "law_num_type": "Act",
+  "law_num_num": "160",
+  "promulgation_date": "1959-05-09"
+ },
+ "revision_info": {
+  "law_revision_id": "334AC0000000160_20261218_508AC0000000098",
+  "law_type": "Act",
+  "law_title": "中小企業退職金共済法",
+  "law_title_kana": "ちゅうしょうきぎょうたいしょくきんきょうさいほう",
+  "abbrev": "中退法",
+  "category": "労働",
+  "updated": "2026-12-18T10:51:26+09:00",
+  "amendment_promulgate_date": "2026-12-18",
+  "amendment_enforcement_date": "2026-12-18",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "508AC0000000098",
+  "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+  "amendment_law_num": "令和八年法律第九十八号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "334AC0000000160_20280617_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2028-06-17",
+   "amendment_enforcement_comment": "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日",
+   "amendment_scheduled_enforcement_date": "2028-06-17",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "334AC0000000160_20261218_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2026-12-18",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "334AC0000000160_20250601_504AC0000000068",
+   "amendment_promulgate_date": "2022-06-17",
+   "amendment_enforcement_date": "2025-06-01",
+   "amendment_law_id": "504AC0000000068",
+   "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+   "amendment_law_num": "令和四年法律第六十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "334AC0000000160_20220617_504AC0000000068",
+   "amendment_promulgate_date": "2022-06-17",
+   "amendment_enforcement_date": "2022-06-17",
+   "amendment_law_id": "504AC0000000068",
+   "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+   "amendment_law_num": "令和四年法律第六十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "334AC0000000160_20220501_502AC0000000040",
+   "amendment_promulgate_date": "2020-06-05",
+   "amendment_enforcement_date": "2022-05-01",
+   "amendment_law_id": "502AC0000000040",
+   "amendment_law_title": "年金制度の機能強化のための国民年金法等の一部を改正する法律",
+   "amendment_law_num": "令和二年法律第四十号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "334AC0000000160_20201001_501AC0000000016",
+   "amendment_promulgate_date": "2019-05-31",
+   "amendment_enforcement_date": "2020-10-01",
+   "amendment_law_id": "501AC0000000016",
+   "amendment_law_title": "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律",
+   "amendment_law_num": "令和元年法律第十六号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "334AC0000000160_20200605_502AC0000000040",
+   "amendment_promulgate_date": "2020-06-05",
+   "amendment_enforcement_date": "2020-06-05",
+   "amendment_law_id": "502AC0000000040",
+   "amendment_law_title": "年金制度の機能強化のための国民年金法等の一部を改正する法律",
+   "amendment_law_num": "令和二年法律第四十号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "334AC0000000160_20200401_429AC0000000045",
+   "amendment_promulgate_date": "2017-06-02",
+   "amendment_enforcement_date": "2020-04-01",
+   "amendment_law_id": "429AC0000000045",
+   "amendment_law_title": "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "平成二十九年法律第四十五号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "334AC0000000160_20190531_501AC0000000016",
+   "amendment_promulgate_date": "2019-05-31",
+   "amendment_enforcement_date": "2019-05-31",
+   "amendment_law_id": "501AC0000000016",
+   "amendment_law_title": "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律",
+   "amendment_law_num": "令和元年法律第十六号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "334AC0000000160_20180501_428AC0000000066",
+   "amendment_promulgate_date": "2016-06-03",
+   "amendment_enforcement_date": "2018-05-01",
+   "amendment_law_id": "428AC0000000066",
+   "amendment_law_title": "確定拠出年金法等の一部を改正する法律",
+   "amendment_law_num": "平成二十八年法律第六十六号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "334AC0000000160_20170602_429AC0000000045",
+   "amendment_promulgate_date": "2017-06-02",
+   "amendment_enforcement_date": "2017-06-02",
+   "amendment_law_id": "429AC0000000045",
+   "amendment_law_title": "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "平成二十九年法律第四十五号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "334AC0000000160_20170101_428AC0000000066",
+   "amendment_promulgate_date": "2016-06-03",
+   "amendment_enforcement_date": "2017-01-01",
+   "amendment_law_id": "428AC0000000066",
+   "amendment_law_title": "確定拠出年金法等の一部を改正する法律",
+   "amendment_law_num": "平成二十八年法律第六十六号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [
+  "第一章　総則",
+  "第二章　退職金共済契約",
+  "第三章　共済契約者及び被共済者",
+  "第四章　特定業種退職金共済契約",
+  "第五章　退職金共済契約と特定業種退職金共済契約との関係",
+  "第六章　独立行政法人勤労者退職金共済機構",
+  "第七章　国の補助",
+  "第八章　雑則",
+  "第九章　罰則"
+ ],
+ "article1": {
+  "caption": "（目的）",
+  "title": "第一条",
+  "paragraphs": [
+   "この法律は、中小企業の従業員について、中小企業者の相互扶助の精神に基づき、その拠出による退職金共済制度を確立し、もつてこれらの従業員の福祉の増進と中小企業の振興に寄与すること等を目的とする。"
+  ]
+ },
+ "_meta": {
+  "first_seen": "1959-05-09",
+  "fetched_at": "2026-12-19",
+  "updated": "2026-12-18T10:51:26+09:00"
+ }
+}

@@ -10,20 +10,20 @@
   "promulgation_date": "1970-05-20"
  },
  "revision_info": {
-  "law_revision_id": "345AC0000000082_20260903_508AC0000000027",
+  "law_revision_id": "345AC0000000082_20261218_508AC0000000098",
   "law_type": "Act",
   "law_title": "地方道路公社法",
   "law_title_kana": "ちほうどうろこうしゃほう",
   "abbrev": null,
   "category": "道路",
-  "updated": "2026-09-03T00:20:45+09:00",
-  "amendment_promulgate_date": "2026-06-03",
-  "amendment_enforcement_date": "2026-09-03",
+  "updated": "2026-12-18T15:05:34+09:00",
+  "amendment_promulgate_date": "2026-12-18",
+  "amendment_enforcement_date": "2026-12-18",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508AC0000000027",
-  "amendment_law_title": "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律",
-  "amendment_law_num": "令和八年法律第二十七号",
+  "amendment_law_id": "508AC0000000098",
+  "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+  "amendment_law_num": "令和八年法律第九十八号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -32,6 +32,28 @@
  },
  "revisions": [
   {
+   "law_revision_id": "345AC0000000082_20280617_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2028-06-17",
+   "amendment_enforcement_comment": "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日",
+   "amendment_scheduled_enforcement_date": "2028-06-17",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "345AC0000000082_20261218_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2026-12-18",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "345AC0000000082_20260903_508AC0000000027",
    "amendment_promulgate_date": "2026-06-03",
    "amendment_enforcement_date": "2026-09-03",
@@ -39,7 +61,7 @@
    "amendment_law_title": "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律",
    "amendment_law_num": "令和八年法律第二十七号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "345AC0000000082_20130614_425AC0000000044",
@@ -71,7 +93,7 @@
  },
  "_meta": {
   "first_seen": "1970-05-20",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-09-03T00:20:45+09:00"
+  "fetched_at": "2026-12-19",
+  "updated": "2026-12-18T15:05:34+09:00"
  }
 }

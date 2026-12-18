@@ -1,0 +1,188 @@
+{
+ "law_info": {
+  "law_type": "Act",
+  "law_id": "329AC0000000162",
+  "law_num": "昭和二十九年法律第百六十二号",
+  "law_num_era": "Showa",
+  "law_num_year": 29,
+  "law_num_type": "Act",
+  "law_num_num": "162",
+  "promulgation_date": "1954-06-08"
+ },
+ "revision_info": {
+  "law_revision_id": "329AC0000000162_20250601_504AC0000000068",
+  "law_type": "Act",
+  "law_title": "警察法",
+  "law_title_kana": "けいさつほう",
+  "abbrev": null,
+  "category": "警察",
+  "updated": "2025-06-01T09:39:01+09:00",
+  "amendment_promulgate_date": "2022-06-17",
+  "amendment_enforcement_date": "2025-06-01",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "504AC0000000068",
+  "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+  "amendment_law_num": "令和四年法律第六十八号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "329AC0000000162_20280617_508AC0000000096",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2028-06-17",
+   "amendment_enforcement_comment": "公布の日から起算して一年六月を超えない範囲内において政令で定める日",
+   "amendment_scheduled_enforcement_date": "2028-06-17",
+   "amendment_law_id": "508AC0000000096",
+   "amendment_law_title": "重要施設周辺及び国境離島等における土地等の利用状況の調査及び利用の規制等に関する法律の一部を改正する法律",
+   "amendment_law_num": "令和八年法律第九十六号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "329AC0000000162_20250601_504AC0000000068",
+   "amendment_promulgate_date": "2022-06-17",
+   "amendment_enforcement_date": "2025-06-01",
+   "amendment_law_id": "504AC0000000068",
+   "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+   "amendment_law_num": "令和四年法律第六十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "329AC0000000162_20230601_504AC0000000097",
+   "amendment_promulgate_date": "2022-12-09",
+   "amendment_enforcement_date": "2023-06-01",
+   "amendment_law_id": "504AC0000000097",
+   "amendment_law_title": "国際的な不正資金等の移動等に対処するための国際連合安全保障理事会決議第千二百六十七号等を踏まえ我が国が実施する国際テロリストの財産の凍結等に関する特別措置法等の一部を改正する法律",
+   "amendment_law_num": "令和四年法律第九十七号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "329AC0000000162_20230401_503AC0000000063",
+   "amendment_promulgate_date": "2021-06-11",
+   "amendment_enforcement_date": "2023-04-01",
+   "amendment_law_id": "503AC0000000063",
+   "amendment_law_title": "地方公務員法の一部を改正する法律",
+   "amendment_law_num": "令和三年法律第六十三号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "329AC0000000162_20230401_503AC0000000061",
+   "amendment_promulgate_date": "2021-06-11",
+   "amendment_enforcement_date": "2023-04-01",
+   "amendment_law_id": "503AC0000000061",
+   "amendment_law_title": "国家公務員法等の一部を改正する法律",
+   "amendment_law_num": "令和三年法律第六十一号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "329AC0000000162_20220617_504AC0000000068",
+   "amendment_promulgate_date": "2022-06-17",
+   "amendment_enforcement_date": "2022-06-17",
+   "amendment_law_id": "504AC0000000068",
+   "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+   "amendment_law_num": "令和四年法律第六十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "329AC0000000162_20220401_504AC0000000006",
+   "amendment_promulgate_date": "2022-03-31",
+   "amendment_enforcement_date": "2022-04-01",
+   "amendment_law_id": "504AC0000000006",
+   "amendment_law_title": "警察法の一部を改正する法律",
+   "amendment_law_num": "令和四年法律第六号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "329AC0000000162_20210611_503AC0000000061",
+   "amendment_promulgate_date": "2021-06-11",
+   "amendment_enforcement_date": "2021-06-11",
+   "amendment_law_id": "503AC0000000061",
+   "amendment_law_title": "国家公務員法等の一部を改正する法律",
+   "amendment_law_num": "令和三年法律第六十一号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "329AC0000000162_20200401_429AC0000000029",
+   "amendment_promulgate_date": "2017-05-17",
+   "amendment_enforcement_date": "2020-04-01",
+   "amendment_law_id": "429AC0000000029",
+   "amendment_law_title": "地方公務員法及び地方自治法の一部を改正する法律",
+   "amendment_law_num": "平成二十九年法律第二十九号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "329AC0000000162_20190401_431AC0000000013",
+   "amendment_promulgate_date": "2019-04-01",
+   "amendment_enforcement_date": "2019-04-01",
+   "amendment_law_id": "431AC0000000013",
+   "amendment_law_title": "警察法の一部を改正する法律",
+   "amendment_law_num": "平成三十一年法律第十三号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "329AC0000000162_20190105_426AC0000000057",
+   "amendment_promulgate_date": "2014-06-04",
+   "amendment_enforcement_date": "2019-01-05",
+   "amendment_law_id": "426AC0000000057",
+   "amendment_law_title": "重大な犯罪を防止し、及びこれと戦う上での協力の強化に関する日本国政府とアメリカ合衆国政府との間の協定の実施に関する法律",
+   "amendment_law_num": "平成二十六年法律第五十七号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "329AC0000000162_20170601_428AC0000000094",
+   "amendment_promulgate_date": "2016-12-02",
+   "amendment_enforcement_date": "2017-06-01",
+   "amendment_law_id": "428AC0000000094",
+   "amendment_law_title": "公職選挙法及び最高裁判所裁判官国民審査法の一部を改正する法律",
+   "amendment_law_num": "平成二十八年法律第九十四号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "329AC0000000162_20161130_428AC1000000073",
+   "amendment_promulgate_date": "2016-06-07",
+   "amendment_enforcement_date": "2016-11-30",
+   "amendment_law_id": "428AC1000000073",
+   "amendment_law_title": "国外犯罪被害弔慰金等の支給に関する法律",
+   "amendment_law_num": "平成二十八年法律第七十三号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [
+  "第一章　総則",
+  "第二章　国家公安委員会",
+  "第三章　警察庁",
+  "第四章　都道府県警察",
+  "第五章　警察職員",
+  "第六章　緊急事態の特別措置",
+  "第七章　雑則"
+ ],
+ "article1": {
+  "caption": "（この法律の目的）",
+  "title": "第一条",
+  "paragraphs": [
+   "この法律は、個人の権利と自由を保護し、公共の安全と秩序を維持するため、民主的理念を基調とする警察の管理と運営を保障し、且つ、能率的にその任務を遂行するに足る警察の組織を定めることを目的とする。"
+  ]
+ },
+ "_meta": {
+  "first_seen": "1954-06-08",
+  "fetched_at": "2026-12-19",
+  "updated": "2025-06-01T09:39:01+09:00"
+ }
+}

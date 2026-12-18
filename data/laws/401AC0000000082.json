@@ -10,20 +10,20 @@
   "promulgation_date": "1989-12-19"
  },
  "revision_info": {
-  "law_revision_id": "401AC0000000082_20250601_504AC0000000068",
+  "law_revision_id": "401AC0000000082_20261218_508AC0000000098",
   "law_type": "Act",
   "law_title": "貨物利用運送事業法",
   "law_title_kana": "かもつりよううんそうじぎょうほう",
   "abbrev": null,
   "category": "貨物運送",
-  "updated": "2025-06-01T17:05:03+09:00",
-  "amendment_promulgate_date": "2022-06-17",
-  "amendment_enforcement_date": "2025-06-01",
+  "updated": "2026-12-18T10:02:35+09:00",
+  "amendment_promulgate_date": "2026-12-18",
+  "amendment_enforcement_date": "2026-12-18",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "504AC0000000068",
-  "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄",
-  "amendment_law_num": "令和四年法律第六十八号",
+  "amendment_law_id": "508AC0000000098",
+  "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+  "amendment_law_num": "令和八年法律第九十八号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -31,6 +31,18 @@
   "current_revision_status": "CurrentEnforced"
  },
  "revisions": [
+  {
+   "law_revision_id": "401AC0000000082_20280617_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2028-06-17",
+   "amendment_enforcement_comment": "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日",
+   "amendment_scheduled_enforcement_date": "2028-06-17",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
   {
    "law_revision_id": "401AC0000000082_20280610_507AC1000000060",
    "amendment_promulgate_date": "2025-06-11",
@@ -44,6 +56,16 @@
    "current_revision_status": "UnEnforced"
   },
   {
+   "law_revision_id": "401AC0000000082_20261218_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2026-12-18",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "401AC0000000082_20250601_504AC0000000068",
    "amendment_promulgate_date": "2022-06-17",
    "amendment_enforcement_date": "2025-06-01",
@@ -51,7 +73,7 @@
    "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄",
    "amendment_law_num": "令和四年法律第六十八号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "401AC0000000082_20250401_506AC0000000023",
@@ -120,7 +142,7 @@
  },
  "_meta": {
   "first_seen": "1989-12-19",
-  "fetched_at": "2026-12-08",
-  "updated": "2025-06-01T17:05:03+09:00"
+  "fetched_at": "2026-12-19",
+  "updated": "2026-12-18T10:02:35+09:00"
  }
 }

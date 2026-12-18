@@ -10,20 +10,20 @@
   "promulgation_date": "1951-06-01"
  },
  "revision_info": {
-  "law_revision_id": "326AC0000000185_20260401_508AC0000000002",
+  "law_revision_id": "326AC0000000185_20261218_508AC0000000098",
   "law_type": "Act",
   "law_title": "道路運送車両法",
   "law_title_kana": "どうろうんそうしゃりょうほう",
   "abbrev": null,
   "category": "陸運",
-  "updated": "2026-04-14T15:02:01+09:00",
-  "amendment_promulgate_date": "2026-03-31",
-  "amendment_enforcement_date": "2026-04-01",
+  "updated": "2026-12-18T10:42:26+09:00",
+  "amendment_promulgate_date": "2026-12-18",
+  "amendment_enforcement_date": "2026-12-18",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508AC0000000002",
-  "amendment_law_title": "地方税法等の一部を改正する法律",
-  "amendment_law_num": "令和八年法律第二号",
+  "amendment_law_id": "508AC0000000098",
+  "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+  "amendment_law_num": "令和八年法律第九十八号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -32,6 +32,28 @@
  },
  "revisions": [
   {
+   "law_revision_id": "326AC0000000185_20280617_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2028-06-17",
+   "amendment_enforcement_comment": "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日",
+   "amendment_scheduled_enforcement_date": "2028-06-17",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "326AC0000000185_20261218_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2026-12-18",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "326AC0000000185_20260401_508AC0000000002",
    "amendment_promulgate_date": "2026-03-31",
    "amendment_enforcement_date": "2026-04-01",
@@ -39,7 +61,7 @@
    "amendment_law_title": "地方税法等の一部を改正する法律",
    "amendment_law_num": "令和八年法律第二号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "326AC0000000185_20250601_504AC0000000068",
@@ -304,7 +326,7 @@
  },
  "_meta": {
   "first_seen": "1951-06-01",
-  "fetched_at": "2026-09-21",
-  "updated": "2026-04-14T15:02:01+09:00"
+  "fetched_at": "2026-12-19",
+  "updated": "2026-12-18T10:42:26+09:00"
  }
 }

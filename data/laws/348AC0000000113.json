@@ -1,0 +1,156 @@
+{
+ "law_info": {
+  "law_type": "Act",
+  "law_id": "348AC0000000113",
+  "law_num": "昭和四十八年法律第百十三号",
+  "law_num_era": "Showa",
+  "law_num_year": 48,
+  "law_num_type": "Act",
+  "law_num_num": "113",
+  "promulgation_date": "1973-10-12"
+ },
+ "revision_info": {
+  "law_revision_id": "348AC0000000113_20261218_508AC0000000098",
+  "law_type": "Act",
+  "law_title": "運輸安全委員会設置法",
+  "law_title_kana": "うんゆあんぜんいいんかいせっちほう",
+  "abbrev": null,
+  "category": "行政組織",
+  "updated": "2026-12-18T10:31:25+09:00",
+  "amendment_promulgate_date": "2026-12-18",
+  "amendment_enforcement_date": "2026-12-18",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "508AC0000000098",
+  "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+  "amendment_law_num": "令和八年法律第九十八号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "348AC0000000113_20280617_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2028-06-17",
+   "amendment_enforcement_comment": "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日",
+   "amendment_scheduled_enforcement_date": "2028-06-17",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "348AC0000000113_20261218_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2026-12-18",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "348AC0000000113_20250601_504AC0000000068",
+   "amendment_promulgate_date": "2022-06-17",
+   "amendment_enforcement_date": "2025-06-01",
+   "amendment_law_id": "504AC0000000068",
+   "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+   "amendment_law_num": "令和四年法律第六十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "348AC0000000113_20221205_503AC0000000065",
+   "amendment_promulgate_date": "2021-06-11",
+   "amendment_enforcement_date": "2022-12-05",
+   "amendment_law_id": "503AC0000000065",
+   "amendment_law_title": "航空法等の一部を改正する法律",
+   "amendment_law_num": "令和三年法律第六十五号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "348AC0000000113_20220617_504AC0000000068",
+   "amendment_promulgate_date": "2022-06-17",
+   "amendment_enforcement_date": "2022-06-17",
+   "amendment_law_id": "504AC0000000068",
+   "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+   "amendment_law_num": "令和四年法律第六十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "348AC0000000113_20220310_503AC0000000065",
+   "amendment_promulgate_date": "2021-06-11",
+   "amendment_enforcement_date": "2022-03-10",
+   "amendment_law_id": "503AC0000000065",
+   "amendment_law_title": "航空法等の一部を改正する法律",
+   "amendment_law_num": "令和三年法律第六十五号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "348AC0000000113_20210611_503AC0000000065",
+   "amendment_promulgate_date": "2021-06-11",
+   "amendment_enforcement_date": "2021-06-11",
+   "amendment_law_id": "503AC0000000065",
+   "amendment_law_title": "航空法等の一部を改正する法律",
+   "amendment_law_num": "令和三年法律第六十五号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "348AC0000000113_20200618_501AC0000000038",
+   "amendment_promulgate_date": "2019-06-19",
+   "amendment_enforcement_date": "2020-06-18",
+   "amendment_law_id": "501AC0000000038",
+   "amendment_law_title": "航空法及び運輸安全委員会設置法の一部を改正する法律",
+   "amendment_law_num": "令和元年法律第三十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "348AC0000000113_20190709_501AC0000000038",
+   "amendment_promulgate_date": "2019-06-19",
+   "amendment_enforcement_date": "2019-07-09",
+   "amendment_law_id": "501AC0000000038",
+   "amendment_law_title": "航空法及び運輸安全委員会設置法の一部を改正する法律",
+   "amendment_law_num": "令和元年法律第三十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "348AC0000000113_20110714_423AC0000000074",
+   "amendment_promulgate_date": "2011-06-24",
+   "amendment_enforcement_date": "2011-07-14",
+   "amendment_law_id": "423AC0000000074",
+   "amendment_law_title": "情報処理の高度化等に対処するための刑法等の一部を改正する法律",
+   "amendment_law_num": "平成二十三年法律第七十四号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [
+  "第一章　総則",
+  "第二章　運輸安全委員会の設置、任務及び所掌事務並びに組織等",
+  "第三章　事故等調査",
+  "第四章　勧告及び意見の陳述",
+  "第五章　雑則"
+ ],
+ "article1": {
+  "caption": "（目的）",
+  "title": "第一条",
+  "paragraphs": [
+   "この法律は、航空事故等、鉄道事故等及び船舶事故等の原因並びに航空事故、鉄道事故及び船舶事故に伴い発生した被害の原因を究明するための調査を適確に行うとともに、これらの調査の結果に基づき国土交通大臣又は原因関係者に対し必要な施策又は措置の実施を求める運輸安全委員会を設置し、もつて航空事故等、鉄道事故等及び船舶事故等の防止並びに航空事故、鉄道事故及び船舶事故が発生した場合における被害の軽減に寄与することを目的とする。"
+  ]
+ },
+ "_meta": {
+  "first_seen": "1973-10-12",
+  "fetched_at": "2026-12-19",
+  "updated": "2026-12-18T10:31:25+09:00"
+ }
+}

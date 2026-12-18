@@ -1,0 +1,106 @@
+{
+ "law_info": {
+  "law_type": "Act",
+  "law_id": "416AC0000000100",
+  "law_num": "平成十六年法律第百号",
+  "law_num_era": "Heisei",
+  "law_num_year": 16,
+  "law_num_type": "Act",
+  "law_num_num": "100",
+  "promulgation_date": "2004-06-09"
+ },
+ "revision_info": {
+  "law_revision_id": "416AC0000000100_20261218_508AC0000000098",
+  "law_type": "Act",
+  "law_title": "独立行政法人日本高速道路保有・債務返済機構法",
+  "law_title_kana": "どくりつぎょうせいほうじんにほんこうそくどうろほゆうさいむへんさいきこうほう",
+  "abbrev": null,
+  "category": "行政組織",
+  "updated": "2026-12-18T11:53:36+09:00",
+  "amendment_promulgate_date": "2026-12-18",
+  "amendment_enforcement_date": "2026-12-18",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "508AC0000000098",
+  "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+  "amendment_law_num": "令和八年法律第九十八号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "416AC0000000100_20280617_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2028-06-17",
+   "amendment_enforcement_comment": "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日",
+   "amendment_scheduled_enforcement_date": "2028-06-17",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "416AC0000000100_20261218_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2026-12-18",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "416AC0000000100_20230906_505AC0000000043",
+   "amendment_promulgate_date": "2023-06-07",
+   "amendment_enforcement_date": "2023-09-06",
+   "amendment_law_id": "505AC0000000043",
+   "amendment_law_title": "道路整備特別措置法及び独立行政法人日本高速道路保有・債務返済機構法の一部を改正する法律",
+   "amendment_law_num": "令和五年法律第四十三号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "416AC0000000100_20230607_505AC0000000043",
+   "amendment_promulgate_date": "2023-06-07",
+   "amendment_enforcement_date": "2023-06-07",
+   "amendment_law_id": "505AC0000000043",
+   "amendment_law_title": "道路整備特別措置法及び独立行政法人日本高速道路保有・債務返済機構法の一部を改正する法律",
+   "amendment_law_num": "令和五年法律第四十三号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "416AC0000000100_20150401_426AC0000000067",
+   "amendment_promulgate_date": "2014-06-13",
+   "amendment_enforcement_date": "2015-04-01",
+   "amendment_law_id": "426AC0000000067",
+   "amendment_law_num": "平成二十六年法律第六十七号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [
+  "第一章　総則",
+  "第二章　役員及び職員",
+  "第三章　業務",
+  "第四章　財務及び会計",
+  "第五章　雑則",
+  "第六章　罰則"
+ ],
+ "article1": {
+  "caption": "（目的）",
+  "title": "第一条",
+  "paragraphs": [
+   "この法律は、独立行政法人日本高速道路保有・債務返済機構の名称、目的、業務の範囲等に関する事項を定めることを目的とする。"
+  ]
+ },
+ "_meta": {
+  "first_seen": "2004-06-09",
+  "fetched_at": "2026-12-19",
+  "updated": "2026-12-18T11:53:36+09:00"
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "law_info": {
+  "law_type": "Act",
+  "law_id": "505AC0000000046",
+  "law_num": "令和五年法律第四十六号",
+  "law_num_era": "Reiwa",
+  "law_num_year": 5,
+  "law_num_type": "Act",
+  "law_num_num": "046",
+  "promulgation_date": "2023-06-07"
+ },
+ "revision_info": {
+  "law_revision_id": "505AC0000000046_20261218_508AC0000000098",
+  "law_type": "Act",
+  "law_title": "国立健康危機管理研究機構法",
+  "law_title_kana": "こくりつけんこうききかんりけんきゅうきこうほう",
+  "abbrev": null,
+  "category": "厚生",
+  "updated": "2026-12-18T10:59:39+09:00",
+  "amendment_promulgate_date": "2026-12-18",
+  "amendment_enforcement_date": "2026-12-18",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "508AC0000000098",
+  "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+  "amendment_law_num": "令和八年法律第九十八号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "505AC0000000046_20280617_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2028-06-17",
+   "amendment_enforcement_comment": "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日",
+   "amendment_scheduled_enforcement_date": "2028-06-17",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "505AC0000000046_20261218_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2026-12-18",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "505AC0000000046_20250401_000000000000000",
+   "amendment_promulgate_date": "2023-06-07",
+   "amendment_enforcement_date": "2025-04-01",
+   "amendment_type": "1",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "505AC0000000046_20241001_506AC0000000047",
+   "amendment_promulgate_date": "2024-06-12",
+   "amendment_enforcement_date": "2024-10-01",
+   "amendment_law_id": "506AC0000000047",
+   "amendment_law_title": "子ども・子育て支援法等の一部を改正する法律",
+   "amendment_law_num": "令和六年法律第四十七号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "505AC0000000046_20240612_506AC0000000047",
+   "amendment_promulgate_date": "2024-06-12",
+   "amendment_enforcement_date": "2024-06-12",
+   "amendment_law_id": "506AC0000000047",
+   "amendment_law_title": "子ども・子育て支援法等の一部を改正する法律",
+   "amendment_law_num": "令和六年法律第四十七号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "505AC0000000046_20230607_000000000000000",
+   "amendment_promulgate_date": "2023-06-07",
+   "amendment_enforcement_date": "2023-06-07",
+   "amendment_type": "1",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [
+  "第一章　総則",
+  "第二章　役員及び理事会並びに職員",
+  "第三章　服務",
+  "第四章　業務",
+  "第五章　財務及び会計",
+  "第六章　監督",
+  "第七章　雑則",
+  "第八章　罰則"
+ ],
+ "article1": {
+  "caption": "（目的）",
+  "title": "第一条",
+  "paragraphs": [
+   "国立健康危機管理研究機構は、厚生労働大臣の監督の下に、厚生労働大臣と密接な連携を図りながら、感染症並びにそれ以外の疾患でその適切な医療の確保のために海外における症例の収集その他国際的な調査及び研究を特に必要とするもの（以下「感染症その他の疾患」という。）並びに予防及び医療に係る国際協力に関し、調査、研究、分析及び技術の開発並びにこれらの業務に密接に関連する高度かつ専門的な医療の提供、人材の養成等を行うとともに、感染症その他の疾患に係る病原体等の検査等及び医薬品等の試験等を行うことにより、国内における感染症のまん延その他の公衆衛生上重大な危害が生じ、又は生じるおそれがある緊急の事態の予防及びその拡大の防止並びに国内外の公衆衛生の向上及び増進に寄与することを目的とする。"
+  ]
+ },
+ "_meta": {
+  "first_seen": "2023-06-07",
+  "fetched_at": "2026-12-19",
+  "updated": "2026-12-18T10:59:39+09:00"
+ }
+}

@@ -10,20 +10,20 @@
   "promulgation_date": "2002-12-11"
  },
  "revision_info": {
-  "law_revision_id": "414AC0000000147_20261120_508AC0000000029",
+  "law_revision_id": "414AC0000000147_20261218_508AC0000000098",
   "law_type": "Act",
   "law_title": "独立行政法人中小企業基盤整備機構法",
   "law_title_kana": "どくりつぎょうせいほうじんちゅうしょうきぎょうきばんせいびきこうほう",
   "abbrev": "中小機構法",
   "category": "行政組織",
-  "updated": "2026-11-20T00:02:51+09:00",
-  "amendment_promulgate_date": "2026-06-05",
-  "amendment_enforcement_date": "2026-11-20",
+  "updated": "2026-12-18T10:58:10+09:00",
+  "amendment_promulgate_date": "2026-12-18",
+  "amendment_enforcement_date": "2026-12-18",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508AC0000000029",
-  "amendment_law_title": "経済社会情勢の変化を踏まえた企業の事業活動の持続的な発展を図るための産業競争力強化法等の一部を改正する法律",
-  "amendment_law_num": "令和八年法律第二十九号",
+  "amendment_law_id": "508AC0000000098",
+  "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+  "amendment_law_num": "令和八年法律第九十八号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -32,6 +32,28 @@
  },
  "revisions": [
   {
+   "law_revision_id": "414AC0000000147_20280617_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2028-06-17",
+   "amendment_enforcement_comment": "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日",
+   "amendment_scheduled_enforcement_date": "2028-06-17",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "414AC0000000147_20261218_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2026-12-18",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "414AC0000000147_20261120_508AC0000000029",
    "amendment_promulgate_date": "2026-06-05",
    "amendment_enforcement_date": "2026-11-20",
@@ -39,7 +61,7 @@
    "amendment_law_title": "経済社会情勢の変化を踏まえた企業の事業活動の持続的な発展を図るための産業競争力強化法等の一部を改正する法律",
    "amendment_law_num": "令和八年法律第二十九号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "414AC0000000147_20260731_508AC0000000029",
@@ -251,7 +273,7 @@
  },
  "_meta": {
   "first_seen": "2002-12-11",
-  "fetched_at": "2026-11-20",
-  "updated": "2026-11-20T00:02:51+09:00"
+  "fetched_at": "2026-12-19",
+  "updated": "2026-12-18T10:58:10+09:00"
  }
 }

@@ -10,20 +10,20 @@
   "promulgation_date": "1983-05-18"
  },
  "revision_info": {
-  "law_revision_id": "358AC1000000043_20260701_508AC0000000022",
+  "law_revision_id": "358AC1000000043_20261218_508AC0000000098",
   "law_type": "Act",
   "law_title": "浄化槽法",
   "law_title_kana": "じょうかそうほう",
   "abbrev": null,
   "category": "厚生",
-  "updated": "2026-07-01T00:34:12+09:00",
-  "amendment_promulgate_date": "2026-05-22",
-  "amendment_enforcement_date": "2026-07-01",
+  "updated": "2026-12-18T11:17:12+09:00",
+  "amendment_promulgate_date": "2026-12-18",
+  "amendment_enforcement_date": "2026-12-18",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508AC0000000022",
-  "amendment_law_title": "環境省設置法の一部を改正する法律",
-  "amendment_law_num": "令和八年法律第二十二号",
+  "amendment_law_id": "508AC0000000098",
+  "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+  "amendment_law_num": "令和八年法律第九十八号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -31,6 +31,18 @@
   "current_revision_status": "CurrentEnforced"
  },
  "revisions": [
+  {
+   "law_revision_id": "358AC1000000043_20280617_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2028-06-17",
+   "amendment_enforcement_comment": "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日",
+   "amendment_scheduled_enforcement_date": "2028-06-17",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
   {
    "law_revision_id": "358AC1000000043_20270112_508AC0000000065",
    "amendment_promulgate_date": "2026-07-23",
@@ -42,6 +54,16 @@
    "current_revision_status": "UnEnforced"
   },
   {
+   "law_revision_id": "358AC1000000043_20261218_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2026-12-18",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "358AC1000000043_20260701_508AC0000000022",
    "amendment_promulgate_date": "2026-05-22",
    "amendment_enforcement_date": "2026-07-01",
@@ -49,7 +71,7 @@
    "amendment_law_title": "環境省設置法の一部を改正する法律",
    "amendment_law_num": "令和八年法律第二十二号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "358AC1000000043_20250601_504AC0000000068",
@@ -146,7 +168,7 @@
  },
  "_meta": {
   "first_seen": "1983-05-18",
-  "fetched_at": "2026-12-10",
-  "updated": "2026-07-01T00:34:12+09:00"
+  "fetched_at": "2026-12-19",
+  "updated": "2026-12-18T11:17:12+09:00"
  }
 }

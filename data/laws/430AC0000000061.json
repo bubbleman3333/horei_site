@@ -1,0 +1,123 @@
+{
+ "law_info": {
+  "law_type": "Act",
+  "law_id": "430AC0000000061",
+  "law_num": "平成三十年法律第六十一号",
+  "law_num_era": "Heisei",
+  "law_num_year": 30,
+  "law_num_type": "Act",
+  "law_num_num": "061",
+  "promulgation_date": "2018-06-20"
+ },
+ "revision_info": {
+  "law_revision_id": "430AC0000000061_20261218_508AC0000000098",
+  "law_type": "Act",
+  "law_title": "船舶の再資源化解体の適正な実施に関する法律",
+  "law_title_kana": "せんぱくのさいしげんかかいたいのてきせいなじっしにかんするほうりつ",
+  "abbrev": null,
+  "category": "海運",
+  "updated": "2026-12-18T10:44:29+09:00",
+  "amendment_promulgate_date": "2026-12-18",
+  "amendment_enforcement_date": "2026-12-18",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "508AC0000000098",
+  "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+  "amendment_law_num": "令和八年法律第九十八号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "430AC0000000061_20280617_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2028-06-17",
+   "amendment_enforcement_comment": "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日",
+   "amendment_scheduled_enforcement_date": "2028-06-17",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "430AC0000000061_20261218_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2026-12-18",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "430AC0000000061_20250626_000000000000000",
+   "amendment_promulgate_date": "2018-06-20",
+   "amendment_enforcement_date": "2025-06-26",
+   "amendment_law_title": "",
+   "amendment_type": "1",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "430AC0000000061_20250601_504AC0000000068",
+   "amendment_promulgate_date": "2022-06-17",
+   "amendment_enforcement_date": "2025-06-01",
+   "amendment_law_id": "504AC0000000068",
+   "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+   "amendment_law_num": "令和四年法律第六十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "430AC0000000061_20220617_504AC0000000068",
+   "amendment_promulgate_date": "2022-06-17",
+   "amendment_enforcement_date": "2022-06-17",
+   "amendment_law_id": "504AC0000000068",
+   "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+   "amendment_law_num": "令和四年法律第六十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "430AC0000000061_20190401_000000000000000",
+   "amendment_promulgate_date": "2018-06-20",
+   "amendment_enforcement_date": "2019-04-01",
+   "amendment_law_title": "",
+   "amendment_type": "1",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "430AC0000000061_20180620_000000000000000",
+   "amendment_promulgate_date": "2018-06-20",
+   "amendment_enforcement_date": "2018-06-20",
+   "amendment_law_title": "",
+   "amendment_type": "1",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [
+  "第一章　総則",
+  "第二章　有害物質一覧表",
+  "第三章　特定船舶の再資源化解体の許可",
+  "第四章　特定船舶の再資源化解体の実施",
+  "第五章　船級協会",
+  "第六章　監督",
+  "第七章　雑則",
+  "第八章　罰則"
+ ],
+ "article1": {
+  "caption": "（目的）",
+  "title": "第一条",
+  "paragraphs": [
+   "この法律は、船舶の再資源化解体の適正な実施を図り、あわせて二千九年の船舶の安全かつ環境上適正な再資源化のための香港国際条約（以下「条約」という。）の的確な実施を確保するため、特別特定日本船舶の船舶所有者に有害物質一覧表の作成等を義務付けるとともに、特定船舶の再資源化解体の許可の制度、当該許可を受けた者による再資源化解体計画の作成及びその主務大臣による承認の制度並びに特定日本船舶の譲渡し等の承認の制度を設けること等により、船舶の再資源化解体に従事する者の安全及び健康の確保並びに生活環境の保全に資することを目的とする。"
+  ]
+ },
+ "_meta": {
+  "first_seen": "2018-06-20",
+  "fetched_at": "2026-12-19",
+  "updated": "2026-12-18T10:44:29+09:00"
+ }
+}

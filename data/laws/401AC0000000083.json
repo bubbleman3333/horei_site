@@ -10,20 +10,20 @@
   "promulgation_date": "1989-12-19"
  },
  "revision_info": {
-  "law_revision_id": "401AC0000000083_20260521_505AC0000000063",
+  "law_revision_id": "401AC0000000083_20261218_508AC0000000098",
   "law_type": "Act",
   "law_title": "貨物自動車運送事業法",
   "law_title_kana": "かもつじどうしゃうんそうじぎょうほう",
   "abbrev": null,
   "category": "貨物運送",
-  "updated": "2026-05-21T01:50:30+09:00",
-  "amendment_promulgate_date": "2023-06-16",
-  "amendment_enforcement_date": "2026-05-21",
+  "updated": "2026-12-18T10:03:50+09:00",
+  "amendment_promulgate_date": "2026-12-18",
+  "amendment_enforcement_date": "2026-12-18",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "505AC0000000063",
-  "amendment_law_title": "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律",
-  "amendment_law_num": "令和五年法律第六十三号",
+  "amendment_law_id": "508AC0000000098",
+  "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+  "amendment_law_num": "令和八年法律第九十八号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -31,6 +31,18 @@
   "current_revision_status": "CurrentEnforced"
  },
  "revisions": [
+  {
+   "law_revision_id": "401AC0000000083_20280617_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2028-06-17",
+   "amendment_enforcement_comment": "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日",
+   "amendment_scheduled_enforcement_date": "2028-06-17",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
   {
    "law_revision_id": "401AC0000000083_20280610_507AC1000000060",
    "amendment_promulgate_date": "2025-06-11",
@@ -44,6 +56,16 @@
    "current_revision_status": "UnEnforced"
   },
   {
+   "law_revision_id": "401AC0000000083_20261218_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2026-12-18",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "401AC0000000083_20260521_505AC0000000063",
    "amendment_promulgate_date": "2023-06-16",
    "amendment_enforcement_date": "2026-05-21",
@@ -51,7 +73,7 @@
    "amendment_law_title": "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律",
    "amendment_law_num": "令和五年法律第六十三号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "401AC0000000083_20260401_507AC1000000060",
@@ -276,7 +298,7 @@
  },
  "_meta": {
   "first_seen": "1989-12-19",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-05-21T01:50:30+09:00"
+  "fetched_at": "2026-12-19",
+  "updated": "2026-12-18T10:03:50+09:00"
  }
 }

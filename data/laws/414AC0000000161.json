@@ -1,0 +1,156 @@
+{
+ "law_info": {
+  "law_type": "Act",
+  "law_id": "414AC0000000161",
+  "law_num": "平成十四年法律第百六十一号",
+  "law_num_era": "Heisei",
+  "law_num_year": 14,
+  "law_num_type": "Act",
+  "law_num_num": "161",
+  "promulgation_date": "2002-12-13"
+ },
+ "revision_info": {
+  "law_revision_id": "414AC0000000161_20261218_508AC0000000098",
+  "law_type": "Act",
+  "law_title": "国立研究開発法人宇宙航空研究開発機構法",
+  "law_title_kana": "こくりつけんきゅうかいはつほうじんうちゅうこうくうけんきゅうかいはつきこうほう",
+  "abbrev": null,
+  "category": "行政組織",
+  "updated": "2026-12-18T11:06:11+09:00",
+  "amendment_promulgate_date": "2026-12-18",
+  "amendment_enforcement_date": "2026-12-18",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "508AC0000000098",
+  "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+  "amendment_law_num": "令和八年法律第九十八号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "414AC0000000161_20280617_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2028-06-17",
+   "amendment_enforcement_comment": "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日",
+   "amendment_scheduled_enforcement_date": "2028-06-17",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "414AC0000000161_20261218_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2026-12-18",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "414AC0000000161_20250601_504AC0000000068",
+   "amendment_promulgate_date": "2022-06-17",
+   "amendment_enforcement_date": "2025-06-01",
+   "amendment_law_id": "504AC0000000068",
+   "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄",
+   "amendment_law_num": "令和四年法律第六十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414AC0000000161_20240226_505AC0000000082",
+   "amendment_promulgate_date": "2023-12-06",
+   "amendment_enforcement_date": "2024-02-26",
+   "amendment_law_id": "505AC0000000082",
+   "amendment_law_title": "国立研究開発法人宇宙航空研究開発機構法の一部を改正する法律",
+   "amendment_law_num": "令和五年法律第八十二号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414AC0000000161_20220617_504AC0000000068",
+   "amendment_promulgate_date": "2022-06-17",
+   "amendment_enforcement_date": "2022-06-17",
+   "amendment_law_id": "504AC0000000068",
+   "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+   "amendment_law_num": "令和四年法律第六十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414AC0000000161_20210401_502AC0000000063",
+   "amendment_promulgate_date": "2020-06-24",
+   "amendment_enforcement_date": "2021-04-01",
+   "amendment_law_id": "502AC0000000063",
+   "amendment_law_title": "科学技術基本法等の一部を改正する法律",
+   "amendment_law_num": "令和二年法律第六十三号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414AC0000000161_20200624_502AC0000000063",
+   "amendment_promulgate_date": "2020-06-24",
+   "amendment_enforcement_date": "2020-06-24",
+   "amendment_law_id": "502AC0000000063",
+   "amendment_law_title": "科学技術基本法等の一部を改正する法律",
+   "amendment_law_num": "令和二年法律第六十三号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414AC0000000161_20190117_430AC1000000094",
+   "amendment_promulgate_date": "2018-12-14",
+   "amendment_enforcement_date": "2019-01-17",
+   "amendment_law_id": "430AC1000000094",
+   "amendment_law_title": "研究開発システムの改革の推進等による研究開発能力の強化及び研究開発等の効率的推進等に関する法律の一部を改正する法律",
+   "amendment_law_num": "平成三十年法律第九十四号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414AC0000000161_20181115_428AC0000000076",
+   "amendment_promulgate_date": "2016-11-16",
+   "amendment_enforcement_date": "2018-11-15",
+   "amendment_law_id": "428AC0000000076",
+   "amendment_law_title": "人工衛星等の打上げ及び人工衛星の管理に関する法律",
+   "amendment_law_num": "平成二十八年法律第七十六号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "414AC0000000161_20161116_428AC0000000076",
+   "amendment_promulgate_date": "2016-11-16",
+   "amendment_enforcement_date": "2016-11-16",
+   "amendment_law_id": "428AC0000000076",
+   "amendment_law_title": "人工衛星等の打上げ及び人工衛星の管理に関する法律",
+   "amendment_law_num": "平成二十八年法律第七十六号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [
+  "第一章　総則",
+  "第二章　役員及び職員",
+  "第三章　業務等",
+  "第四章　雑則",
+  "第五章　罰則"
+ ],
+ "article1": {
+  "caption": "（目的）",
+  "title": "第一条",
+  "paragraphs": [
+   "この法律は、国立研究開発法人宇宙航空研究開発機構の名称、目的、業務の範囲等に関する事項を定めることを目的とする。"
+  ]
+ },
+ "_meta": {
+  "first_seen": "2002-12-13",
+  "fetched_at": "2026-12-19",
+  "updated": "2026-12-18T11:06:11+09:00"
+ }
+}

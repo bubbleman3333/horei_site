@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "411AC0000000017_20270401_508AC0000000102",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2027-04-01",
+   "amendment_law_id": "508AC0000000102",
+   "amendment_law_title": "租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律",
+   "amendment_law_num": "令和八年法律第百二号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
    "law_revision_id": "411AC0000000017_20260401_508AC0000000003",
    "amendment_promulgate_date": "2026-03-31",
    "amendment_enforcement_date": "2026-04-01",
@@ -172,7 +182,7 @@
  },
  "_meta": {
   "first_seen": "1999-03-31",
-  "fetched_at": "2026-09-22",
+  "fetched_at": "2026-12-19",
   "updated": "2026-04-14T14:06:16+09:00"
  }
 }

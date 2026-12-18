@@ -1,0 +1,200 @@
+{
+ "law_info": {
+  "law_type": "Act",
+  "law_id": "326AC0000000183",
+  "law_num": "昭和二十六年法律第百八十三号",
+  "law_num_era": "Showa",
+  "law_num_year": 26,
+  "law_num_type": "Act",
+  "law_num_num": "183",
+  "promulgation_date": "1951-06-01"
+ },
+ "revision_info": {
+  "law_revision_id": "326AC0000000183_20261218_508AC0000000098",
+  "law_type": "Act",
+  "law_title": "道路運送法",
+  "law_title_kana": "どうろうんそうほう",
+  "abbrev": null,
+  "category": "陸運",
+  "updated": "2026-12-18T10:41:37+09:00",
+  "amendment_promulgate_date": "2026-12-18",
+  "amendment_enforcement_date": "2026-12-18",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "508AC0000000098",
+  "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+  "amendment_law_num": "令和八年法律第九十八号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "326AC0000000183_20280617_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2028-06-17",
+   "amendment_enforcement_comment": "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日",
+   "amendment_scheduled_enforcement_date": "2028-06-17",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "326AC0000000183_20261218_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2026-12-18",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "326AC0000000183_20250601_504AC0000000068",
+   "amendment_promulgate_date": "2022-06-17",
+   "amendment_enforcement_date": "2025-06-01",
+   "amendment_law_id": "504AC0000000068",
+   "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄",
+   "amendment_law_num": "令和四年法律第六十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "326AC0000000183_20250401_506AC0000000023",
+   "amendment_promulgate_date": "2024-05-15",
+   "amendment_enforcement_date": "2025-04-01",
+   "amendment_law_id": "506AC0000000023",
+   "amendment_law_title": "流通業務の総合化及び効率化の促進に関する法律及び貨物自動車運送事業法の一部を改正する法律",
+   "amendment_law_num": "令和六年法律第二十三号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "326AC0000000183_20231001_505AC0000000018",
+   "amendment_promulgate_date": "2023-04-28",
+   "amendment_enforcement_date": "2023-10-01",
+   "amendment_law_id": "505AC0000000018",
+   "amendment_law_title": "地域公共交通の活性化及び再生に関する法律等の一部を改正する法律",
+   "amendment_law_num": "令和五年法律第十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "326AC0000000183_20230428_505AC0000000018",
+   "amendment_promulgate_date": "2023-04-28",
+   "amendment_enforcement_date": "2023-04-28",
+   "amendment_law_id": "505AC0000000018",
+   "amendment_law_title": "地域公共交通の活性化及び再生に関する法律等の一部を改正する法律",
+   "amendment_law_num": "令和五年法律第十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "326AC0000000183_20220617_504AC0000000068",
+   "amendment_promulgate_date": "2022-06-17",
+   "amendment_enforcement_date": "2022-06-17",
+   "amendment_law_id": "504AC0000000068",
+   "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+   "amendment_law_num": "令和四年法律第六十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "326AC0000000183_20201127_502AC0000000036",
+   "amendment_promulgate_date": "2020-06-03",
+   "amendment_enforcement_date": "2020-11-27",
+   "amendment_law_id": "502AC0000000036",
+   "amendment_law_title": "持続可能な運送サービスの提供の確保に資する取組を推進するための地域公共交通の活性化及び再生に関する法律等の一部を改正する法律",
+   "amendment_law_num": "令和二年法律第三十六号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "326AC0000000183_20200603_502AC0000000036",
+   "amendment_promulgate_date": "2020-06-03",
+   "amendment_enforcement_date": "2020-06-03",
+   "amendment_law_id": "502AC0000000036",
+   "amendment_law_title": "持続可能な運送サービスの提供の確保に資する取組を推進するための地域公共交通の活性化及び再生に関する法律等の一部を改正する法律",
+   "amendment_law_num": "令和二年法律第三十六号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "326AC0000000183_20200401_429AC0000000045",
+   "amendment_promulgate_date": "2017-06-02",
+   "amendment_enforcement_date": "2020-04-01",
+   "amendment_law_id": "429AC0000000045",
+   "amendment_law_title": "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "平成二十九年法律第四十五号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "326AC0000000183_20190914_501AC0000000037",
+   "amendment_promulgate_date": "2019-06-14",
+   "amendment_enforcement_date": "2019-09-14",
+   "amendment_law_id": "501AC0000000037",
+   "amendment_law_title": "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律",
+   "amendment_law_num": "令和元年法律第三十七号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "326AC0000000183_20190614_501AC0000000037",
+   "amendment_promulgate_date": "2019-06-14",
+   "amendment_enforcement_date": "2019-06-14",
+   "amendment_law_id": "501AC0000000037",
+   "amendment_law_title": "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律",
+   "amendment_law_num": "令和元年法律第三十七号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "326AC0000000183_20170602_429AC0000000045",
+   "amendment_promulgate_date": "2017-06-02",
+   "amendment_enforcement_date": "2017-06-02",
+   "amendment_law_id": "429AC0000000045",
+   "amendment_law_title": "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "平成二十九年法律第四十五号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "326AC0000000183_20170401_428AC0000000100",
+   "amendment_promulgate_date": "2016-12-09",
+   "amendment_enforcement_date": "2017-04-01",
+   "amendment_law_id": "428AC0000000100",
+   "amendment_law_title": "道路運送法の一部を改正する法律",
+   "amendment_law_num": "平成二十八年法律第百号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [
+  "第一章　総則",
+  "第二章　旅客自動車運送事業",
+  "第二章の二　民間団体等による旅客自動車運送の適正化に関する事業の推進",
+  "第二章の三　指定試験機関",
+  "第三章　貨物自動車運送事業",
+  "第四章　自動車道及び自動車道事業",
+  "第五章　自家用自動車の使用",
+  "第六章　雑則",
+  "第七章　罰則"
+ ],
+ "article1": {
+  "caption": "（目的）",
+  "title": "第一条",
+  "paragraphs": [
+   "この法律は、貨物自動車運送事業法（平成元年法律第八十三号）と相まつて、道路運送事業の運営を適正かつ合理的なものとし、並びに道路運送の分野における利用者の需要の多様化及び高度化に的確に対応したサービスの円滑かつ確実な提供を促進することにより、輸送の安全を確保し、道路運送の利用者の利益の保護及びその利便の増進を図るとともに、道路運送の総合的な発達を図り、もつて公共の福祉を増進することを目的とする。"
+  ]
+ },
+ "_meta": {
+  "first_seen": "1951-06-01",
+  "fetched_at": "2026-12-19",
+  "updated": "2026-12-18T10:41:37+09:00"
+ }
+}

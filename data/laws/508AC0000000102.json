@@ -1,0 +1,100 @@
+{
+ "law_info": {
+  "law_type": "Act",
+  "law_id": "508AC0000000102",
+  "law_num": "令和八年法律第百二号",
+  "law_num_era": "Reiwa",
+  "law_num_year": 8,
+  "law_num_type": "Act",
+  "law_num_num": "102",
+  "promulgation_date": "2026-12-18"
+ },
+ "revision_info": {
+  "law_revision_id": "508AC0000000102_20261218_000000000000000",
+  "law_type": "Act",
+  "law_title": "租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律",
+  "law_title_kana": "そぜいおよびしゃかいほけんりょうによるふたんのけいげんのためのいんしょくりょうひんにかかるしょうひぜいりつのりんじてきなひきさげおよびしゅうぎょうしゃふたんけいげんしえんきんのしきゅうにかんするほうりつ",
+  "abbrev": null,
+  "category": "国税",
+  "updated": "2026-12-18T10:00:11+09:00",
+  "amendment_promulgate_date": "2026-12-18",
+  "amendment_enforcement_date": "2026-12-18",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": null,
+  "amendment_law_title": null,
+  "amendment_law_num": null,
+  "amendment_type": "1",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "508AC0000000102_20290101_000000000000000",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2029-01-01",
+   "amendment_type": "1",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "508AC0000000102_20280401_508AC0000000012",
+   "amendment_promulgate_date": "2026-03-31",
+   "amendment_enforcement_date": "2028-04-01",
+   "amendment_law_id": "508AC0000000012",
+   "amendment_law_title": "所得税法等の一部を改正する法律",
+   "amendment_law_num": "令和八年法律第十二号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "508AC0000000102_20280401_000000000000000",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2028-04-01",
+   "amendment_type": "1",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "508AC0000000102_20270401_000000000000000",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2027-04-01",
+   "amendment_type": "1",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "508AC0000000102_20270201_000000000000000",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2027-02-01",
+   "amendment_type": "1",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "508AC0000000102_20261218_000000000000000",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2026-12-18",
+   "amendment_type": "1",
+   "current_revision_status": "CurrentEnforced"
+  }
+ ],
+ "toc": [
+  "第一章　総則",
+  "第二章　令和九年度及び令和十年度の飲食料品に係る消費税率の臨時的な引下げ",
+  "第三章　就業者負担軽減支援金の支給",
+  "第四章　検討等"
+ ],
+ "article1": {
+  "caption": "（消費税の納税義務の免除の規定の適用を受けない旨の届出等に関する特例）",
+  "title": "第三条",
+  "paragraphs": [
+   "国内において軽減対象課税資産の譲渡等のうち飲食料品の譲渡に該当するものを行う事業者で令和九年四月一日の属する課税期間（消費税法第十九条第一項に規定する課税期間（同条第二項又は第四項の規定により一の課税期間とみなされる期間を含む。）をいう。以下この条及び第五条において同じ。）につき同法第九条第四項の規定の適用を受けようとする者が、同項の規定による届出書を当該課税期間中にその納税地を所轄する税務署長に提出した場合において、当該届出書に当該課税期間について同項の規定の適用を受ける旨を記載したときは、当該届出書を当該課税期間の初日の前日に当該税務署長に提出したものとみなして、同項の規定を適用する。",
+   "消費税法第三十七条第一項の規定による届出書を提出した事業者（国内において軽減対象課税資産の譲渡等のうち飲食料品の譲渡に該当するものを行う者に限る。次項において同じ。）の令和九年四月一日の属する課税期間に係る同条第五項の規定による届出書の提出については、同条第六項の規定は、適用しない。",
+   "消費税法第三十七条第一項の規定による届出書を提出した事業者で令和九年四月一日の属する課税期間につき同項の規定の適用を受けることをやめようとする者が、同条第五項の規定による届出書を当該課税期間中にその納税地を所轄する税務署長に提出した場合において、当該届出書に当該課税期間について同条第一項の規定の適用を受けることをやめようとする旨を記載したときは、当該届出書を当該課税期間の初日の前日に当該税務署長に提出したものとみなして、同条第七項の規定を適用する。この場合において、当該届出書の提出前に当該課税期間に係る同法第四十二条第一項、第四項又は第六項の規定による申告書（第五条において「中間申告書」という。）で同法第四十三条第一項各号に掲げる事項を記載したものを提出している場合には、当該申告書に係る同項の規定の適用については、同項第三号中「消費税額の」とあるのは、「消費税額（第三十七条第五項の規定による届出書（租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律（令和八年法律第　　　号）第三条第三項前段（消費税の納税義務の免除の規定の適用を受けない旨の届出等に関する特例）の規定によるものに限る。）の提出がなかつたものとして計算した場合の消費税額をいう。）の」とする。"
+  ]
+ },
+ "_meta": {
+  "first_seen": "2026-12-18",
+  "fetched_at": "2026-12-19",
+  "updated": "2026-12-18T10:00:11+09:00"
+ }
+}

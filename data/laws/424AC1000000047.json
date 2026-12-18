@@ -1,0 +1,110 @@
+{
+ "law_info": {
+  "law_type": "Act",
+  "law_id": "424AC1000000047",
+  "law_num": "平成二十四年法律第四十七号",
+  "law_num_era": "Heisei",
+  "law_num_year": 24,
+  "law_num_type": "Act",
+  "law_num_num": "047",
+  "promulgation_date": "2012-06-27"
+ },
+ "revision_info": {
+  "law_revision_id": "424AC1000000047_20261218_508AC0000000098",
+  "law_type": "Act",
+  "law_title": "原子力規制委員会設置法",
+  "law_title_kana": "げんしりょくきせいいいんかいせっちほう",
+  "abbrev": null,
+  "category": "行政組織",
+  "updated": "2026-12-18T10:27:27+09:00",
+  "amendment_promulgate_date": "2026-12-18",
+  "amendment_enforcement_date": "2026-12-18",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "508AC0000000098",
+  "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+  "amendment_law_num": "令和八年法律第九十八号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "424AC1000000047_20280617_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2028-06-17",
+   "amendment_enforcement_comment": "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日",
+   "amendment_scheduled_enforcement_date": "2028-06-17",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "424AC1000000047_20261218_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2026-12-18",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "424AC1000000047_20250601_504AC0000000068",
+   "amendment_promulgate_date": "2022-06-17",
+   "amendment_enforcement_date": "2025-06-01",
+   "amendment_law_id": "504AC0000000068",
+   "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+   "amendment_law_num": "令和四年法律第六十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "424AC1000000047_20220617_504AC0000000068",
+   "amendment_promulgate_date": "2022-06-17",
+   "amendment_enforcement_date": "2022-06-17",
+   "amendment_law_id": "504AC0000000068",
+   "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+   "amendment_law_num": "令和四年法律第六十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "424AC1000000047_20190901_429AC0000000015",
+   "amendment_promulgate_date": "2017-04-14",
+   "amendment_enforcement_date": "2019-09-01",
+   "amendment_law_id": "429AC0000000015",
+   "amendment_law_title": "原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律",
+   "amendment_law_num": "平成二十九年法律第十五号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "424AC1000000047_20160329_427AC0000000076",
+   "amendment_promulgate_date": "2015-09-30",
+   "amendment_enforcement_date": "2016-03-29",
+   "amendment_law_id": "427AC0000000076",
+   "amendment_law_title": "我が国及び国際社会の平和及び安全の確保に資するための自衛隊法等の一部を改正する法律",
+   "amendment_law_num": "平成二十七年法律第七十六号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [],
+ "article1": {
+  "caption": "（目的）",
+  "title": "第一条",
+  "paragraphs": [
+   "この法律は、平成二十三年三月十一日に発生した東北地方太平洋沖地震に伴う原子力発電所の事故を契機に明らかとなった原子力の研究、開発及び利用（以下「原子力利用」という。）に関する政策に係る縦割り行政の弊害を除去し、並びに一の行政組織が原子力利用の推進及び規制の両方の機能を担うことにより生ずる問題を解消するため、原子力利用における事故の発生を常に想定し、その防止に最善かつ最大の努力をしなければならないという認識に立って、確立された国際的な基準を踏まえて原子力利用における安全の確保を図るため必要な施策を策定し、又は実施する事務（原子力に係る製錬、加工、貯蔵、再処理及び廃棄の事業並びに原子炉に関する規制に関すること並びに国際約束に基づく保障措置の実施のための規制その他の原子力の平和的利用の確保のための規制に関することを含む。）を一元的につかさどるとともに、その委員長及び委員が専門的知見に基づき中立公正な立場で独立して職権を行使する原子力規制委員会を設置し、もって国民の生命、健康及び財産の保護、環境の保全並びに我が国の安全保障に資することを目的とする。"
+  ]
+ },
+ "_meta": {
+  "first_seen": "2012-06-27",
+  "fetched_at": "2026-12-19",
+  "updated": "2026-12-18T10:27:27+09:00"
+ }
+}

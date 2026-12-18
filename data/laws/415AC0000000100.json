@@ -10,20 +10,20 @@
   "promulgation_date": "2003-06-20"
  },
  "revision_info": {
-  "law_revision_id": "415AC0000000100_20260401_507AC0000000047",
+  "law_revision_id": "415AC0000000100_20261218_508AC0000000098",
   "law_type": "Act",
   "law_title": "独立行政法人都市再生機構法",
   "law_title_kana": "どくりつぎょうせいほうじんとしさいせいきこうほう",
   "abbrev": null,
   "category": "行政組織",
-  "updated": "2026-04-02T18:42:32+09:00",
-  "amendment_promulgate_date": "2025-05-30",
-  "amendment_enforcement_date": "2026-04-01",
+  "updated": "2026-12-18T11:51:32+09:00",
+  "amendment_promulgate_date": "2026-12-18",
+  "amendment_enforcement_date": "2026-12-18",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "507AC0000000047",
-  "amendment_law_title": "老朽化マンション等の管理及び再生の円滑化等を図るための建物の区分所有等に関する法律等の一部を改正する法律",
-  "amendment_law_num": "令和七年法律第四十七号",
+  "amendment_law_id": "508AC0000000098",
+  "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+  "amendment_law_num": "令和八年法律第九十八号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -31,6 +31,18 @@
   "current_revision_status": "CurrentEnforced"
  },
  "revisions": [
+  {
+   "law_revision_id": "415AC0000000100_20280617_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2028-06-17",
+   "amendment_enforcement_comment": "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日",
+   "amendment_scheduled_enforcement_date": "2028-06-17",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
   {
    "law_revision_id": "415AC0000000100_20270112_508AC0000000065",
    "amendment_promulgate_date": "2026-07-23",
@@ -42,6 +54,16 @@
    "current_revision_status": "UnEnforced"
   },
   {
+   "law_revision_id": "415AC0000000100_20261218_508AC0000000098",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_enforcement_date": "2026-12-18",
+   "amendment_law_id": "508AC0000000098",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "415AC0000000100_20260401_507AC0000000047",
    "amendment_promulgate_date": "2025-05-30",
    "amendment_enforcement_date": "2026-04-01",
@@ -49,7 +71,7 @@
    "amendment_law_title": "老朽化マンション等の管理及び再生の円滑化等を図るための建物の区分所有等に関する法律等の一部を改正する法律",
    "amendment_law_num": "令和七年法律第四十七号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "415AC0000000100_20241108_506AC0000000040",
@@ -170,7 +192,7 @@
  },
  "_meta": {
   "first_seen": "2003-06-20",
-  "fetched_at": "2026-12-10",
-  "updated": "2026-04-02T18:42:32+09:00"
+  "fetched_at": "2026-12-19",
+  "updated": "2026-12-18T11:51:32+09:00"
  }
 }
