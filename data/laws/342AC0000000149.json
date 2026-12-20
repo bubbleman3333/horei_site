@@ -10,20 +10,20 @@
   "promulgation_date": "1967-12-28"
  },
  "revision_info": {
-  "law_revision_id": "342AC0000000149_20251225_506AC0000000067",
+  "law_revision_id": "342AC0000000149_20261221_504AC0000000074",
   "law_type": "Act",
   "law_title": "液化石油ガスの保安の確保及び取引の適正化に関する法律",
   "law_title_kana": "えきかせきゆがすのほあんのかくほおよびとりひきのてきせいかにかんするほうりつ",
-  "abbrev": "液石法,ＬＰＧ法,ＬＰガス法,液化石油ガス法",
+  "abbrev": "ＬＰＧ法,液化石油ガス法,液石法,ＬＰガス法",
   "category": "工業",
-  "updated": "2026-04-14T12:46:16+09:00",
-  "amendment_promulgate_date": "2024-06-26",
-  "amendment_enforcement_date": "2025-12-25",
+  "updated": "2026-12-21T00:04:43+09:00",
+  "amendment_promulgate_date": "2022-06-22",
+  "amendment_enforcement_date": "2026-12-21",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "506AC0000000067",
-  "amendment_law_title": "消費生活用製品安全法等の一部を改正する法律",
-  "amendment_law_num": "令和六年法律第六十七号",
+  "amendment_law_id": "504AC0000000074",
+  "amendment_law_title": "高圧ガス保安法等の一部を改正する法律",
+  "amendment_law_num": "令和四年法律第七十四号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -39,7 +39,7 @@
    "amendment_law_title": "高圧ガス保安法等の一部を改正する法律",
    "amendment_law_num": "令和四年法律第七十四号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "342AC0000000149_20251225_506AC0000000067",
@@ -49,7 +49,7 @@
    "amendment_law_title": "消費生活用製品安全法等の一部を改正する法律",
    "amendment_law_num": "令和六年法律第六十七号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "342AC0000000149_20250601_504AC0000000068",
@@ -242,7 +242,7 @@
  },
  "_meta": {
   "first_seen": "1967-12-28",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-04-14T12:46:16+09:00"
+  "fetched_at": "2026-12-21",
+  "updated": "2026-12-21T00:04:43+09:00"
  }
 }

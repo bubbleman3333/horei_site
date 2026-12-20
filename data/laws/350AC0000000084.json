@@ -10,20 +10,20 @@
   "promulgation_date": "1975-12-17"
  },
  "revision_info": {
-  "law_revision_id": "350AC0000000084_20250601_504AC0000000068",
+  "law_revision_id": "350AC0000000084_20261221_504AC0000000074",
   "law_type": "Act",
   "law_title": "石油コンビナート等災害防止法",
   "law_title_kana": "せきゆこんびなーととうさいがいぼうしほう",
-  "abbrev": "保安四法,石災法",
+  "abbrev": "石災法,保安四法",
   "category": "災害対策",
-  "updated": "2026-04-14T08:50:42+09:00",
-  "amendment_promulgate_date": "2022-06-17",
-  "amendment_enforcement_date": "2025-06-01",
+  "updated": "2026-12-21T00:07:12+09:00",
+  "amendment_promulgate_date": "2022-06-22",
+  "amendment_enforcement_date": "2026-12-21",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "504AC0000000068",
-  "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄",
-  "amendment_law_num": "令和四年法律第六十八号",
+  "amendment_law_id": "504AC0000000074",
+  "amendment_law_title": "高圧ガス保安法等の一部を改正する法律",
+  "amendment_law_num": "令和四年法律第七十四号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -39,7 +39,7 @@
    "amendment_law_title": "高圧ガス保安法等の一部を改正する法律",
    "amendment_law_num": "令和四年法律第七十四号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "350AC0000000084_20250601_504AC0000000068",
@@ -49,7 +49,7 @@
    "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄",
    "amendment_law_num": "令和四年法律第六十八号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "350AC0000000084_20241023_506AC0000000037",
@@ -151,7 +151,7 @@
  },
  "_meta": {
   "first_seen": "1975-12-17",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-04-14T08:50:42+09:00"
+  "fetched_at": "2026-12-21",
+  "updated": "2026-12-21T00:07:12+09:00"
  }
 }
