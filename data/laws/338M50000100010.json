@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "338M50000100010_20270401_508M60000100161",
+   "amendment_promulgate_date": "2026-12-09",
+   "amendment_enforcement_date": "2027-04-01",
+   "amendment_law_id": "508M60000100161",
+   "amendment_law_title": "健康保険法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備に関する省令",
+   "amendment_law_num": "令和八年厚生労働省令第百六十一号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
    "law_revision_id": "338M50000100010_20260408_508M60000100080",
    "amendment_promulgate_date": "2026-04-08",
    "amendment_enforcement_date": "2026-04-08",
@@ -271,7 +281,7 @@
  },
  "_meta": {
   "first_seen": "1963-03-23",
-  "fetched_at": "2026-09-22",
+  "fetched_at": "2026-12-24",
   "updated": "2026-05-20T14:22:59+09:00"
  }
 }

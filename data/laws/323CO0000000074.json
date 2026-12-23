@@ -42,6 +42,16 @@
    "current_revision_status": "UnEnforced"
   },
   {
+   "law_revision_id": "323CO0000000074_20261225_508CO0000000373",
+   "amendment_promulgate_date": "2026-12-09",
+   "amendment_enforcement_date": "2026-12-25",
+   "amendment_law_id": "508CO0000000373",
+   "amendment_law_title": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "令和八年政令第三百七十三号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
    "law_revision_id": "323CO0000000074_20261101_508CO0000000012",
    "amendment_promulgate_date": "2026-02-16",
    "amendment_enforcement_date": "2026-11-01",
@@ -420,16 +430,6 @@
    "amendment_law_num": "令和二年政令第三百八十一号",
    "amendment_type": "3",
    "current_revision_status": "PreviousEnforced"
-  },
-  {
-   "law_revision_id": "323CO0000000074_20200901_502CO0000000219",
-   "amendment_promulgate_date": "2020-07-08",
-   "amendment_enforcement_date": "2020-09-01",
-   "amendment_law_id": "502CO0000000219",
-   "amendment_law_title": "雇用保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令",
-   "amendment_law_num": "令和二年政令第二百十九号",
-   "amendment_type": "3",
-   "current_revision_status": "PreviousEnforced"
   }
  ],
  "toc": [
@@ -450,7 +450,7 @@
  },
  "_meta": {
   "first_seen": "1948-03-31",
-  "fetched_at": "2026-11-01",
+  "fetched_at": "2026-12-24",
   "updated": "2026-11-01T00:01:08+09:00"
  }
 }

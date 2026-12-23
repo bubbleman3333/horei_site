@@ -10,20 +10,20 @@
   "promulgation_date": "1997-09-29"
  },
  "revision_info": {
-  "law_revision_id": "409M50000002053_20260902_508M60001000024",
+  "law_revision_id": "409M50000002053_20261210_508M60001000030",
   "law_type": "MinisterialOrdinance",
   "law_title": "南極地域の環境の保護に関する法律施行規則",
   "law_title_kana": "なんきょくちいきのかんきょうのほごにかんするほうりつしこうきそく",
   "abbrev": "南極保護法施行規則,南極環境保護法施行規則",
   "category": "環境保全",
   "updated": "2026-12-23T10:11:01+09:00",
-  "amendment_promulgate_date": "2026-09-02",
-  "amendment_enforcement_date": "2026-09-02",
+  "amendment_promulgate_date": "2026-12-10",
+  "amendment_enforcement_date": "2026-12-10",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508M60001000024",
+  "amendment_law_id": "508M60001000030",
   "amendment_law_title": "南極地域の環境の保護に関する法律施行規則の一部を改正する省令",
-  "amendment_law_num": "令和八年環境省令第二十四号",
+  "amendment_law_num": "令和八年環境省令第三十号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -44,6 +44,16 @@
    "current_revision_status": "UnEnforced"
   },
   {
+   "law_revision_id": "409M50000002053_20261210_508M60001000030",
+   "amendment_promulgate_date": "2026-12-10",
+   "amendment_enforcement_date": "2026-12-10",
+   "amendment_law_id": "508M60001000030",
+   "amendment_law_title": "南極地域の環境の保護に関する法律施行規則の一部を改正する省令",
+   "amendment_law_num": "令和八年環境省令第三十号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "409M50000002053_20260902_508M60001000024",
    "amendment_promulgate_date": "2026-09-02",
    "amendment_enforcement_date": "2026-09-02",
@@ -51,7 +61,7 @@
    "amendment_law_title": "南極地域の環境の保護に関する法律施行規則の一部を改正する省令",
    "amendment_law_num": "令和八年環境省令第二十四号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "409M50000002053_20260630_508M60001000018",
@@ -222,7 +232,7 @@
  },
  "_meta": {
   "first_seen": "1997-09-29",
-  "fetched_at": "2026-12-23",
+  "fetched_at": "2026-12-24",
   "updated": "2026-12-23T10:11:01+09:00"
  }
 }

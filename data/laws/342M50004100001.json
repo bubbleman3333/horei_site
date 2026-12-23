@@ -1,0 +1,77 @@
+{
+ "law_info": {
+  "law_type": "MinisterialOrdinance",
+  "law_id": "342M50004100001",
+  "law_num": "昭和四十二年厚生省・建設省令第一号",
+  "law_num_era": "Showa",
+  "law_num_year": 42,
+  "law_num_type": "MinisterialOrdinance",
+  "law_num_num": "001",
+  "promulgation_date": "1967-12-19"
+ },
+ "revision_info": {
+  "law_revision_id": "342M50004100001_20240401_506M60001800001",
+  "law_type": "MinisterialOrdinance",
+  "law_title": "下水の処理開始の公示事項等に関する省令",
+  "law_title_kana": "げすいのしょりかいしのこうじじこうとうにかんするしょうれい",
+  "abbrev": null,
+  "category": "厚生",
+  "updated": "2024-04-01T03:34:50+09:00",
+  "amendment_promulgate_date": "2024-03-13",
+  "amendment_enforcement_date": "2024-04-01",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "506M60001800001",
+  "amendment_law_title": "下水の水質の検定方法等に関する省令及び下水の処理開始の公示事項等に関する省令の一部を改正する省令",
+  "amendment_law_num": "令和六年国土交通省・環境省令第一号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "342M50004100001_20270112_508M60001800002",
+   "amendment_promulgate_date": "2026-12-09",
+   "amendment_enforcement_date": "2027-01-12",
+   "amendment_law_id": "508M60001800002",
+   "amendment_law_title": "下水の処理開始の公示事項等に関する省令の一部を改正する省令",
+   "amendment_law_num": "令和八年国土交通省・環境省令第二号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "342M50004100001_20240401_506M60001800001",
+   "amendment_promulgate_date": "2024-03-13",
+   "amendment_enforcement_date": "2024-04-01",
+   "amendment_law_id": "506M60001800001",
+   "amendment_law_title": "下水の水質の検定方法等に関する省令及び下水の処理開始の公示事項等に関する省令の一部を改正する省令",
+   "amendment_law_num": "令和六年国土交通省・環境省令第一号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "342M50004100001_20151021_427M60001800003",
+   "amendment_promulgate_date": "2015-10-21",
+   "amendment_enforcement_date": "2015-10-21",
+   "amendment_law_id": "427M60001800003",
+   "amendment_law_num": "平成二十七年国土交通省・環境省令第三号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [],
+ "article1": {
+  "caption": "（下水の処理開始の公示事項）",
+  "title": "第一条",
+  "paragraphs": [
+   "下水道法（以下「法」という。）第九条第二項において準用する同条第一項に規定する国土交通省令・環境省令で定める事項は、下水の処理を開始しようとする当該公共下水道の終末処理場又は下水の処理が開始される当該公共下水道が接続する流域下水道の終末処理場の位置及び名称とする。"
+  ]
+ },
+ "_meta": {
+  "first_seen": "1967-12-19",
+  "fetched_at": "2026-12-24",
+  "updated": "2024-04-01T03:34:50+09:00"
+ }
+}

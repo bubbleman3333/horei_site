@@ -10,20 +10,20 @@
   "promulgation_date": "1957-03-31"
  },
  "revision_info": {
-  "law_revision_id": "332M50000040015_20261203_508M60000040021",
+  "law_revision_id": "332M50000040015_20261211_508M60000040066",
   "law_type": "MinisterialOrdinance",
   "law_title": "租税特別措置法施行規則",
   "law_title_kana": "そぜいとくべつそちほうしこうきそく",
   "abbrev": "租特法施行規則",
   "category": "国税",
-  "updated": "2026-12-03T00:05:57+09:00",
-  "amendment_promulgate_date": "2026-03-31",
-  "amendment_enforcement_date": "2026-12-03",
+  "updated": "2026-12-23T09:59:26+09:00",
+  "amendment_promulgate_date": "2026-12-10",
+  "amendment_enforcement_date": "2026-12-11",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508M60000040021",
-  "amendment_law_title": "租税特別措置法施行規則等の一部を改正する省令",
-  "amendment_law_num": "令和八年財務省令第二十一号",
+  "amendment_law_id": "508M60000040066",
+  "amendment_law_title": "租税特別措置法施行規則の一部を改正する省令",
+  "amendment_law_num": "令和八年財務省令第六十六号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -96,6 +96,16 @@
    "current_revision_status": "UnEnforced"
   },
   {
+   "law_revision_id": "332M50000040015_20261211_508M60000040066",
+   "amendment_promulgate_date": "2026-12-10",
+   "amendment_enforcement_date": "2026-12-11",
+   "amendment_law_id": "508M60000040066",
+   "amendment_law_title": "租税特別措置法施行規則の一部を改正する省令",
+   "amendment_law_num": "令和八年財務省令第六十六号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "332M50000040015_20261203_508M60000040021",
    "amendment_promulgate_date": "2026-03-31",
    "amendment_enforcement_date": "2026-12-03",
@@ -103,7 +113,7 @@
    "amendment_law_title": "租税特別措置法施行規則等の一部を改正する省令",
    "amendment_law_num": "令和八年財務省令第二十一号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "332M50000040015_20261201_508M60000040021",
@@ -424,16 +434,6 @@
    "amendment_law_num": "令和六年財務省令第五十二号",
    "amendment_type": "3",
    "current_revision_status": "PreviousEnforced"
-  },
-  {
-   "law_revision_id": "332M50000040015_20240902_506M60000040024",
-   "amendment_promulgate_date": "2024-03-30",
-   "amendment_enforcement_date": "2024-09-02",
-   "amendment_law_id": "506M60000040024",
-   "amendment_law_title": "租税特別措置法施行規則の一部を改正する省令",
-   "amendment_law_num": "令和六年財務省令第二十四号",
-   "amendment_type": "3",
-   "current_revision_status": "PreviousEnforced"
   }
  ],
  "toc": [
@@ -458,7 +458,7 @@
  },
  "_meta": {
   "first_seen": "1957-03-31",
-  "fetched_at": "2026-12-18",
-  "updated": "2026-12-03T00:05:57+09:00"
+  "fetched_at": "2026-12-24",
+  "updated": "2026-12-23T09:59:26+09:00"
  }
 }
