@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "412CO0000000255_20270112_508CO0000000372",
+   "amendment_promulgate_date": "2026-12-09",
+   "amendment_enforcement_date": "2027-01-12",
+   "amendment_law_id": "508CO0000000372",
+   "amendment_law_title": "下水道法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
+   "amendment_law_num": "令和八年政令第三百七十二号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
    "law_revision_id": "412CO0000000255_20261124_508CO0000000355",
    "amendment_promulgate_date": "2026-11-20",
    "amendment_enforcement_date": "2026-11-24",
@@ -420,16 +430,6 @@
    "amendment_law_num": "令和三年政令第八十二号",
    "amendment_type": "3",
    "current_revision_status": "PreviousEnforced"
-  },
-  {
-   "law_revision_id": "412CO0000000255_20210401_502CO0000000174",
-   "amendment_promulgate_date": "2020-05-27",
-   "amendment_enforcement_date": "2021-04-01",
-   "amendment_law_id": "502CO0000000174",
-   "amendment_law_title": "建設業法施行令の一部を改正する政令",
-   "amendment_law_num": "令和二年政令第百七十四号",
-   "amendment_type": "3",
-   "current_revision_status": "PreviousEnforced"
   }
  ],
  "toc": [
@@ -445,7 +445,7 @@
  },
  "_meta": {
   "first_seen": "2000-06-07",
-  "fetched_at": "2026-12-09",
+  "fetched_at": "2026-12-23",
   "updated": "2026-12-08T09:52:36+09:00"
  }
 }
