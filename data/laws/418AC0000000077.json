@@ -10,20 +10,20 @@
   "promulgation_date": "2006-06-15"
  },
  "revision_info": {
-  "law_revision_id": "418AC0000000077_20261218_508AC0000000098",
+  "law_revision_id": "418AC0000000077_20261225_506AC0000000069",
   "law_type": "Act",
   "law_title": "就学前の子どもに関する教育、保育等の総合的な提供の推進に関する法律",
   "law_title_kana": "しゅうがくまえのこどもにかんするきょういくほいくとうのそうごうてきなていきょうのすいしんにかんするほうりつ",
   "abbrev": "認定こども園法",
   "category": "教育",
-  "updated": "2026-12-18T10:29:59+09:00",
-  "amendment_promulgate_date": "2026-12-18",
-  "amendment_enforcement_date": "2026-12-18",
+  "updated": "2026-12-25T00:25:02+09:00",
+  "amendment_promulgate_date": "2024-06-26",
+  "amendment_enforcement_date": "2026-12-25",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508AC0000000098",
-  "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
-  "amendment_law_num": "令和八年法律第九十八号",
+  "amendment_law_id": "506AC0000000069",
+  "amendment_law_title": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律",
+  "amendment_law_num": "令和六年法律第六十九号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -61,7 +61,7 @@
    "amendment_law_title": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律",
    "amendment_law_num": "令和六年法律第六十九号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "418AC0000000077_20261218_508AC0000000098",
@@ -71,7 +71,7 @@
    "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
    "amendment_law_num": "令和八年法律第九十八号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "418AC0000000077_20260401_507AC0000000068",
@@ -302,7 +302,7 @@
  },
  "_meta": {
   "first_seen": "2006-06-15",
-  "fetched_at": "2026-12-19",
-  "updated": "2026-12-18T10:29:59+09:00"
+  "fetched_at": "2026-12-26",
+  "updated": "2026-12-25T00:25:02+09:00"
  }
 }

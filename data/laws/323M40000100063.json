@@ -10,20 +10,20 @@
   "promulgation_date": "1948-12-29"
  },
  "revision_info": {
-  "law_revision_id": "323M40000100063_20261001_508M60000002090",
+  "law_revision_id": "323M40000100063_20261225_507M60000002104",
   "law_type": "MinisterialOrdinance",
   "law_title": "児童福祉施設の設備及び運営に関する基準",
   "law_title_kana": "じどうふくししせつのせつびおよびうんえいにかんするきじゅん",
   "abbrev": null,
   "category": "社会福祉",
-  "updated": "2026-10-19T11:15:01+09:00",
-  "amendment_promulgate_date": "2026-10-01",
-  "amendment_enforcement_date": "2026-10-01",
+  "updated": "2026-12-25T00:23:47+09:00",
+  "amendment_promulgate_date": "2025-12-25",
+  "amendment_enforcement_date": "2026-12-25",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508M60000002090",
-  "amendment_law_title": "児童福祉施設の設備及び運営に関する基準及び放課後児童健全育成事業の設備及び運営に関する基準の一部を改正する内閣府令",
-  "amendment_law_num": "令和八年内閣府令第九十号",
+  "amendment_law_id": "507M60000002104",
+  "amendment_law_title": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則",
+  "amendment_law_num": "令和七年内閣府令第百四号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -49,7 +49,7 @@
    "amendment_law_title": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則",
    "amendment_law_num": "令和七年内閣府令第百四号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "323M40000100063_20261001_508M60000002090",
@@ -59,7 +59,7 @@
    "amendment_law_title": "児童福祉施設の設備及び運営に関する基準及び放課後児童健全育成事業の設備及び運営に関する基準の一部を改正する内閣府令",
    "amendment_law_num": "令和八年内閣府令第九十号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "323M40000100063_20260401_508M60000002010",
@@ -390,7 +390,7 @@
  },
  "_meta": {
   "first_seen": "1948-12-29",
-  "fetched_at": "2026-10-20",
-  "updated": "2026-10-19T11:15:01+09:00"
+  "fetched_at": "2026-12-26",
+  "updated": "2026-12-25T00:23:47+09:00"
  }
 }

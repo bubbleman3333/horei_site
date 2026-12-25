@@ -10,21 +10,21 @@
   "promulgation_date": "2025-12-25"
  },
  "revision_info": {
-  "law_revision_id": "507M60000002104_20251225_000000000000000",
+  "law_revision_id": "507M60000002104_20261225_508M60000002097",
   "law_type": "MinisterialOrdinance",
   "law_title": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則",
   "law_title_kana": "がっこうせっちしゃとうおよびみんかんきょういくほいくとうじぎょうしゃによるじどうたいしょうせいぼうりょくとうのぼうしとうのためのそちにかんするほうりつしこうきそく",
   "abbrev": null,
   "category": "社会福祉",
-  "updated": "2026-01-14T17:16:59+09:00",
-  "amendment_promulgate_date": "2025-12-25",
-  "amendment_enforcement_date": "2025-12-25",
+  "updated": "2026-12-25T00:37:23+09:00",
+  "amendment_promulgate_date": "2026-11-27",
+  "amendment_enforcement_date": "2026-12-25",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": null,
-  "amendment_law_title": null,
-  "amendment_law_num": null,
-  "amendment_type": "1",
+  "amendment_law_id": "508M60000002097",
+  "amendment_law_title": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則の一部を改正する内閣府令",
+  "amendment_law_num": "令和八年内閣府令第九十七号",
+  "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
   "mission": "New",
@@ -39,21 +39,21 @@
    "amendment_law_title": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則の一部を改正する内閣府令",
    "amendment_law_num": "令和八年内閣府令第九十七号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "507M60000002104_20261225_000000000000000",
    "amendment_promulgate_date": "2025-12-25",
    "amendment_enforcement_date": "2026-12-25",
    "amendment_type": "1",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "507M60000002104_20251225_000000000000000",
    "amendment_promulgate_date": "2025-12-25",
    "amendment_enforcement_date": "2025-12-25",
    "amendment_type": "1",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   }
  ],
  "toc": [],
@@ -66,7 +66,7 @@
  },
  "_meta": {
   "first_seen": "2025-12-25",
-  "fetched_at": "2026-12-14",
-  "updated": "2026-01-14T17:16:59+09:00"
+  "fetched_at": "2026-12-26",
+  "updated": "2026-12-25T00:37:23+09:00"
  }
 }

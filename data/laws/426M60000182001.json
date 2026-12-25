@@ -10,20 +10,20 @@
   "promulgation_date": "2014-04-30"
  },
  "revision_info": {
-  "law_revision_id": "426M60000182001_20260401_508M60000082004",
+  "law_revision_id": "426M60000182001_20261225_507M60000082005",
   "law_type": "MinisterialOrdinance",
   "law_title": "幼保連携型認定こども園の学級の編制、職員、設備及び運営に関する基準",
   "law_title_kana": "ようほれんけいがたにんていこどもえんのがっきゅうのへんせいしょくいんせつびおよびうんえいにかんするきじゅん",
   "abbrev": null,
   "category": "教育",
-  "updated": "2026-07-23T17:15:16+09:00",
-  "amendment_promulgate_date": "2026-03-16",
-  "amendment_enforcement_date": "2026-04-01",
+  "updated": "2026-12-25T00:31:55+09:00",
+  "amendment_promulgate_date": "2025-12-25",
+  "amendment_enforcement_date": "2026-12-25",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508M60000082004",
-  "amendment_law_title": "幼保連携型認定こども園の学級の編制、職員、設備及び運営に関する基準及び幼保連携型認定こども園の学級の編制、職員、設備及び運営に関する基準の一部を改正する命令の一部を改正する命令",
-  "amendment_law_num": "令和八年内閣府・文部科学省令第四号",
+  "amendment_law_id": "507M60000082005",
+  "amendment_law_title": "幼保連携型認定こども園の学級の編制、職員、設備及び運営に関する基準の一部を改正する命令",
+  "amendment_law_num": "令和七年内閣府・文部科学省令第五号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -39,7 +39,7 @@
    "amendment_law_title": "幼保連携型認定こども園の学級の編制、職員、設備及び運営に関する基準の一部を改正する命令",
    "amendment_law_num": "令和七年内閣府・文部科学省令第五号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "426M60000182001_20260401_508M60000082004",
@@ -49,7 +49,7 @@
    "amendment_law_title": "幼保連携型認定こども園の学級の編制、職員、設備及び運営に関する基準及び幼保連携型認定こども園の学級の編制、職員、設備及び運営に関する基準の一部を改正する命令の一部を改正する命令",
    "amendment_law_num": "令和八年内閣府・文部科学省令第四号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "426M60000182001_20260401_508M60000082002",
@@ -203,7 +203,7 @@
  },
  "_meta": {
   "first_seen": "2014-04-30",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-07-23T17:15:16+09:00"
+  "fetched_at": "2026-12-26",
+  "updated": "2026-12-25T00:31:55+09:00"
  }
 }
