@@ -10,20 +10,20 @@
   "promulgation_date": "2014-01-17"
  },
  "revision_info": {
-  "law_revision_id": "426M60000400001_20261120_508M60000400083",
+  "law_revision_id": "426M60000400001_20261211_508M60000400089",
   "law_type": "MinisterialOrdinance",
   "law_title": "経済産業省関係産業競争力強化法施行規則",
   "law_title_kana": "けいざいさんぎょうしょうかんけいさんぎょうきょうそうりょくきょうかほうしこうきそく",
   "abbrev": null,
   "category": "産業通則",
-  "updated": "2026-12-10T13:06:20+09:00",
-  "amendment_promulgate_date": "2026-11-19",
-  "amendment_enforcement_date": "2026-11-20",
+  "updated": "2026-12-28T13:29:45+09:00",
+  "amendment_promulgate_date": "2026-12-11",
+  "amendment_enforcement_date": "2026-12-11",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508M60000400083",
+  "amendment_law_id": "508M60000400089",
   "amendment_law_title": "経済産業省関係産業競争力強化法施行規則の一部を改正する省令",
-  "amendment_law_num": "令和八年経済産業省令第八十三号",
+  "amendment_law_num": "令和八年経済産業省令第八十九号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "426M60000400001_20261211_508M60000400089",
+   "amendment_promulgate_date": "2026-12-11",
+   "amendment_enforcement_date": "2026-12-11",
+   "amendment_law_id": "508M60000400089",
+   "amendment_law_title": "経済産業省関係産業競争力強化法施行規則の一部を改正する省令",
+   "amendment_law_num": "令和八年経済産業省令第八十九号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "426M60000400001_20261120_508M60000400083",
    "amendment_promulgate_date": "2026-11-19",
    "amendment_enforcement_date": "2026-11-20",
@@ -39,7 +49,7 @@
    "amendment_law_title": "経済産業省関係産業競争力強化法施行規則の一部を改正する省令",
    "amendment_law_num": "令和八年経済産業省令第八十三号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "426M60000400001_20260731_508M60000400063",
@@ -337,7 +347,7 @@
  },
  "_meta": {
   "first_seen": "2014-01-17",
-  "fetched_at": "2026-12-10",
-  "updated": "2026-12-10T13:06:20+09:00"
+  "fetched_at": "2026-12-29",
+  "updated": "2026-12-28T13:29:45+09:00"
  }
 }

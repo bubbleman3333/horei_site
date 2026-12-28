@@ -10,20 +10,20 @@
   "promulgation_date": "1953-03-06"
  },
  "revision_info": {
-  "law_revision_id": "328M50000040011_20260901_506M60000040032",
+  "law_revision_id": "328M50000040011_20261217_508M60000040067",
   "law_type": "MinisterialOrdinance",
   "law_title": "酒税の保全及び酒類業組合等に関する法律施行規則",
   "law_title_kana": "しゅぜいのほぜんおよびしゅるいぎょうくみあいとうにかんするほうりつしこうきそく",
   "abbrev": "酒団法施行規則,酒類業組合法施行規則",
   "category": "国税",
-  "updated": "2026-09-01T00:06:52+09:00",
-  "amendment_promulgate_date": "2024-03-30",
-  "amendment_enforcement_date": "2026-09-01",
+  "updated": "2026-12-28T13:28:27+09:00",
+  "amendment_promulgate_date": "2026-12-17",
+  "amendment_enforcement_date": "2026-12-17",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "506M60000040032",
+  "amendment_law_id": "508M60000040067",
   "amendment_law_title": "酒税の保全及び酒類業組合等に関する法律施行規則の一部を改正する省令",
-  "amendment_law_num": "令和六年財務省令第三十二号",
+  "amendment_law_num": "令和八年財務省令第六十七号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "328M50000040011_20261217_508M60000040067",
+   "amendment_promulgate_date": "2026-12-17",
+   "amendment_enforcement_date": "2026-12-17",
+   "amendment_law_id": "508M60000040067",
+   "amendment_law_title": "酒税の保全及び酒類業組合等に関する法律施行規則の一部を改正する省令",
+   "amendment_law_num": "令和八年財務省令第六十七号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "328M50000040011_20260901_506M60000040032",
    "amendment_promulgate_date": "2024-03-30",
    "amendment_enforcement_date": "2026-09-01",
@@ -39,7 +49,7 @@
    "amendment_law_title": "酒税の保全及び酒類業組合等に関する法律施行規則の一部を改正する省令",
    "amendment_law_num": "令和六年財務省令第三十二号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "328M50000040011_20220401_501M60000040033",
@@ -142,7 +152,7 @@
  },
  "_meta": {
   "first_seen": "1953-03-06",
-  "fetched_at": "2026-09-21",
-  "updated": "2026-09-01T00:06:52+09:00"
+  "fetched_at": "2026-12-29",
+  "updated": "2026-12-28T13:28:27+09:00"
  }
 }

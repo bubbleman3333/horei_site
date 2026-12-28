@@ -1,0 +1,67 @@
+{
+ "law_info": {
+  "law_type": "CabinetOrder",
+  "law_id": "406CO0000000005",
+  "law_num": "平成六年政令第五号",
+  "law_num_era": "Heisei",
+  "law_num_year": 6,
+  "law_num_type": "CabinetOrder",
+  "law_num_num": "005",
+  "promulgation_date": "1994-01-04"
+ },
+ "revision_info": {
+  "law_revision_id": "406CO0000000005_20010106_412CO0000000309",
+  "law_type": "CabinetOrder",
+  "law_title": "労働基準法第三十七条第一項の時間外及び休日の割増賃金に係る率の最低限度を定める政令",
+  "law_title_kana": "ろうどうきじゅんほうだいさんじゅうななじょうだいいっこうのじかんがいおよびきゅうじつのわりましちんぎんにかかるりつのさいていげんどをさだめるせいれい",
+  "abbrev": "労基法時間外及び休日割増賃金率最低限度政令",
+  "category": "労働",
+  "updated": "2023-11-13T08:52:57+09:00",
+  "amendment_promulgate_date": "2000-06-07",
+  "amendment_enforcement_date": "2001-01-06",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "412CO0000000309",
+  "amendment_law_title": null,
+  "amendment_law_num": "平成十二年政令第三百九号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "406CO0000000005_20270401_508CO0000000376",
+   "amendment_promulgate_date": "2026-12-11",
+   "amendment_enforcement_date": "2027-04-01",
+   "amendment_law_id": "508CO0000000376",
+   "amendment_law_title": "労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "令和八年政令第三百七十六号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "406CO0000000005_20010106_412CO0000000309",
+   "amendment_promulgate_date": "2000-06-07",
+   "amendment_enforcement_date": "2001-01-06",
+   "amendment_law_id": "412CO0000000309",
+   "amendment_law_num": "平成十二年政令第三百九号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  }
+ ],
+ "toc": [],
+ "article1": {
+  "caption": "",
+  "title": "第一条",
+  "paragraphs": [
+   "労働基準法第三十七条第一項の政令で定める率は、同法第三十三条又は第三十六条第一項の規定により延長した労働時間の労働については二割五分とし、これらの規定により労働させた休日の労働については三割五分とする。"
+  ]
+ },
+ "_meta": {
+  "first_seen": "1994-01-04",
+  "fetched_at": "2026-12-29",
+  "updated": "2023-11-13T08:52:57+09:00"
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "law_info": {
+  "law_type": "CabinetOrder",
+  "law_id": "352CO0000000033",
+  "law_num": "昭和五十二年政令第三十三号",
+  "law_num_era": "Showa",
+  "law_num_year": 52,
+  "law_num_type": "CabinetOrder",
+  "law_num_num": "033",
+  "promulgation_date": "1977-03-23"
+ },
+ "revision_info": {
+  "law_revision_id": "352CO0000000033_20200901_502CO0000000219",
+  "law_type": "CabinetOrder",
+  "law_title": "労働者災害補償保険法施行令",
+  "law_title_kana": "ろうどうしゃさいがいほしょうほけんほうしこうれい",
+  "abbrev": "労災法施行令,労災保険法施行令",
+  "category": "労働",
+  "updated": "2024-05-27T14:02:07+09:00",
+  "amendment_promulgate_date": "2020-07-08",
+  "amendment_enforcement_date": "2020-09-01",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "502CO0000000219",
+  "amendment_law_title": "雇用保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令",
+  "amendment_law_num": "令和二年政令第二百十九号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "352CO0000000033_20270401_508CO0000000376",
+   "amendment_promulgate_date": "2026-12-11",
+   "amendment_enforcement_date": "2027-04-01",
+   "amendment_law_id": "508CO0000000376",
+   "amendment_law_title": "労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "令和八年政令第三百七十六号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
+   "law_revision_id": "352CO0000000033_20200901_502CO0000000219",
+   "amendment_promulgate_date": "2020-07-08",
+   "amendment_enforcement_date": "2020-09-01",
+   "amendment_law_id": "502CO0000000219",
+   "amendment_law_title": "雇用保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "令和二年政令第二百十九号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "352CO0000000033_20160401_428CO0000000019",
+   "amendment_promulgate_date": "2016-01-22",
+   "amendment_enforcement_date": "2016-04-01",
+   "amendment_enforcement_comment": "",
+   "amendment_law_id": "428CO0000000019",
+   "amendment_law_title": "労働者災害補償保険法施行令の一部を改正する政令",
+   "amendment_law_num": "平成二十八年政令第十九号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [],
+ "article1": {
+  "caption": "（法第十四条第二項の政令で定める額）",
+  "title": "第一条",
+  "paragraphs": [
+   "労働者災害補償保険法（以下「法」という。）第十四条第二項の政令で定める額は、同条第一項の額から、同一の事由により支給される厚生年金保険法（昭和二十九年法律第百十五号）の規定による障害厚生年金（以下第五条第一項までにおいて単に「障害厚生年金」という。）又は国民年金法（昭和三十四年法律第百四十一号）の規定による障害基礎年金（同法第三十条の四の規定による障害基礎年金を除く。以下第七条第一項までにおいて単に「障害基礎年金」という。）の額（同一の事由により障害厚生年金及び障害基礎年金が支給される場合にあつては、これらの年金たる給付の額の合計額）を三百六十五で除して得た額を減じた残りの額に相当する額とする。",
+   "前項の規定は、法第二十条の四第二項において準用する法第十四条第二項の政令で定める額について準用する。この場合において、前項中「同条第一項」とあるのは、「法第二十条の四第二項において準用する法第十四条第一項」と読み替えるものとする。",
+   "第一項の規定は、法第二十二条の二第二項において準用する法第十四条第二項の政令で定める額について準用する。この場合において、第一項中「同条第一項」とあるのは、「法第二十二条の二第二項において準用する法第十四条第一項」と読み替えるものとする。"
+  ]
+ },
+ "_meta": {
+  "first_seen": "1977-03-23",
+  "fetched_at": "2026-12-29",
+  "updated": "2024-05-27T14:02:07+09:00"
+ }
+}

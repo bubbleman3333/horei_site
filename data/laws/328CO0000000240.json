@@ -42,6 +42,16 @@
    "current_revision_status": "UnEnforced"
   },
   {
+   "law_revision_id": "328CO0000000240_20270401_508CO0000000376",
+   "amendment_promulgate_date": "2026-12-11",
+   "amendment_enforcement_date": "2027-04-01",
+   "amendment_law_id": "508CO0000000376",
+   "amendment_law_title": "労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "令和八年政令第三百七十六号",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced"
+  },
+  {
    "law_revision_id": "328CO0000000240_20260801_508CO0000000240",
    "amendment_promulgate_date": "2026-07-29",
    "amendment_enforcement_date": "2026-08-01",
@@ -277,7 +287,7 @@
  },
  "_meta": {
   "first_seen": "1953-08-31",
-  "fetched_at": "2026-09-21",
+  "fetched_at": "2026-12-29",
   "updated": "2026-08-13T12:10:07+09:00"
  }
 }

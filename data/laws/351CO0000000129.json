@@ -10,20 +10,20 @@
   "promulgation_date": "1976-05-31"
  },
  "revision_info": {
-  "law_revision_id": "351CO0000000129_20261114_508CO0000000350",
+  "law_revision_id": "351CO0000000129_20261221_508CO0000000375",
   "law_type": "CabinetOrder",
   "law_title": "石油コンビナート等災害防止法施行令",
   "law_title_kana": "せきゆこんびなーととうさいがいぼうしほうしこうれい",
   "abbrev": "石災法施行令",
   "category": "災害対策",
-  "updated": "2026-12-02T09:28:48+09:00",
-  "amendment_promulgate_date": "2026-11-13",
-  "amendment_enforcement_date": "2026-11-14",
+  "updated": "2026-12-28T10:56:51+09:00",
+  "amendment_promulgate_date": "2026-12-11",
+  "amendment_enforcement_date": "2026-12-21",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508CO0000000350",
-  "amendment_law_title": "石油コンビナート等特別防災区域を指定する政令の一部を改正する政令",
-  "amendment_law_num": "令和八年政令第三百五十号",
+  "amendment_law_id": "508CO0000000375",
+  "amendment_law_title": "高圧ガス保安法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令",
+  "amendment_law_num": "令和八年政令第三百七十五号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -32,6 +32,16 @@
  },
  "revisions": [
   {
+   "law_revision_id": "351CO0000000129_20261221_508CO0000000375",
+   "amendment_promulgate_date": "2026-12-11",
+   "amendment_enforcement_date": "2026-12-21",
+   "amendment_law_id": "508CO0000000375",
+   "amendment_law_title": "高圧ガス保安法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令",
+   "amendment_law_num": "令和八年政令第三百七十五号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
    "law_revision_id": "351CO0000000129_20261114_508CO0000000350",
    "amendment_promulgate_date": "2026-11-13",
    "amendment_enforcement_date": "2026-11-14",
@@ -39,7 +49,7 @@
    "amendment_law_title": "石油コンビナート等特別防災区域を指定する政令の一部を改正する政令",
    "amendment_law_num": "令和八年政令第三百五十号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "351CO0000000129_20261114_508CO0000000349",
@@ -259,7 +269,7 @@
  },
  "_meta": {
   "first_seen": "1976-05-31",
-  "fetched_at": "2026-12-03",
-  "updated": "2026-12-02T09:28:48+09:00"
+  "fetched_at": "2026-12-29",
+  "updated": "2026-12-28T10:56:51+09:00"
  }
 }

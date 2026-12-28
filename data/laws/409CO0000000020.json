@@ -1,0 +1,129 @@
+{
+ "law_info": {
+  "law_type": "CabinetOrder",
+  "law_id": "409CO0000000020",
+  "law_num": "平成九年政令第二十号",
+  "law_num_era": "Heisei",
+  "law_num_year": 9,
+  "law_num_type": "CabinetOrder",
+  "law_num_num": "020",
+  "promulgation_date": "1997-02-19"
+ },
+ "revision_info": {
+  "law_revision_id": "409CO0000000020_20261221_508CO0000000375",
+  "law_type": "CabinetOrder",
+  "law_title": "高圧ガス保安法施行令",
+  "law_title_kana": "こうあつがすほあんほうしこうれい",
+  "abbrev": null,
+  "category": "工業",
+  "updated": "2026-12-28T11:07:41+09:00",
+  "amendment_promulgate_date": "2026-12-11",
+  "amendment_enforcement_date": "2026-12-21",
+  "amendment_enforcement_comment": null,
+  "amendment_scheduled_enforcement_date": null,
+  "amendment_law_id": "508CO0000000375",
+  "amendment_law_title": "高圧ガス保安法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令",
+  "amendment_law_num": "令和八年政令第三百七十五号",
+  "amendment_type": "3",
+  "repeal_status": "None",
+  "repeal_date": null,
+  "mission": "New",
+  "current_revision_status": "CurrentEnforced"
+ },
+ "revisions": [
+  {
+   "law_revision_id": "409CO0000000020_20261221_508CO0000000375",
+   "amendment_promulgate_date": "2026-12-11",
+   "amendment_enforcement_date": "2026-12-21",
+   "amendment_law_id": "508CO0000000375",
+   "amendment_law_title": "高圧ガス保安法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令",
+   "amendment_law_num": "令和八年政令第三百七十五号",
+   "amendment_type": "3",
+   "current_revision_status": "CurrentEnforced"
+  },
+  {
+   "law_revision_id": "409CO0000000020_20261211_508CO0000000375",
+   "amendment_promulgate_date": "2026-12-11",
+   "amendment_enforcement_date": "2026-12-11",
+   "amendment_law_id": "508CO0000000375",
+   "amendment_law_title": "高圧ガス保安法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令",
+   "amendment_law_num": "令和八年政令第三百七十五号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "409CO0000000020_20231221_505CO0000000276",
+   "amendment_promulgate_date": "2023-09-06",
+   "amendment_enforcement_date": "2023-12-21",
+   "amendment_law_id": "505CO0000000276",
+   "amendment_law_title": "高圧ガス保安法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "amendment_law_num": "令和五年政令第二百七十六号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "409CO0000000020_20230401_505CO0000000007",
+   "amendment_promulgate_date": "2023-01-18",
+   "amendment_enforcement_date": "2023-04-01",
+   "amendment_law_id": "505CO0000000007",
+   "amendment_law_title": "液化石油ガスの保安の確保及び取引の適正化に関する法律施行令及び高圧ガス保安法施行令の一部を改正する政令",
+   "amendment_law_num": "令和五年政令第七号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "409CO0000000020_20211027_503CO0000000286",
+   "amendment_promulgate_date": "2021-10-20",
+   "amendment_enforcement_date": "2021-10-27",
+   "amendment_law_id": "503CO0000000286",
+   "amendment_law_title": "高圧ガス保安法施行令の一部を改正する政令",
+   "amendment_law_num": "令和三年政令第二百八十六号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "409CO0000000020_20180401_429CO0000000198",
+   "amendment_promulgate_date": "2017-07-20",
+   "amendment_enforcement_date": "2018-04-01",
+   "amendment_law_id": "429CO0000000198",
+   "amendment_law_title": "高圧ガス保安法施行令の一部を改正する政令",
+   "amendment_law_num": "平成二十九年政令第百九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "409CO0000000020_20170725_429CO0000000198",
+   "amendment_promulgate_date": "2017-07-20",
+   "amendment_enforcement_date": "2017-07-25",
+   "amendment_law_id": "429CO0000000198",
+   "amendment_law_title": "高圧ガス保安法施行令の一部を改正する政令",
+   "amendment_law_num": "平成二十九年政令第百九十八号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  },
+  {
+   "law_revision_id": "409CO0000000020_20170401_428CO0000000340",
+   "amendment_promulgate_date": "2016-10-28",
+   "amendment_enforcement_date": "2017-04-01",
+   "amendment_enforcement_comment": "",
+   "amendment_law_id": "428CO0000000340",
+   "amendment_law_title": "高圧ガス保安法施行令の一部を改正する政令",
+   "amendment_law_num": "平成二十八年政令第三百四十号",
+   "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced"
+  }
+ ],
+ "toc": [],
+ "article1": {
+  "caption": "（政令で定める液化ガス）",
+  "title": "第一条",
+  "paragraphs": [
+   "高圧ガス保安法（以下「法」という。）第二条第四号の政令で定める液化ガスは、次のとおりとする。"
+  ]
+ },
+ "_meta": {
+  "first_seen": "1997-02-19",
+  "fetched_at": "2026-12-29",
+  "updated": "2026-12-28T11:07:41+09:00"
+ }
+}
