@@ -10,15 +10,15 @@
   "promulgation_date": "1954-05-31"
  },
  "revision_info": {
-  "law_revision_id": "329M50000040039_20260924_508M60000040059",
+  "law_revision_id": "329M50000040039_20270101_508M60000040059",
   "law_type": "MinisterialOrdinance",
   "law_title": "国税収納金整理資金事務取扱規則",
   "law_title_kana": "こくぜいしゅうのうきんせいりしきんじむとりあつかいきそく",
   "abbrev": null,
   "category": "財務通則",
-  "updated": "2026-12-10T11:29:27+09:00",
+  "updated": "2027-01-01T00:42:33+09:00",
   "amendment_promulgate_date": "2026-09-10",
-  "amendment_enforcement_date": "2026-09-24",
+  "amendment_enforcement_date": "2027-01-01",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
   "amendment_law_id": "508M60000040059",
@@ -49,7 +49,7 @@
    "amendment_law_title": "国の会計帳簿及び書類の様式等に関する省令等の一部を改正する省令",
    "amendment_law_num": "令和八年財務省令第五十九号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "329M50000040039_20260924_508M60000040059",
@@ -59,7 +59,7 @@
    "amendment_law_title": "国の会計帳簿及び書類の様式等に関する省令等の一部を改正する省令",
    "amendment_law_num": "令和八年財務省令第五十九号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "329M50000040039_20240401_505M60000040017",
@@ -182,7 +182,7 @@
  },
  "_meta": {
   "first_seen": "1954-05-31",
-  "fetched_at": "2026-12-10",
-  "updated": "2026-12-10T11:29:27+09:00"
+  "fetched_at": "2027-01-01",
+  "updated": "2027-01-01T00:42:33+09:00"
  }
 }

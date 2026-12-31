@@ -10,20 +10,20 @@
   "promulgation_date": "1989-06-30"
  },
  "revision_info": {
-  "law_revision_id": "401M50000100034_20261016_508M60000100148",
+  "law_revision_id": "401M50000100034_20270101_508M60000100015",
   "law_type": "MinisterialOrdinance",
   "law_title": "地域における医療及び介護の総合的な確保の促進に関する法律施行規則",
   "law_title_kana": "ちいきにおけるいりょうおよびかいごのそうごうてきなかくほのそくしんにかんするほうりつしこうきそく",
   "abbrev": "医療介護総合確保法施行規則",
   "category": "社会福祉",
-  "updated": "2026-11-02T09:48:31+09:00",
-  "amendment_promulgate_date": "2026-10-16",
-  "amendment_enforcement_date": "2026-10-16",
+  "updated": "2027-01-01T01:48:20+09:00",
+  "amendment_promulgate_date": "2026-02-19",
+  "amendment_enforcement_date": "2027-01-01",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508M60000100148",
-  "amendment_law_title": "地域における医療及び介護の総合的な確保の促進に関する法律施行規則の一部を改正する省令",
-  "amendment_law_num": "令和八年厚生労働省令第百四十八号",
+  "amendment_law_id": "508M60000100015",
+  "amendment_law_title": "がん登録等の推進に関する法律施行規則等の一部を改正する省令",
+  "amendment_law_num": "令和八年厚生労働省令第十五号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -49,7 +49,7 @@
    "amendment_law_title": "がん登録等の推進に関する法律施行規則等の一部を改正する省令",
    "amendment_law_num": "令和八年厚生労働省令第十五号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "401M50000100034_20261016_508M60000100148",
@@ -59,7 +59,7 @@
    "amendment_law_title": "地域における医療及び介護の総合的な確保の促進に関する法律施行規則の一部を改正する省令",
    "amendment_law_num": "令和八年厚生労働省令第百四十八号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "401M50000100034_20261001_508M60000100144",
@@ -282,7 +282,7 @@
  },
  "_meta": {
   "first_seen": "1989-06-30",
-  "fetched_at": "2026-11-03",
-  "updated": "2026-11-02T09:48:31+09:00"
+  "fetched_at": "2027-01-01",
+  "updated": "2027-01-01T01:48:20+09:00"
  }
 }

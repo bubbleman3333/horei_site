@@ -10,15 +10,15 @@
   "promulgation_date": "1969-06-17"
  },
  "revision_info": {
-  "law_revision_id": "344AC0000000046_20260521_508AC0000000012",
+  "law_revision_id": "344AC0000000046_20270101_508AC0000000012",
   "law_type": "Act",
   "law_title": "租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律",
   "law_title_kana": "そぜいじょうやくとうのじっしにともなうしょとくぜいほうほうじんぜいほうおよびちほうぜいほうのとくれいとうにかんするほうりつ",
   "abbrev": "租税条約等実施特例法",
   "category": "国税",
-  "updated": "2026-05-21T01:29:15+09:00",
+  "updated": "2027-01-01T01:22:25+09:00",
   "amendment_promulgate_date": "2026-03-31",
-  "amendment_enforcement_date": "2026-05-21",
+  "amendment_enforcement_date": "2027-01-01",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
   "amendment_law_id": "508AC0000000012",
@@ -71,7 +71,7 @@
    "amendment_law_title": "所得税法等の一部を改正する法律",
    "amendment_law_num": "令和八年法律第十二号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "344AC0000000046_20260521_508AC0000000012",
@@ -81,7 +81,7 @@
    "amendment_law_title": "所得税法等の一部を改正する法律",
    "amendment_law_num": "令和八年法律第十二号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "344AC0000000046_20260401_508AC0000000012",
@@ -444,7 +444,7 @@
  },
  "_meta": {
   "first_seen": "1969-06-17",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-05-21T01:29:15+09:00"
+  "fetched_at": "2027-01-01",
+  "updated": "2027-01-01T01:22:25+09:00"
  }
 }

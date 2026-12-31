@@ -10,15 +10,15 @@
   "promulgation_date": "2015-11-11"
  },
  "revision_info": {
-  "law_revision_id": "427CO0000000378_20260701_506CO0000000402",
+  "law_revision_id": "427CO0000000378_20270101_506CO0000000402",
   "law_type": "CabinetOrder",
   "law_title": "水銀による環境の汚染の防止に関する法律施行令",
   "law_title_kana": "すいぎんによるかんきょうのおせんのぼうしにかんするほうりつしこうれい",
   "abbrev": "水銀環境汚染防止法施行令,水銀汚染防止法施行令",
   "category": "環境保全",
-  "updated": "2026-07-01T01:02:32+09:00",
+  "updated": "2027-01-01T02:17:05+09:00",
   "amendment_promulgate_date": "2024-12-27",
-  "amendment_enforcement_date": "2026-07-01",
+  "amendment_enforcement_date": "2027-01-01",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
   "amendment_law_id": "506CO0000000402",
@@ -59,7 +59,7 @@
    "amendment_law_title": "水銀による環境の汚染の防止に関する法律施行令の一部を改正する政令",
    "amendment_law_num": "令和六年政令第四百二号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "427CO0000000378_20260701_506CO0000000402",
@@ -69,7 +69,7 @@
    "amendment_law_title": "水銀による環境の汚染の防止に関する法律施行令の一部を改正する政令",
    "amendment_law_num": "令和六年政令第四百二号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "427CO0000000378_20260101_506CO0000000402",
@@ -168,7 +168,7 @@
  },
  "_meta": {
   "first_seen": "2015-11-11",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-07-01T01:02:32+09:00"
+  "fetched_at": "2027-01-01",
+  "updated": "2027-01-01T02:17:05+09:00"
  }
 }

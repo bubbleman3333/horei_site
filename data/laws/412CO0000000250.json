@@ -10,20 +10,20 @@
   "promulgation_date": "2000-06-07"
  },
  "revision_info": {
-  "law_revision_id": "412CO0000000250_20260401_508CO0000000083",
+  "law_revision_id": "412CO0000000250_20270101_508CO0000000106",
   "law_type": "CabinetOrder",
   "law_title": "財務省組織令",
   "law_title_kana": "ざいむしょうそしきれい",
   "abbrev": null,
   "category": "行政組織",
-  "updated": "2026-10-09T18:11:36+09:00",
+  "updated": "2027-01-01T01:55:14+09:00",
   "amendment_promulgate_date": "2026-03-31",
-  "amendment_enforcement_date": "2026-04-01",
+  "amendment_enforcement_date": "2027-01-01",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508CO0000000083",
-  "amendment_law_title": "地方税法施行令等の一部を改正する政令",
-  "amendment_law_num": "令和八年政令第八十三号",
+  "amendment_law_id": "508CO0000000106",
+  "amendment_law_title": "防衛特別所得税に関する政令",
+  "amendment_law_num": "令和八年政令第百六号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -63,7 +63,7 @@
    "amendment_law_title": "防衛特別所得税に関する政令",
    "amendment_law_num": "令和八年政令第百六号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "412CO0000000250_20260401_508CO0000000083",
@@ -73,7 +73,7 @@
    "amendment_law_title": "地方税法施行令等の一部を改正する政令",
    "amendment_law_num": "令和八年政令第八十三号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "412CO0000000250_20260401_507CO0000000134",
@@ -296,7 +296,7 @@
  },
  "_meta": {
   "first_seen": "2000-06-07",
-  "fetched_at": "2026-10-10",
-  "updated": "2026-10-09T18:11:36+09:00"
+  "fetched_at": "2027-01-01",
+  "updated": "2027-01-01T01:55:14+09:00"
  }
 }

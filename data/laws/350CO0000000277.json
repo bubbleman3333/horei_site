@@ -10,20 +10,20 @@
   "promulgation_date": "1975-09-26"
  },
  "revision_info": {
-  "law_revision_id": "350CO0000000277_20260101_507CO0000000293",
+  "law_revision_id": "350CO0000000277_20270101_508CO0000000338",
   "law_type": "CabinetOrder",
   "law_title": "政治資金規正法施行令",
   "law_title_kana": "せいじしきんきせいほうしこうれい",
   "abbrev": "政治資金法施行令",
   "category": "国会",
-  "updated": "2026-01-01T03:41:07+09:00",
-  "amendment_promulgate_date": "2025-08-14",
-  "amendment_enforcement_date": "2026-01-01",
+  "updated": "2027-01-01T01:33:01+09:00",
+  "amendment_promulgate_date": "2026-10-30",
+  "amendment_enforcement_date": "2027-01-01",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "507CO0000000293",
-  "amendment_law_title": "政治資金規正法施行令等の一部を改正する政令",
-  "amendment_law_num": "令和七年政令第二百九十三号",
+  "amendment_law_id": "508CO0000000338",
+  "amendment_law_title": "政治資金規正法施行令及び政党助成法施行令の一部を改正する政令",
+  "amendment_law_num": "令和八年政令第三百三十八号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -39,7 +39,7 @@
    "amendment_law_title": "政治資金規正法施行令及び政党助成法施行令の一部を改正する政令",
    "amendment_law_num": "令和八年政令第三百三十八号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "350CO0000000277_20270101_507CO0000000293",
@@ -49,7 +49,7 @@
    "amendment_law_title": "政治資金規正法施行令等の一部を改正する政令",
    "amendment_law_num": "令和七年政令第二百九十三号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "350CO0000000277_20260101_507CO0000000293",
@@ -59,7 +59,7 @@
    "amendment_law_title": "政治資金規正法施行令等の一部を改正する政令",
    "amendment_law_num": "令和七年政令第二百九十三号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "350CO0000000277_20251001_507CO0000000293",
@@ -142,7 +142,7 @@
  },
  "_meta": {
   "first_seen": "1975-09-26",
-  "fetched_at": "2026-11-12",
-  "updated": "2026-01-01T03:41:07+09:00"
+  "fetched_at": "2027-01-01",
+  "updated": "2027-01-01T01:33:01+09:00"
  }
 }

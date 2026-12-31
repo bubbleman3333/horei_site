@@ -10,20 +10,20 @@
   "promulgation_date": "1997-12-05"
  },
  "revision_info": {
-  "law_revision_id": "409AC0000000110_20260812_508AC0000000064",
+  "law_revision_id": "409AC0000000110_20270101_506AC0000000008",
   "law_type": "Act",
   "law_title": "内国税の適正な課税の確保を図るための国外送金等に係る調書の提出等に関する法律",
   "law_title_kana": "ないこくぜいのてきせいなかぜいのかくほをはかるためのこくがいそうきんとうにかかるちょうしょのていしゅつとうにかんするほうりつ",
   "abbrev": "国外送金法",
   "category": "国税",
-  "updated": "2026-08-12T00:23:26+09:00",
-  "amendment_promulgate_date": "2026-07-23",
-  "amendment_enforcement_date": "2026-08-12",
+  "updated": "2027-01-01T01:52:17+09:00",
+  "amendment_promulgate_date": "2024-03-30",
+  "amendment_enforcement_date": "2027-01-01",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "508AC0000000064",
-  "amendment_law_title": "金融商品取引法及び資金決済に関する法律の一部を改正する法律",
-  "amendment_law_num": "令和八年法律第六十四号",
+  "amendment_law_id": "506AC0000000008",
+  "amendment_law_title": "所得税法等の一部を改正する法律",
+  "amendment_law_num": "令和六年法律第八号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -51,7 +51,7 @@
    "amendment_law_title": "所得税法等の一部を改正する法律",
    "amendment_law_num": "令和六年法律第八号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "409AC0000000110_20260812_508AC0000000064",
@@ -61,7 +61,7 @@
    "amendment_law_title": "金融商品取引法及び資金決済に関する法律の一部を改正する法律",
    "amendment_law_num": "令和八年法律第六十四号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "409AC0000000110_20250601_504AC0000000068",
@@ -263,7 +263,7 @@
  },
  "_meta": {
   "first_seen": "1997-12-05",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-08-12T00:23:26+09:00"
+  "fetched_at": "2027-01-01",
+  "updated": "2027-01-01T01:52:17+09:00"
  }
 }

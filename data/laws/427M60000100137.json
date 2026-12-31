@@ -10,21 +10,21 @@
   "promulgation_date": "2015-09-09"
  },
  "revision_info": {
-  "law_revision_id": "427M60000100137_20160101_000000000000000",
+  "law_revision_id": "427M60000100137_20270101_508M60000100015",
   "law_type": "MinisterialOrdinance",
   "law_title": "がん登録等の推進に関する法律施行規則",
   "law_title_kana": "がんとうろくとうのすいしんにかんするほうりつしこうきそく",
   "abbrev": "がん登録推進法施行規則",
   "category": "厚生",
-  "updated": "2023-11-14T15:50:38+09:00",
-  "amendment_promulgate_date": "2015-09-09",
-  "amendment_enforcement_date": "2016-01-01",
+  "updated": "2027-01-01T02:17:22+09:00",
+  "amendment_promulgate_date": "2026-02-19",
+  "amendment_enforcement_date": "2027-01-01",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": null,
-  "amendment_law_title": null,
-  "amendment_law_num": null,
-  "amendment_type": "1",
+  "amendment_law_id": "508M60000100015",
+  "amendment_law_title": "がん登録等の推進に関する法律施行規則等の一部を改正する省令",
+  "amendment_law_num": "令和八年厚生労働省令第十五号",
+  "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
   "mission": "New",
@@ -39,14 +39,14 @@
    "amendment_law_title": "がん登録等の推進に関する法律施行規則等の一部を改正する省令",
    "amendment_law_num": "令和八年厚生労働省令第十五号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "427M60000100137_20160101_000000000000000",
    "amendment_promulgate_date": "2015-09-09",
    "amendment_enforcement_date": "2016-01-01",
    "amendment_type": "1",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   }
  ],
  "toc": [],
@@ -60,7 +60,7 @@
  },
  "_meta": {
   "first_seen": "2015-09-09",
-  "fetched_at": "2026-09-22",
-  "updated": "2023-11-14T15:50:38+09:00"
+  "fetched_at": "2027-01-01",
+  "updated": "2027-01-01T02:17:22+09:00"
  }
 }

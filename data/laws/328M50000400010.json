@@ -10,20 +10,20 @@
   "promulgation_date": "1953-04-01"
  },
  "revision_info": {
-  "law_revision_id": "328M50000400010_20260101_507M60000400078",
+  "law_revision_id": "328M50000400010_20270101_508M60000400087",
   "law_type": "MinisterialOrdinance",
   "law_title": "経済産業省生産動態統計調査規則",
   "law_title_kana": "けいざいさんぎょうしょうせいさんどうたいとうけいちょうさきそく",
   "abbrev": null,
   "category": "統計",
-  "updated": "2026-01-01T01:37:15+09:00",
-  "amendment_promulgate_date": "2025-12-11",
-  "amendment_enforcement_date": "2026-01-01",
+  "updated": "2027-01-01T00:36:24+09:00",
+  "amendment_promulgate_date": "2026-12-10",
+  "amendment_enforcement_date": "2027-01-01",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "507M60000400078",
+  "amendment_law_id": "508M60000400087",
   "amendment_law_title": "経済産業省生産動態統計調査規則の一部を改正する省令",
-  "amendment_law_num": "令和七年経済産業省令第七十八号",
+  "amendment_law_num": "令和八年経済産業省令第八十七号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
@@ -39,7 +39,7 @@
    "amendment_law_title": "経済産業省生産動態統計調査規則の一部を改正する省令",
    "amendment_law_num": "令和八年経済産業省令第八十七号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "328M50000400010_20260101_507M60000400078",
@@ -49,7 +49,7 @@
    "amendment_law_title": "経済産業省生産動態統計調査規則の一部を改正する省令",
    "amendment_law_num": "令和七年経済産業省令第七十八号",
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced"
+   "current_revision_status": "PreviousEnforced"
   },
   {
    "law_revision_id": "328M50000400010_20240101_505M60000400055",
@@ -131,7 +131,7 @@
  },
  "_meta": {
   "first_seen": "1953-04-01",
-  "fetched_at": "2026-12-23",
-  "updated": "2026-01-01T01:37:15+09:00"
+  "fetched_at": "2027-01-01",
+  "updated": "2027-01-01T00:36:24+09:00"
  }
 }

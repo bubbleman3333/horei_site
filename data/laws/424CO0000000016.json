@@ -10,25 +10,25 @@
   "promulgation_date": "2012-01-25"
  },
  "revision_info": {
-  "law_revision_id": "424CO0000000016_20260525_507CO0000000244",
+  "law_revision_id": "424CO0000000016_20270101_508CO0000000103",
   "law_type": "CabinetOrder",
   "law_title": "復興特別所得税に関する政令",
   "law_title_kana": "ふっこうとくべつしょとくぜいにかんするせいれい",
   "abbrev": null,
   "category": "国税",
-  "updated": "2026-06-30T11:09:23+09:00",
-  "amendment_promulgate_date": "2025-07-02",
-  "amendment_enforcement_date": "2026-05-25",
+  "updated": "2027-01-01T02:00:33+09:00",
+  "amendment_promulgate_date": "2026-03-31",
+  "amendment_enforcement_date": "2027-01-01",
   "amendment_enforcement_comment": null,
   "amendment_scheduled_enforcement_date": null,
-  "amendment_law_id": "507CO0000000244",
-  "amendment_law_title": "事業性融資の推進等に関する法律の施行に伴う関係政令の整備及び経過措置に関する政令",
-  "amendment_law_num": "令和七年政令第二百四十四号",
+  "amendment_law_id": "508CO0000000103",
+  "amendment_law_title": "復興特別所得税に関する政令の一部を改正する政令",
+  "amendment_law_num": "令和八年政令第百三号",
   "amendment_type": "3",
   "repeal_status": "None",
   "repeal_date": null,
   "mission": "New",
-  "current_revision_status": "PreviousEnforced"
+  "current_revision_status": "CurrentEnforced"
  },
  "revisions": [
   {
@@ -39,7 +39,7 @@
    "amendment_law_title": "復興特別所得税に関する政令の一部を改正する政令",
    "amendment_law_num": "令和八年政令第百三号",
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced"
+   "current_revision_status": "CurrentEnforced"
   },
   {
    "law_revision_id": "424CO0000000016_20260525_507CO0000000244",
@@ -175,6 +175,7 @@
    "law_revision_id": "424CO0000000016_20200401_502CO0000000111",
    "amendment_promulgate_date": "2020-03-31",
    "amendment_enforcement_date": "2020-04-01",
+   "amendment_enforcement_comment": "",
    "amendment_law_id": "502CO0000000111",
    "amendment_law_title": "所得税法施行令及び災害被害者に対する租税の減免、徴収猶予等に関する法律の施行に関する政令の一部を改正する政令",
    "amendment_law_num": "令和二年政令第百十一号",
@@ -322,7 +323,7 @@
  },
  "_meta": {
   "first_seen": "2012-01-25",
-  "fetched_at": "2026-09-22",
-  "updated": "2026-06-30T11:09:23+09:00"
+  "fetched_at": "2027-01-01",
+  "updated": "2027-01-01T02:00:33+09:00"
  }
 }
